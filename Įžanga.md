@@ -57,8 +57,7 @@ Rekomenduojama savarankiškai spręsti užduotis namuose, taip pat kurti kitas n
 * Teorijos testas kurso gale
 * Savo programos pristatymas, kurso baigimas
 
-Programavimo aplinkos diegimas:
-
+## Programavimo aplinkos diegimas:
 Python 3.8 (arba 3.7) – www.python.org
 
 PyCharm Community – https://www.jetbrains.com/pycharm/
