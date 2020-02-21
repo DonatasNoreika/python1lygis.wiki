@@ -66,8 +66,12 @@ PyCharm Community – https://www.jetbrains.com/pycharm/
 
 ## Pirmoji programa:
 
-'''Python
+"""Python
 print("Hello world")
 
 # Hello world
+
+
+"""
+
 '''
