@@ -338,3 +338,58 @@ Sveiki, draugai,
 Ši pastraipa nebus vykdoma.
 """
 ```
+
+# Užduotys
+## 1 užduotis
+Parašyti programą, kuri:
+● Leistų įvesti skaičius a ir b (int arba float)
+● Išvestų į ekraną „a mažesnis už b“, jei taip yra
+● Išvestų į ekraną „a lygu b“, jei taip yra
+● Išvestų į ekraną „a didesnis už b“, jei taip yra
+
+Patarimas: naudoti if, elif, else sąlygas
+## 2 užduotis
+Parašyti programą, kuri su eilute „Zen of Python“ darytų šiuos
+veiksmus:
+● Atspausdintų paskutinį antro žodžio simbolį
+● Atspausdintų pirmą trečio žodžio simbolį
+● Atspausdintų tik pirmą žodį
+● Atspausdintų tik paskutinį žodį
+● Atspausdintų visą frazę atbulai
+● Atskirtų žodžius ir juos atspausdintų
+● Žodį „Python“ pakeistų į „Programming“ ir atspausdintų naują sakinį
+
+Patarimas: naudoti string karpymo įrankius, funkcijas split(), replace()
+## 3 užduotis (papildoma)
+Programoje išbandyti daugiau string funkcijų:
+● upper()
+● casefold()
+● capitalize()
+● count()
+● find()
+● ir t.t.
+
+Visas jas galite rasti čia:
+https://www.w3schools.com/python/python_ref_string.asp
+## 4 užduotis
+Parašyti programą, kuri:
+● Leistų įvesti pirmą skaičių
+● Leistų įvesti antrą skaičių
+● Paklaustų, kokį matematinį veiksmą reiktų atliktų
+● Atspausdintų rezultatą: pasirinktų skaičių suma, daugybą ar pan.
+
+Patarimas: naudoti input(), if, print
+## 5 užduotis
+Parašyti programą, kuri:
+● Leistų įvesti skaičių
+● Išvesti į ekraną „Skaičius yra lyginis“, jei taip yra
+● Išvesti į ekraną „Skaičius yra nelyginis“, jei taip yra
+● Išvesti į ekraną „Skaičius dalinasi iš 3“, jei skaičius dalinasi iš
+trijų
+
+Patarimas: naudoti input(), if, print, %, <, >
+
+The Zen of Python:
+```python
+import this
+```
