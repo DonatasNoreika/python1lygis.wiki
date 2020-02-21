@@ -151,3 +151,15 @@ print("Labas \nvakaras")
 Veiksmai su simbolių eilėmis (String):
 
 ![](https://github.com/DonatasNoreika/python1lygis/blob/master/image.png)
+
+```python
+zodis = "Code Academy"
+
+print(zodis[5])
+
+# A
+
+print(zodis[-2])
+
+# m
+```python
