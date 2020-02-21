@@ -23,4 +23,22 @@ print(a)
 a = a - 4
 print(a)
 # 6
-````
+```
+
+Skaičiai su slankiuoju kableliu – float:
+
+```python
+a = 8.56
+b = 5
+c = a + b
+print(c)
+
+# 13.56
+```
+
+```python
+a = float(5)
+print(a)
+
+# 5.00
+```
