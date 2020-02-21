@@ -309,7 +309,7 @@ else:
 # 2: Skaičius nelygus 50
 ```
 
-Sąlyga ELIF(jei sąlyga netenkinama ir jei):
+Sąlyga ELIF (jei sąlyga netenkinama ir jei):
 ```python
 skaicius = 0
 
