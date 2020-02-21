@@ -6,22 +6,27 @@ Sveikieji skaičiai – Integer (int):
 
 a = 5
 print(a)
+
 # 5
 
 a = int(5)
 print(a)
+
 # 5
 
 a = 7
 print(a)
+
 # 7
 
 a = 10
 print(a)
+
 # 10
 
 a = a - 4
 print(a)
+
 # 6
 ```
 
@@ -47,18 +52,22 @@ Veiksmai su kintamaisiais:
 
 ```python
 a = 5 + 2
-print(a) 
+print(a)
+ 
 # 7
 
 b = 5 - 2
-print(c) 
+print(c)
+ 
 # 3
 
 c = 5 * 2
-print(c) 
+print(c)
+ 
 # 10
 
 b = 5 / 2
-print(c) 
+print(c)
+ 
 # 2.5
 ```
