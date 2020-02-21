@@ -34,3 +34,22 @@ Tinkama programavimo kalba pradedantiesiems!
 * Loginimas
 * Versijavimas (GIT)
 * Savo programos kūrimas
+
+## Ką išmoksite šiame kurse:
+Suprogramuoti pilnai veikiančią gana sudėtingą programą, naudojančią
+duomenų bazę bei turinčią vartotojo sąsają
+
+Pavyzdžiui:
+* Katalogą (darbuotojų, projektų ar pan.)
+* Žaidimą (kryžiukus/nuliukus, tankus ar pan.)
+* Kitą norimą programą
+
+## Kiekvienos paskaitos planas:
+
+* (Praeitos paskaitos užduočių sprendimo aptarimas, parodymas)
+* Naujos temos išdėstymas
+* Praktinė demonstracija
+* Savarankiškas pateiktų užduočių sprendimas su konsultacijomis
+
+Rekomenduojama savarankiškai spręsti užduotis namuose, taip pat kurti kitas norimas programas
+
