@@ -72,3 +72,6 @@ print("Hello world")
 # Hello world
 
 ```
+
+Palyginimui: analogiška programa Java programavimo kalboje:
+
