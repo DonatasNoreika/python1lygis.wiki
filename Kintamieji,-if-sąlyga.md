@@ -42,3 +42,23 @@ print(a)
 
 # 5.00
 ```
+
+Veiksmai su kintamaisiais:
+
+```python
+a = 5 + 2
+print(a) 
+# 7
+
+b = 5 - 2
+print(c) 
+# 3
+
+c = 5 * 2
+print(c) 
+# 10
+
+b = 5 / 2
+print(c) 
+# 2.5
+```
