@@ -254,3 +254,19 @@ print(h)
 
 # Loginiai operatoriai:
 
+![](https://github.com/DonatasNoreika/python1lygis/blob/master/operatoriai.jpg)
+
+# Sąlyga IF (jeigu):
+
+Jeigu (IF) [sąlyga], tuomet [veiksmas]
+
+```python
+if 5 > 0:
+    print("5 yra daugiau už 0")
+5 yra daugiau už 0
+if 5 < 0:
+    print("5 yra daugiau už 0")
+print("Programa baigta")
+
+# Programa baigta
+```
