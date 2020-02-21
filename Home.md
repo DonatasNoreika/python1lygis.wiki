@@ -1,1 +1,1 @@
-Atvykote į Python 1 lygio kurso medžiagą. Meniu dešinėje pasirinkite norimą pamoką.
+Čia yra Python 1 lygio kurso mokymo medžiaga. Meniu dešinėje pasirinkite norimą temą.
