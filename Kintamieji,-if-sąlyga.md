@@ -335,6 +335,6 @@ Komentuota pastraipa (Doctrings):
 ```python
 """
 Sveiki, draugai,
-Ši eilutė nebus vykdoma.
+Ši pastraipa nebus vykdoma.
 """
 ```
