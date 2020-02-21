@@ -64,6 +64,15 @@ Python 3.8 (arba 3.7) – www.python.org
 
 PyCharm Community – https://www.jetbrains.com/pycharm/
 
+## Python programavimo programos (IDE):
+
+* Shell (spaudžiame mygtuką WIN ir rašome python)
+* IDLE (spaudžiame mygtuką WIN ir rašome idle)
+* PyCharm (ją ir naudosime)
+* Spyder (yra programų pakete Anaconda)
+* Jupyter Notebook
+* Colab
+
 ## Pirmoji programa:
 
 ```Python
