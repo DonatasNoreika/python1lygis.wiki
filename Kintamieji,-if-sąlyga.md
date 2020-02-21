@@ -150,3 +150,4 @@ print("Labas \nvakaras")
 
 Veiksmai su simbolių eilėmis (String):
 
+![](https://github.com/DonatasNoreika/python1lygis/blob/master/image.png)
