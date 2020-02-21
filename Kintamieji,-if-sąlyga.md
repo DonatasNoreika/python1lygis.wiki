@@ -238,13 +238,16 @@ print("Jūsų sakinys: ", a + b)
 # Jūsų sakinys: Python programavimas
 ```
 
-Integer įvedimas:
+Integer, Float įvedimas:
 ```python
-a = input("Įveskite pirmą žodį ")
-b = input("Įveskite antrą žodį ")
-print("Jūsų sakinys: ", a + b)
+a = int(input("Įveskite pirmą skaičių "))
+b = int(input("Įveskite antrą skaičių "))
+print("Jūsų skaičių suma: ", a + b)
 
-# Įveskite pirmą žodį Python
-# Įveskite antrą žodį programavimas
-# Jūsų sakinys: Python programavimas
+# Įveskite pirmą skaičių 5
+# Įveskite antrą skaičių 6
+# Jūsų skaičių suma: 11
+
+h = float(input("Įveskite skaičių "))
+print(h)
 ```
