@@ -140,3 +140,10 @@ print(zodis1 + zodis2)
 ```
 
 Nauja eilutė:
+
+```python
+print("Labas \nvakaras")
+
+# Labas
+# vakaras
+```
