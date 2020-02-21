@@ -75,3 +75,12 @@ print("Hello world")
 
 Palyginimui: analogiška programa Java programavimo kalboje:
 
+```Java
+public class Hello{
+
+public static void main(String[] args){
+System.out.println("Hello world");
+}
+
+}
+```
