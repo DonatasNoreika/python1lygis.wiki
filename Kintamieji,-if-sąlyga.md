@@ -71,3 +71,52 @@ print(c)
  
 # 2.5
 ```
+
+Paprastesnis veiksmų atlikimas:
+
+```python
+a = 5
+a += 2
+print(a)
+
+# 7
+
+b = 12
+b /= 3
+print(b)
+
+# 4.0
+```
+
+Kėlimas laipsniu:
+
+```python
+a = 2**2
+print(a)
+
+# 4
+
+b = 5**3
+print(b)
+
+# 125
+```
+
+Sveikojo skaičiaus ir liekanos paieška (div/mod):
+
+```python
+a = 32 / 6
+print(a)
+
+# 5.333333333333333
+
+b = 32 // 6
+print(b)
+
+# 5
+
+c = 32 % 6
+print(c)
+
+# 2
+```
