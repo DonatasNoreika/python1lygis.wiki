@@ -147,3 +147,6 @@ print("Labas \nvakaras")
 # Labas
 # vakaras
 ```
+
+Veiksmai su simbolių eilėmis (String):
+
