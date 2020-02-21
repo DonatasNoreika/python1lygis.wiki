@@ -1,6 +1,6 @@
-## Kintamieji (skaičiai):
+# Kintamieji (skaičiai):
 
-Sveikieji skaičiai – Integer (int):
+## Sveikieji skaičiai – Integer (int):
 
 ```python
 
@@ -30,7 +30,7 @@ print(a)
 # 6
 ```
 
-Skaičiai su slankiuoju kableliu – float:
+## Skaičiai su slankiuoju kableliu – float:
 
 ```python
 a = 8.56
@@ -162,4 +162,47 @@ print(zodis[5])
 print(zodis[-2])
 
 # m
-```python
+
+print(zodis[5:12])
+
+# Academy
+
+print(zodis[5:])
+
+# Academy
+
+print(zodis[:4])
+
+# Code
+
+print(zodis[5:12:1])
+
+# Academy
+
+print(zodis[5::2])
+
+# Aaey
+
+print(zodis[::-1])
+
+# ymedacA edoC
+
+print(zodis.split())
+
+# ['Code', 'Academy']
+
+print(zodis.upper())
+
+# CODE ACADEMY
+
+print(zodis.replace('c', 'k'))
+
+# Code Akademy
+
+print(zodis.replace('Code', 'Music'))
+
+# Music Academy
+
+```
+
+Veiksmai su skirtingais tipais (konvertavimas):
