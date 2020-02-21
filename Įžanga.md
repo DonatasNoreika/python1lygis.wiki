@@ -1,5 +1,4 @@
 ## Kodėl Python?
-
 * Paprasta sintaksė
 * Lengvas skaitomumas
 * Didelės galimybės
@@ -45,7 +44,6 @@ Pavyzdžiui:
 * Kitą norimą programą
 
 ## Kiekvienos paskaitos planas:
-
 * (Praeitos paskaitos užduočių sprendimo aptarimas, parodymas)
 * Naujos temos išdėstymas
 * Praktinė demonstracija
@@ -53,3 +51,13 @@ Pavyzdžiui:
 
 Rekomenduojama savarankiškai spręsti užduotis namuose, taip pat kurti kitas norimas programas
 
+## Kurso planas:
+* Nuoseklus temų mokymasis su praktinėmis užduotimis
+* Maždaug įpusėjus kursui – savo programos kūrimo pradžia
+* Teorijos testas kurso gale
+* Savo programos pristatymas, kurso baigimas
+
+Programavimo aplinkos diegimas:
+
+Python 3.8 – www.python.org
+PyCharm Community – https://www.jetbrains.com/pycharm/
