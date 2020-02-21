@@ -297,7 +297,7 @@ skaicius = 10
 # Skaičius yra mažesnis už 70
 ```
 
-Sąlyga ELSE (jei ne, tuomet):
+## Sąlyga ELSE (jei ne, tuomet):
 
 ```python
 skaicius = 56
@@ -309,7 +309,7 @@ else:
 # 2: Skaičius nelygus 50
 ```
 
-Sąlyga ELIF (jei sąlyga netenkinama ir jei):
+## Sąlyga ELIF (jei sąlyga netenkinama ir jei):
 ```python
 skaicius = 0
 
