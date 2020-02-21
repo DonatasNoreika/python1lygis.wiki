@@ -120,3 +120,23 @@ print(c)
 
 # 2
 ```
+
+Simbolių eilutės (String) tipas:
+
+```python
+zodis1 = "Labas "
+print(zodis1)
+
+# Labas
+
+zodis2 = str("vakaras")
+print(zodis2)
+
+# vakaras
+
+print(zodis1 + zodis2)
+
+# Labas vakaras
+```
+
+Nauja eilutė:
