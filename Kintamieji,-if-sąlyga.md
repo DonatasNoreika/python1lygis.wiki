@@ -227,6 +227,18 @@ print(a * b)
 
 ## Kintamųjų įvedimas ir išvedimas:
 
+String įvedimas:
+```python
+a = input("Įveskite pirmą žodį ")
+b = input("Įveskite antrą žodį ")
+print("Jūsų sakinys: ", a + b)
+
+# Įveskite pirmą žodį Python
+# Įveskite antrą žodį programavimas
+# Jūsų sakinys: Python programavimas
+```
+
+Integer įvedimas:
 ```python
 a = input("Įveskite pirmą žodį ")
 b = input("Įveskite antrą žodį ")
