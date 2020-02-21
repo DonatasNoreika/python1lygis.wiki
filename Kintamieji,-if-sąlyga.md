@@ -48,7 +48,7 @@ print(a)
 # 5.00
 ```
 
-Veiksmai su kintamaisiais:
+## Veiksmai su kintamaisiais:
 
 ```python
 a = 5 + 2
@@ -72,7 +72,7 @@ print(c)
 # 2.5
 ```
 
-Paprastesnis veiksmų atlikimas:
+## Paprastesnis veiksmų atlikimas:
 
 ```python
 a = 5
@@ -88,7 +88,7 @@ print(b)
 # 4.0
 ```
 
-Kėlimas laipsniu:
+## Kėlimas laipsniu:
 
 ```python
 a = 2**2
@@ -102,7 +102,7 @@ print(b)
 # 125
 ```
 
-Sveikojo skaičiaus ir liekanos paieška (div/mod):
+## Sveikojo skaičiaus ir liekanos paieška (div/mod):
 
 ```python
 a = 32 / 6
@@ -121,7 +121,7 @@ print(c)
 # 2
 ```
 
-Simbolių eilutės (String) tipas:
+## Simbolių eilutės (String) tipas:
 
 ```python
 zodis1 = "Labas "
@@ -139,7 +139,7 @@ print(zodis1 + zodis2)
 # Labas vakaras
 ```
 
-Nauja eilutė:
+## Nauja eilutė:
 
 ```python
 print("Labas \nvakaras")
@@ -148,7 +148,7 @@ print("Labas \nvakaras")
 # vakaras
 ```
 
-Veiksmai su simbolių eilėmis (String):
+## Veiksmai su simbolių eilėmis (String):
 
 ![](https://github.com/DonatasNoreika/python1lygis/blob/master/image.png)
 
@@ -202,7 +202,37 @@ print(zodis.replace('c', 'k'))
 print(zodis.replace('Code', 'Music'))
 
 # Music Academy
-
 ```
 
-Veiksmai su skirtingais tipais (konvertavimas):
+## Veiksmai su skirtingais tipais (konvertavimas):
+
+```python
+d = "Žodis "
+e = 5
+print(d+e)
+
+# TypeError: can only concatenate str (not "int") to str
+
+e = str(e)
+print(d+e)
+
+# Žodis 5
+
+a = "250"
+b = 4
+print(a * b)
+
+# ???
+```
+
+## Kintamųjų įvedimas ir išvedimas:
+
+```python
+a = input("Įveskite pirmą žodį ")
+b = input("Įveskite antrą žodį ")
+print("Jūsų sakinys: ", a + b)
+
+# Įveskite pirmą žodį Python
+# Įveskite antrą žodį programavimas
+# Jūsų sakinys: Python programavimas
+```
