@@ -322,3 +322,19 @@ else:
 
 # Nulis
 ```
+
+# Kodo komentavimas:
+
+Komentuota eilutė (PyCharm programoje – CTRL+/):
+```python
+# Ši eilutė nebus vykdoma
+```
+
+Komentuota pastraipa (Doctrings):
+
+```python
+"""
+Sveiki, draugai,
+Ši eilutė nebus vykdoma.
+"""
+```
