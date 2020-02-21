@@ -251,3 +251,6 @@ print("Jūsų skaičių suma: ", a + b)
 h = float(input("Įveskite skaičių "))
 print(h)
 ```
+
+# Loginiai operatoriai:
+
