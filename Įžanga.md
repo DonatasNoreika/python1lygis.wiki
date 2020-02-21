@@ -59,6 +59,7 @@ Rekomenduojama savarankiškai spręsti užduotis namuose, taip pat kurti kitas n
 
 ## Programavimo aplinkos diegimas:
 Python 3.8 (arba 3.7) – www.python.org
+
 (diegdami būtinai pažymėkite varnelę "Add Python 3.8 to path")
 
 PyCharm Community – https://www.jetbrains.com/pycharm/
