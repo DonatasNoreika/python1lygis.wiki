@@ -3,7 +3,7 @@
 Masyvas (angl. Array) – tai kintamojo tipas, leidžiantis išsaugoti daug
 reikšmių
 
-## Sąrašai (List):
+# Sąrašai (List):
 
 ```python
 sarasas = []
@@ -89,7 +89,7 @@ print (len(pats_ilgiausias_zodis))
 # 43
 ```
 
-## Žodynai (Dictionary):
+# Žodynai (Dictionary):
 
 ```python
 amzius = {"Rokas": 20, "Andrius": 34, "Laura":
@@ -146,4 +146,89 @@ del automobilis["Metai"]
 print(automobilis)
 
 # {'Gamintojas': 'Tesla', 'Modelis': 'Model S P100D'}
+```
+
+# Ciklai
+Ciklas – operacijos kartojimas (tiek, kiek reikalauja sąlyga)
+
+Iteracija (lot. iteratio - kartojimas) – vienas operacijos pakartojimas
+
+## For ciklai:
+
+```python
+sarasas = [45, 126, 7,"Labas", 45.45]
+
+for saraso_irasas in sarasas:
+    print(saraso_irasas)
+
+# 45
+# 126
+# 7
+# Labas
+# 45.45
+```
+
+```python
+skaiciai = [2, 6, 7, 9, 41, 4, 46, 789]
+
+skaiciu_suma = 0
+
+for skaicius in skaiciai:
+    skaiciu_suma += skaicius
+
+print(skaiciu_suma)
+
+# 904
+```
+
+## Kaip iteruoti per žodyno įrašus:
+
+```python
+amzius = {"Rokas": 20, "Andrius": 34, "Laura": 25}
+
+for irasas in amzius:
+    print(irasas)
+
+# Rokas
+# Andrius
+# Laura
+
+for irasas in amzius.values():
+    print(irasas)
+
+# 20
+# 34
+# 25
+
+for raktas, reiksme in amzius.items():
+    print(raktas, reiksme)
+
+# Rokas 20
+# Andrius 34
+# Laura 25
+```
+
+## Kaip sukti for ciklą tam tikrą kiekį kartų (funkcija range):
+
+```python
+for skaicius in range(6):
+    print(skaicius)
+
+# 0
+# 1
+# 2
+# 3
+# 4
+# 5
+
+
+for skaicius in range(4, 15, 2):
+    print(skaicius)
+    
+# 4
+# 6
+# 8
+# 10
+# 12
+# 14
 ```
