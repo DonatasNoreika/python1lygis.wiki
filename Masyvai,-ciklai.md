@@ -232,3 +232,83 @@ for skaicius in range(4, 15, 2):
 # 12
 # 14
 ```
+
+## While ciklai:
+
+Kol (while) [sąlyga], tol vykdyk ciklą
+
+```python
+a = 5
+
+while a < 100:
+    a += 5
+    print(a)
+
+# 10
+# 15
+# 20
+# 25
+# 30
+# 35
+# 40
+# 45
+# 50
+# 55
+# 60
+# 65
+# 70
+# 75
+# 80
+# 85
+# 90
+# 95
+# 100
+```
+
+## Begalinis ciklas (Infinite loop):
+
+```python
+while True:
+    print("dar kartą")
+    
+# dar kartą
+# dar kartą
+# dar kartą
+# dar kartą
+# dar kartą
+# dar kartą
+# dar kartą
+# ...
+```
+
+## Ciklo nutraukimas (break):
+
+```python
+sarasas = range(0, 10, 2)
+
+for one in sarasas:
+    print(one)
+    if one == 4:
+        print("Skaičius 4 yra šiame sąraše")
+        break
+
+# 0
+# 2
+# 4
+# Skaičius 4 yra šiame sąraše
+```
+
+## Pakartojimo praleidimas (continue):
+
+```python
+for one in range(0, 6):
+    if one == 3:
+        continue
+    print(one)
+
+# 0
+# 1
+# 2
+# 4
+# 5
+```
