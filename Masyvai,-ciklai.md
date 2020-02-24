@@ -312,3 +312,20 @@ for one in range(0, 6):
 # 4
 # 5
 ```
+
+Sąlyga [else] for ir while cikluose:
+
+```python
+for skaicius in range(1, 5):
+    if skaicius == 10:
+        break
+    print(skaicius)
+else:
+    print("Ciklas užbaigtas")
+
+# 1
+# 2
+# 3
+# 4
+# Ciklas užbaigtas
+```
