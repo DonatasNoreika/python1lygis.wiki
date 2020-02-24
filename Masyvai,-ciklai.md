@@ -333,6 +333,7 @@ else:
 # Užduotys
 
 ## 1 užduotis
+
 Sukurti norimą sąrašą ir žodyną ir juose:
 * Atspausdinti vieną norimą įrašą
 * Pridėti įrašą
@@ -343,3 +344,50 @@ Išbandyti kitas sąrašų ir žodynų funkcijas: clear(), index(), insert(), re
 
 [https://www.w3schools.com/python/python_ref_list.asp](https://www.w3schools.com/python/python_ref_list.asp)
 [https://www.w3schools.com/python/python_ref_dictionary.asp](https://www.w3schools.com/python/python_ref_dictionary.asp)
+
+## 2 užduotis
+
+Parašyti programą, kuri:
+* Leistų vartotojui įvesti skaičių.
+* Jei įvestas skaičius yra teigiamas, paprašyti įvesti dar vieną skaičių
+* Jei įvestas skaičius neigiamas, nutraukti programą ir atspausdinti visų įvestų teigiamų skaičių sumą
+
+Patarimas: Naudoti ciklą while, sąlygą if, brake
+
+## 3 užduotis
+
+Sukurti programą, kuri:
+* Leistų vartotojui įvesti 5 žodžius
+* Pridėtų įvestus žodžius į sąrašą
+* Atspausdintų kiekvieną žodį, jo ilgį ir eilės numerį sąraše (nuo 1)
+
+Sudėtingiau: kad programa leistų įvesti norimą skaičių kiekį
+
+Patarimas: Naudoti sąrašą (list), ciklą for, funkcijas len ir index
+
+## 4 užduotis
+
+**Kauliukų žaidimas**
+
+Sukurti programą, kuri:
+* Sugeneruotų tris atsitiktinius skaičius nuo 1 iki 6
+* Jei vienas iš šių skaičių yra 5, atspausdinti „Pralaimėjai...“
+* Kitu atveju atspausdinti „Laimėjai!“
+
+Patarimas: Naudoti while ciklą, funkciją random.randint (import random), else, break
+
+## 5 užduotis
+
+Sukurti programą, kuri:
+* Leistų vartotojui įvesti metus
+* Atspausdintų „Keliamieji metai“, jei taip yra
+* Atspausdintų „Nekeliamieji metai“, jei taip yra
+
+## 6 užduotis
+
+Perdaryti 5 užduoti taip, kad programa atspausdintų visus keliamuosius metus, nuo 1900 iki 2100 metų.
+
+
+**Keliamieji metai yra kas 4 metus, išskyrus paskutinius amžiaus metus, kurie keliamieji yra tik kas 400 metų**
+
+**Patarimas: Google! :)**
