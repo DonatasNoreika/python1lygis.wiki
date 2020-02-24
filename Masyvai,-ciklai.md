@@ -80,3 +80,11 @@ print(len(ilgiausias_zodis))
 
 # 37
 ```
+
+```python
+pats_ilgiausias_zodis = 
+"Nebeprisivaizdotinklaraštininkaujantiesiems"
+print (len(pats_ilgiausias_zodis))
+
+# 43
+```
