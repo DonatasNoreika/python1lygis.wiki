@@ -329,3 +329,17 @@ else:
 # 4
 # Ciklas užbaigtas
 ```
+
+# Užduotys
+
+## 1 užduotis
+Sukurti norimą sąrašą ir žodyną ir juose:
+* Atspausdinti vieną norimą įrašą
+* Pridėti įrašą
+* Ištrinti įrašą
+* pakeisti įrašą
+
+Išbandyti kitas sąrašų ir žodynų funkcijas: clear(), index(), insert(), remove...
+
+[https://www.w3schools.com/python/python_ref_list.asp](https://www.w3schools.com/python/python_ref_list.asp)
+[https://www.w3schools.com/python/python_ref_dictionary.asp](https://www.w3schools.com/python/python_ref_dictionary.asp)
