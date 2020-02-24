@@ -88,3 +88,51 @@ print (len(pats_ilgiausias_zodis))
 
 # 43
 ```
+
+## Žodynai (Dictionary):
+
+```python
+amzius = {"Rokas": 20, "Andrius": 34, "Laura":
+25}
+print(amzius)
+
+# {'Rokas': 20, 'Andrius': 34, 'Laura': 25}
+```
+
+## Kaip pasiekti konkretų žodyno įrašą:
+
+```python
+amzius = {"Rokas": 20, "Andrius": 34, "Laura":
+25}
+
+print(amzius["Laura"])
+# 25
+
+print(amzius["Rokas"])
+# 20
+```
+
+## Kaip pridėti į žodyno įrašą:
+
+```python
+automobilis = {"Gamintojas": "Tesla", "Modelis": "Model S P100D", "Metai": 2016}
+
+automobilis["Galia"] = 588
+
+print(automobilis)
+
+# {'Gamintojas': 'Tesla', 'Modelis': 'Model S P100D', 'Metai': 2016, 'Galia': 588}
+```
+
+## Kaip pakeisti žodyno įrašą:
+
+```python
+automobilis = {"Gamintojas": "Tesla", "Modelis": "Model S P100D", "Metai": 2016}
+
+automobilis["Metai"] = 2019
+
+print(automobilis)
+
+# {'Gamintojas': 'Tesla', 'Modelis': 'Model S P100D', 'Metai': 2019}
+```
+
