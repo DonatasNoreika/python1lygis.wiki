@@ -27,15 +27,56 @@ print(zodziai[2])
 # Labas
 # Lietuva
 
-zodis = "Laba diena"
 
+zodis = "Laba diena"
 print(zodis[5])
 
 # d
 
 visko_po_truputi = [5, 5.6, "Lietuva", [5, 6, 15], True]
-
 print(visko_po_truputi[3][1])
 
 # 6
+```
+
+## Kaip į sąrašą pridėti duomenų:
+
+```python
+sarasas = [5, 2, 6]
+sarasas.append(13)
+
+print(sarasas)
+
+# [5, 2, 6, 13]
+```
+
+## Kaip pakeisti ar ištrinti sąrašo įrašą:
+
+```python
+sarasas = [5, 2, 6]
+sarasas[1] = 64
+print(sarasas)
+
+# [5, 64, 6]
+
+sarasas2 = [5, 64, 6]
+sarasas2.pop(1)
+print(sarasas2)
+
+# [5, 6]
+```
+
+## Kaip sužinoti sąrašo dydį:
+
+```python
+sarasas = [6, 98, 159, "zodziai", 5.55, True]
+print len(sarasas)
+
+# 6
+
+
+ilgiausias_zodis = "nebeprisikiškiakopūsteliaujantiesiems"
+print(len(ilgiausias_zodis))
+
+# 37
 ```
