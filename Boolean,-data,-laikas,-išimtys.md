@@ -89,3 +89,41 @@ x = datetime.datetime.now()
 print(x)
 # 2019-03-07 09:34:19.321528
 ```
+
+```python
+import datetime
+y = datetime.datetime(2020, 2, 29, 18, 20, 50)
+print(y)
+2020-02-29 18:20:50
+print(y.strftime("%A, %d. %B %Y %I:%M%p"))
+Saturday, 29. February 2020 06:20PM
+```
+
+[https://www.w3schools.com/python/python_datetime.asp](https://www.w3schools.com/python/python_datetime.asp)
+
+## Kaip pridėti ar atimti laiką:
+
+```python
+import datetime
+from datetime import timedelta
+now = datetime.datetime.now()
+print(now)
+print(now - timedelta(days=5))
+print(now + timedelta(hours=5))
+
+# 2019-03-07 10:35:56.873530
+# 2019-03-02 10:35:56.873530
+# 2019-03-07 15:35:56.873530
+```
+
+## Kaip sužinoti datų skirtumą (pvz. dienomis):
+
+```python
+import datetime
+now = datetime.datetime.now()
+nepriklausomybes_diena = datetime.datetime(1990, 3, 11)
+skirtumas = now – nepriklausomybes_diena
+print(skirtumas.days)
+
+# 10590
+```
