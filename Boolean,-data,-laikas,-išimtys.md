@@ -261,3 +261,48 @@ while True:
     except ValueError:
         print("Įvedėte ne skaičių. Bandykite dar kartą")
 ```
+
+# Užduotys
+
+## 1 užduotis
+
+Parašyti programą, kuri:
+* Leistų vartotojui įvesti sveiką skaičių.
+* Atspausdinti True, jei skaičius teigiamas
+* Atspausdinti False, jei skaičius neigiamas ar lygus 0
+* True/False reikšmei išsaugoti naudoti boolean tipo kintamąjį ar_skaicius_teigiamas
+
+Patarimas: naudoti input, boolean, if/else
+
+## 2 užduotis
+
+Parašyti programą, kuri:
+* Atspausdintų dabartinę datą ir laiką
+* Atimtų iš dabartinės datos ir laiko 5 dienas ir juos atspausdintų
+* Pridėti prie dabartinės datos ir laiko 8 valandas ir juos atspausdintų
+* Atspausdintų dabartinę datą ir laiką tokiu formatu: 2019 03 08, 09:57.17
+
+Patarimas: naudoti datetime, timedelta (from datetime import timedelta)
+
+[https://www.w3schools.com/python/python_datetime.asp](https://www.w3schools.com/python/python_datetime.asp)
+
+## 3 užduotis
+
+Parašyti programą, kuri:
+* Leistų vartotojui įvesti norimą datą ir laiką (pvz. gimtadienį)
+* Paskaičiuotų ir atspausdintų, kiek nuo įvestos datos ir laiko praėjo:
+1. Metų
+2. Mėnesių
+3. Dienų
+4. Valandų
+5. Minučių
+6. Sekundžių
+
+Patarimas: naudoti datetime, .days, .total_seconds()
+
+## 4, 5 užduotys
+
+Pakeisti 1 ir 3 užduotis taip, kad neteisingai įvedus duomenis ar įvykus klaidoms, programos mestų norimas klaidas lietuvių kalba (panaudoti
+try/except)
+
+Patarimas: naudoti try/except
