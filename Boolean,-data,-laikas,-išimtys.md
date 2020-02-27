@@ -94,9 +94,10 @@ print(x)
 import datetime
 y = datetime.datetime(2020, 2, 29, 18, 20, 50)
 print(y)
-2020-02-29 18:20:50
+# 2020-02-29 18:20:50
+
 print(y.strftime("%A, %d. %B %Y %I:%M%p"))
-Saturday, 29. February 2020 06:20PM
+# Saturday, 29. February 2020 06:20PM
 ```
 
 [https://www.w3schools.com/python/python_datetime.asp](https://www.w3schools.com/python/python_datetime.asp)
