@@ -52,3 +52,4 @@ print(ar_prasideda_raide_s)
 # True
 ```
 
+[https://www.pythonforbeginners.com/basics/boolean](https://www.pythonforbeginners.com/basics/boolean)
