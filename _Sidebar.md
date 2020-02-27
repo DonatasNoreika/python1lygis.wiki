@@ -9,3 +9,4 @@
 [Papildomos užduotys](https://github.com/DonatasNoreika/python1lygis/wiki/Papildomos-u%C5%BEduotys)
 
 ## 3 pamoka
+[Boolean, data, laikas, išimtys](https://github.com/DonatasNoreika/python1lygis/wiki/Boolean,-data,-laikas,-i%C5%A1imtys)
