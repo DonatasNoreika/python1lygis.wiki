@@ -128,3 +128,17 @@ print(skirtumas.days)
 
 # 10590
 ```
+
+## Kaip įvesti datą/laiką:
+
+```python
+import datetime
+ivesta_data = input("Įveskite datą: ")
+data = datetime.datetime.strptime(ivesta_data, "%Y-%m-%d %H:%M:%S")
+skirtumas = (datetime.datetime.now() - data)
+print(skirtumas.days)
+
+# Įveskite datą: 2004-03-29 00:00:00
+# 5604
+```
+
