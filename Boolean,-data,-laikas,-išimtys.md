@@ -159,8 +159,42 @@ Ką daryti, kad programa išmestų norimą pranešimą ir nesustotų? Variantas:
 dalinys = 7
 daliklis = 0
 if daliklis == 0:
- print("Dalyba iš nulio negalima")
+    print("Dalyba iš nulio negalima")
 else:
- dalinys / daliklis
+    dalinys / daliklis
 print("Programa vykdoma toliau")
+
+# Dalyba iš nulio negalima
+# Programa vykdoma toliau
+```
+
+## Klaidų suvaldymas naudojant try/except:
+
+```python
+try:
+    7 / 0
+except:
+    print("Dalyba iš nulio negalima")
+    
+# Dalyba iš nulio negalima
+
+
+try:
+    skaicius = int(input("Įveskite skaičių: "))
+except:
+    print("Įvestas klaidingas skaičius")
+    
+# Įveskite skaičių: k11
+# Įvestas klaidingas skaičius
+
+
+try:
+    open('file.txt')
+except:
+    print("Nepavyksta atidaryti failo")
+
+print("Programa vykdoma toliau")
+
+# Nepavyksta atidaryti failo
+# Programa vykdoma toliau
 ```
