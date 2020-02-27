@@ -1,4 +1,4 @@
-## Loginis kintamasis (Boolean)
+# Loginis kintamasis (Boolean)
 
 Dvi reikšmės = True (tiesa) arba False (klaidinga)
 
@@ -54,7 +54,7 @@ print(ar_prasideda_raide_s)
 
 [https://www.pythonforbeginners.com/basics/boolean](https://www.pythonforbeginners.com/basics/boolean)
 
-## Kaip patikrinti kintamojo tipą (funkcija type):
+# Kaip patikrinti kintamojo tipą (funkcija type):
 
 ```python
 sarasas = ["Vienas", "Du", "Trys"]
@@ -78,7 +78,7 @@ print(type(loginis))
 # <class 'bool'>
 ```
 
-## Data, laikas (Datetime)
+# Data, laikas (Datetime)
 
 Datetime gali išsaugoti datą ir/arba laiką
 Tai ne kintamasis, o importuojamas modulis
@@ -142,3 +142,25 @@ print(skirtumas.days)
 # 5604
 ```
 
+## Išimtys, jų suvaldymas (su try/except/finally):
+
+```python
+7 / 0
+# ZeroDivisionError: division by zero
+
+
+skaicius = int(input("Įveskite skaičių: "))
+# Įveskite skaičių: k11
+# ValueError: invalid literal for int() with base 10: 'k11'
+```
+Ką daryti, kad programa išmestų norimą pranešimą ir nesustotų? Variantas:
+
+```python
+dalinys = 7
+daliklis = 0
+if daliklis == 0:
+ print("Dalyba iš nulio negalima")
+else:
+ dalinys / daliklis
+print("Programa vykdoma toliau")
+```
