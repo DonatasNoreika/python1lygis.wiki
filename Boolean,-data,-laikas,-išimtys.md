@@ -53,3 +53,27 @@ print(ar_prasideda_raide_s)
 ```
 
 [https://www.pythonforbeginners.com/basics/boolean](https://www.pythonforbeginners.com/basics/boolean)
+
+## Kaip patikrinti kintamojo tipą (funkcija type):
+
+```python
+sarasas = ["Vienas", "Du", "Trys"]
+skaicius = 123
+kablelis = 5.56
+zodynas = {"Mantas": 20}
+loginis = True
+```
+
+```python
+print(type(sarasas))
+print(type(skaicius))
+print(type(kablelis))
+print(type(zodynas))
+print(type(loginis))
+
+# <class 'list'>
+# <class 'int'>
+# <class 'float'>
+# <class 'dict'>
+# <class 'bool'>
+```
