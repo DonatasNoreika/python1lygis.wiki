@@ -35,3 +35,20 @@ atvirkstine_logika = not 2 * 2 == 4
 print(atvirkstine_logika)
 # False
 ```
+
+```python
+sakinys = "Sveikas, pasauli"
+print(sakinys)
+# Sveikas, pasauli
+
+
+as_tai_skaicius = sakinys.isalnum()
+print(as_tai_skaicius)
+# False
+
+
+ar_prasideda_raide_s = sakinys.startswith("S")
+print(ar_prasideda_raide_s)
+# True
+```
+
