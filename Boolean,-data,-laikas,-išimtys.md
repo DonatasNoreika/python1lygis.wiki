@@ -77,3 +77,15 @@ print(type(loginis))
 # <class 'dict'>
 # <class 'bool'>
 ```
+
+## Data, laikas (Datetime)
+
+Datetime gali išsaugoti datą ir/arba laiką
+Tai ne kintamasis, o importuojamas modulis
+
+```python
+import datetime
+x = datetime.datetime.now()
+print(x)
+# 2019-03-07 09:34:19.321528
+```
