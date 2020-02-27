@@ -198,3 +198,55 @@ print("Programa vykdoma toliau")
 # Nepavyksta atidaryti failo
 # Programa vykdoma toliau
 ```
+
+## Kuo naudingas try/except/finally naudojimas:
+
+* Leidžia pakeisti klaidų pranešimus norimu tekstu
+* Įvykus klaidai, programa nesustoja (apsaugo nuo lūžimo). Po neįvykdyto kodo, programa vykdoma toliau
+* Leidžia nuspręsti, ką daryti, atsiradus klaidai (pvz., išmesti tam tikrą pranešimą, paleisti kitą funkciją ir t.t
+
+## Kaip suvaldyti kelias išimtis:
+
+```python
+try:
+    skaicius = int(input("Įveskite skaičių: "))
+    print(7 / skaicius)
+    open('file.txt')
+except ZeroDivisionError:
+    print("Dalyba iš nulio negalima")
+except ValueError:
+    print("Įvestas klaidingas skaičius")
+except FileNotFoundError:
+    print("Nepavyko atidaryti failo")
+
+# Įveskite skaičių: k11
+# Įvestas klaidingas skaičius
+
+
+# Įveskite skaičių: 0
+# Dalyba iš nulio negalima
+
+
+# Įveskite skaičių: 7
+# 1.0
+# Nepavyko atidaryti failo
+```
+
+## Finally:
+
+```python
+try:
+    print(7 / 0)
+except:
+    print("Dalyba iš nulio negalima")
+finally:
+    print("Todėl įvykdysime daugybą: ")
+    print(7 * 7)
+print("Programa vykdoma toliau")
+
+
+# Dalyba iš nulio negalima
+# Todėl įvykdysime daugybą:
+# 49
+# Programa vykdoma toliau
+```
