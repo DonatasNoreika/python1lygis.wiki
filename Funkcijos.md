@@ -7,4 +7,8 @@ def sveikas_pasauli():
 sveikas_pasauli()
 sveikas_pasauli()
 sveikas_pasauli()
+
+# Sveikas, pasauli!
+# Sveikas, pasauli!
+# Sveikas, pasauli!
 ```
