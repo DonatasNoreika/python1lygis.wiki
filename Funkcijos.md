@@ -24,3 +24,62 @@ kvadratas(2)
 
 # 4
 ```
+
+## Funkcijos su gražinama reikšme (return):
+
+```python
+def kvadratas(skaicius):
+    kvadratu = skaicius ** 2
+    return kvadratu
+
+kvadratas(2)
+
+print(kvadratas(3))
+
+# 9
+```
+
+## Funkcijos su keliais argumentais:
+
+```python
+def skaiciu_suma(skaicius1, skaicius2, skaicius3):
+    suma = skaicius1 + skaicius2
+    daugyba = suma * skaicius3
+    return daugyba
+
+print(skaiciu_suma(2, 5, 20))
+
+# 140
+```
+
+## Funkcijos su nebūtinais argumentais:
+
+```python
+def skaiciu_suma(skaicius1, skaicius2, skaicius3 = 1):
+    suma = skaicius1 + skaicius2
+    daugyba = suma * skaicius3
+    return daugyba
+
+print(skaiciu_suma(2, 5, 4))
+# 28
+
+print(skaiciu_suma(2, 5))
+# 7
+```
+
+## Funkcijos su neribotais argumentais:
+
+```python
+def daug_kvadratu(*args):
+    for skaicius in args:
+        print(skaicius*2)
+
+daug_kvadratu(4, 5, 7, 8, 9, 10)
+
+# 8
+# 10
+# 14
+# 16
+# 18
+# 20
+```
