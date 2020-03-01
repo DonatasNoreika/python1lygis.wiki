@@ -83,3 +83,34 @@ daug_kvadratu(4, 5, 7, 8, 9, 10)
 # 18
 # 20
 ```
+
+```python
+def spausdinti_reiksmes(**kwargs):
+    for raktas, reiksme in kwargs.items():
+        print(raktas, reiksme)
+
+
+spausdinti_reiksmes(vardas="Tomas", pavarde="Rutkauskas", lytis="Vyras", amzius=29,
+                    daiktai=["Telefonas", "Ausinės", "Krepšys"])
+
+# vardas Tomas
+# pavarde Rutkauskas
+# lytis Vyras
+# amzius 29
+# daiktai ['Telefonas', 'Ausinės', 'Krepšys']
+```
+
+```python
+def spausdinti_reiksmes(skaicius1, skaicius2, *args):
+    print("Skaičių suma: ", skaicius1 + skaicius2)
+    for vienas in args:
+        print(vienas)
+
+
+spausdinti_reiksmes(5, 2, "Labas", 5.26)
+
+# Skaičių suma:  7
+# Labas
+# 5.26
+```
+
