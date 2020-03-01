@@ -242,3 +242,31 @@ for vienas in keliamieji:
 # 2092
 # 2096
 ```
+
+# Užduotys
+
+## 1 užduotis
+
+Sukurti ir paleisti funkcijas, kurios:
+* Sudėtų ir atspausdintų visus paduotus skaičius
+* Atspausdintų didžiausią iš kelių paduotų skaičių
+* Išrikiuotų paduoto stringo žodžius nuo paskutinio iki pirmojo
+* Patikrintų ir atspausdintų, ar paduotas skaičius yra paduotame sąraše
+* Atspausdintų, kiek paduotame stringe yra žodžių, skaičių, didžiųjų ir mažųjų raidžių
+* Atspausdintų visus paduoto rėžio (nuo... iki) lyginius skaičius
+
+## 2 užduotis
+
+Parašyti programą, kuri:
+* Leistų vartotojui įvesti sumą, išleistą restorane
+* Turėtų funkciją, kuri prie sumos pridėtų mokesčius (21 proc. PVM)
+* Turėtų funkciją, kuri prie sumos su PVM pridėtų arbatpinigius (15 proc.)
+
+Programa turėtų pridėti prie įvestos sumos mokesčius, arbatpinigius (panaudojant funkcijas) ir atspausdinti bendrą sumą
+
+## 3 užduotis
+
+Pagal 3 paskaitos 5 užduotį parašyti programą, kuri:
+* Leistų vartotojui įvesti metų rėžį (nuo...iki)
+* Turėtų funkciją, kuri įvestu metus priimtų kaip argumentus
+* Funkcija atspausdintų visus keliamuosius metus pagal duotus argumentus
