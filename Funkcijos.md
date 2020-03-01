@@ -125,5 +125,13 @@ def funkcija():
     print(suma)
 
 kita_suma = globalus + lokalus
+print(kita_suma)
+
+# NameError: name 'lokalus' is not defined
 ```
 
+```python
+funkcija()
+
+# 22
+```
