@@ -114,3 +114,16 @@ spausdinti_reiksmes(5, 2, "Labas", 5.26)
 # 5.26
 ```
 
+## Globalūs ir lokalūs argumentai
+
+```python
+globalus = 10
+
+def funkcija():
+    lokalus = 12
+    suma = globalus + lokalus
+    print(suma)
+
+kita_suma = globalus + lokalus
+```
+
