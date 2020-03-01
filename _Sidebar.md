@@ -10,3 +10,6 @@
 
 ## 3 pamoka
 [Boolean, data, laikas, išimtys](https://github.com/DonatasNoreika/python1lygis/wiki/Boolean,-data,-laikas,-i%C5%A1imtys)
+
+## 4 pamoka
+[Funkcijos](https://github.com/DonatasNoreika/python1lygis/wiki/Funkcijos)
