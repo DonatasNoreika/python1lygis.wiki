@@ -227,3 +227,36 @@ print(pasisveikinimas.upper())
 ```
 
 [https://www.youtube.com/watch?v=YfleC1nWM6A](https://www.youtube.com/watch?v=YfleC1nWM6A)
+
+# Užduotys
+
+## 1 užduotis:
+
+Parašyti klasę Sakinys, kuri turi savybę tekstas ir metodus, kurie:
+* Gražina tekstą atbulai
+* Gražina tekstą mažosiomis raidėmis
+* Gražina tekstą didžiosiomis raidėmis
+* Gražina žodį pagal nurodytą eilės numerį
+* Gražina, kiek tekste yra nurodytų simbolių arba žodžių
+* Gražina tekstą su pakeistu nurodytu žodžiu arba simboliu
+* Atspausdina, kiek sakinyje yra žodžių, skaičių, didžiųjų ir mažųjų raidžių
+
+Susikurti kelis klasės objektus ir išbandyti visus metodus
+
+## 2 užduotis:
+
+Sukurti klasę, kuri turėtų savybę sukaktis (galima atskirai įvesti metus, mėnesius ir kt.) ir metodus, kurie:
+* Gražina, kiek nuo įvestos sukakties praėjo metų, savaičių, dienų, valandų, minučių, sekundžių
+* Gražina, ar nurodytos sukakties metai buvo keliamieji
+* Atima iš nurodytos datos nurodytą kiekį dienų ir gražina naują datą
+* Prideda prie nurodytos datos nurodytą kiekį dienų ir gražina naują datą
+
+## 3 užduotis:
+
+* Perdaryti 1 užduotį taip, kad jei kuriant objektą, nepaduodamas joks tekstas, veiksmai turi būti atliekami su „Zen of Python“ tekstu
+* Perdaryti 2 užduotį taip, kad jei kuriant objektą, nepaduodamas jokia data, veiksmai turi būti atliekami su programuotojo gimtadieniu
+
+## 4 užduotis:
+
+* Perdaryti 1 užduotį taip, kad spausdinant sakinio objektą, spausdintų ne objekto adresą, o įvestą tekstą
+* Perdaryti 2 užduotį taip, kad spausdinant datos objektą, spausdintų ne objekto adresą, o įvestą datą
