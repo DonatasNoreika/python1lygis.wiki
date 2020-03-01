@@ -160,3 +160,35 @@ print(kate5.miaukseti("Murrrr", 5))
 # MurrrrMurrrrMurrrrMurrrrMurrrr
 ```
 
+## Kaip pakeisti objekto spausdinimą (__str__ metodas):
+
+```python
+class Kate:
+    def __init__(self, spalva, kojos):
+        self.spalva = spalva
+        self.kojos = kojos
+```
+
+```python
+kate5 = Kate("Juoda", 4)
+print(kate5)
+
+# <__main__.Kate object at 0x000001CADACB6940>
+```
+
+```python
+class Kate:
+    def __init__(self, spalva, kojos):
+        self.spalva = spalva
+        self.kojos = kojos
+
+    def __str__(self):
+        return f"Spalva: {self.spalva}, kojos: {self.kojos}"
+```
+
+```python
+kate5 = Kate("Juoda", 4)
+print(kate5)
+
+# Spalva: Juoda, kojos: 4
+```
