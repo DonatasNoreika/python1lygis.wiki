@@ -137,3 +137,26 @@ print(kate4.spalva, kate4.kojos)
 
 # Juoda 4
 ```
+
+## Kaip sukurti metodą su skirtingu kiekiu argumentų:
+
+```python
+class Kate:
+    def __init__(self, spalva, kojos):
+        self.spalva = spalva
+        self.kojos = kojos
+
+    def miaukseti(self, zinute = "Miau", kiekis = 1):
+        print(zinute * kiekis)
+```
+
+```python
+kate5 = Kate("Juoda", 4)
+
+print(kate5.miaukseti())
+# Miau
+
+print(kate5.miaukseti("Murrrr", 5))
+# MurrrrMurrrrMurrrrMurrrrMurrrr
+```
+
