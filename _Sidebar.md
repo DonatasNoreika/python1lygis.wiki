@@ -13,3 +13,6 @@
 
 ## 4 pamoka
 [Funkcijos](https://github.com/DonatasNoreika/python1lygis/wiki/Funkcijos)
+
+## 5 pamoka
+[Objektinis programavimas](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(I-dalis),-klas%C4%97s)
