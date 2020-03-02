@@ -245,6 +245,15 @@ for vienas in keliamieji:
 
 # Užduotys
 
+Sukurkite ir išsibandykite funkcijas, kurios:
+1. Gražinti trijų paduotų skaičių sumą.
+2. Gražintų paduoto skaičių sąrašo sumą.
+3. Gražintų paduotą stringą atbulai.
+4. Gražintų, kiek paduotame stringe yra didžiųjų ir mažųjų raidžių, skaičių.
+5. Gražintų sąrašą tik su unikaliais paduoto sąrašo elementais.
+6. Gražintų, ar įvestas skaičius yra pirminis.
+
+
 ## 1 užduotis
 
 Sukurti ir paleisti funkcijas, kurios:
