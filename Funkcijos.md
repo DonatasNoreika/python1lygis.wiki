@@ -245,12 +245,7 @@ for vienas in keliamieji:
 
 # Užduotys
 
-## 1 užduotis (pagal ankstesnes užduotis)
-Sukurkite ir išsibandykite funkcijas, kurios:
-1. Gražina, ar paduoti metai yra keliamieji, ar ne.
-2. Gražina, kiek nuo paduotos sukakties praėjo metų, mėnesių, dienų, valandų, minučių, sekundžių..
-
-## 2 užduotis
+## 1 užduotis
 Sukurkite ir išsibandykite funkcijas, kurios:
 1. Gražinti trijų paduotų skaičių sumą.
 2. Gražintų paduoto sąrašo iš skaičių, sumą.
@@ -258,12 +253,12 @@ Sukurkite ir išsibandykite funkcijas, kurios:
 4. Gražintų paduotą stringą atbulai.
 5. Atspausdintų, kiek paduotame stringe yra žodžių, didžiųjų ir mažųjų raidžių, skaičių.
 6. Gražintų sąrašą tik su unikaliais paduoto sąrašo elementais.
-7. Gražintų, ar įvestas skaičius yra pirminis.
+7. Gražintų, ar paduotas skaičius yra pirminis.
 8. Išrikiuotų paduoto stringo žodžius nuo paskutinio iki pirmojo
+9. Gražina, ar paduoti metai yra keliamieji, ar ne.
+10. Gražina, kiek nuo paduotos sukakties praėjo metų, mėnesių, dienų, valandų, minučių, sekundžių.
 
-## 4 užduotis
-
-Pagal 3 paskaitos 5 užduotį parašyti programą, kuri:
-* Leistų vartotojui įvesti metų rėžį (nuo...iki)
-* Turėtų funkciją, kuri įvestu metus priimtų kaip argumentus
-* Funkcija atspausdintų visus keliamuosius metus pagal duotus argumentus
+## 2 užduotis
+# Sukurti funkciją, kuri patikrintų, ar paduotas Lietuvos piliečio asmens kodas yra validus
+# Sukurti programą, kuri patikrintų, ar vartotojo įvestas asmens kodas yra validus (panaudojus anksčiau sukurtą funkciją)
+# Padaryti, kad programa sugeneruotų teisingą asmens kodą pagal įvestą lytį, gimimo datą ir eilės numerį).
