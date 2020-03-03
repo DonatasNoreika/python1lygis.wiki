@@ -245,35 +245,23 @@ for vienas in keliamieji:
 
 # Užduotys
 
+## 1 užduotis (pagal ankstesnes užduotis)
 Sukurkite ir išsibandykite funkcijas, kurios:
-1. Gražinti trijų paduotų skaičių sumą.
-2. Gražintų paduoto skaičių sąrašo sumą.
-3. Gražintų paduotą stringą atbulai.
-4. Gražintų, kiek paduotame stringe yra didžiųjų ir mažųjų raidžių, skaičių.
-5. Gražintų sąrašą tik su unikaliais paduoto sąrašo elementais.
-6. Gražintų, ar įvestas skaičius yra pirminis.
-
-
-## 1 užduotis
-
-Sukurti ir paleisti funkcijas, kurios:
-* Sudėtų ir atspausdintų visus paduotus skaičius
-* Atspausdintų didžiausią iš kelių paduotų skaičių
-* Išrikiuotų paduoto stringo žodžius nuo paskutinio iki pirmojo
-* Patikrintų ir atspausdintų, ar paduotas skaičius yra paduotame sąraše
-* Atspausdintų, kiek paduotame stringe yra žodžių, skaičių, didžiųjų ir mažųjų raidžių
-* Atspausdintų visus paduoto rėžio (nuo... iki) lyginius skaičius
+1. Gražina, ar paduoti metai yra keliamieji, ar ne.
+2. Gražina, kiek nuo paduotos sukakties praėjo metų, mėnesių, dienų, valandų, minučių, sekundžių..
 
 ## 2 užduotis
+Sukurkite ir išsibandykite funkcijas, kurios:
+1. Gražinti trijų paduotų skaičių sumą.
+2. Gražintų paduoto sąrašo iš skaičių, sumą.
+3. Atspausdintų didžiausią iš kelių paduotų skaičių (panaudojant *args).
+4. Gražintų paduotą stringą atbulai.
+5. Atspausdintų, kiek paduotame stringe yra žodžių, didžiųjų ir mažųjų raidžių, skaičių.
+6. Gražintų sąrašą tik su unikaliais paduoto sąrašo elementais.
+7. Gražintų, ar įvestas skaičius yra pirminis.
+8. Išrikiuotų paduoto stringo žodžius nuo paskutinio iki pirmojo
 
-Parašyti programą, kuri:
-* Leistų vartotojui įvesti sumą, išleistą restorane
-* Turėtų funkciją, kuri prie sumos pridėtų mokesčius (21 proc. PVM)
-* Turėtų funkciją, kuri prie sumos su PVM pridėtų arbatpinigius (15 proc.)
-
-Programa turėtų pridėti prie įvestos sumos mokesčius, arbatpinigius (panaudojant funkcijas) ir atspausdinti bendrą sumą
-
-## 3 užduotis
+## 4 užduotis
 
 Pagal 3 paskaitos 5 užduotį parašyti programą, kuri:
 * Leistų vartotojui įvesti metų rėžį (nuo...iki)
