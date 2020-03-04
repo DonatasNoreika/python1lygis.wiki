@@ -254,6 +254,40 @@ for kate in kates:
 # Balta 4
 # Pilka 4
 ```
+## Kad nereikėtų taip kartotis:
+
+```python
+class Kate:
+    def __init__(self, spalva, kojos):
+        self.spalva = spalva
+        self.kojos = kojos
+
+
+class Kates:
+    def __init__(self):
+        self.kates = []
+
+
+    def sukurti_kate(self, spalva, kojos):
+        kate = Kate(spalva, kojos)
+        kates.append(kate)
+
+
+    def atspausdinti_kates(self):
+        for kate in kates:
+            print(kate.spalva, kate.kojos)
+
+kates = Kates()
+
+kates.sukurti_kate("Juoda", 4)
+kates.sukurti_kate("Balta", 4)
+kates.sukurti_kate("Pilka", 4)
+kates.atspausdinti_kates()
+
+# Juoda 4
+# Balta 4
+# Pilka 4
+```
 
 # Užduotys
 
