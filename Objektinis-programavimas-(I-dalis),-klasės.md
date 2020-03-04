@@ -228,6 +228,33 @@ print(pasisveikinimas.upper())
 
 [https://www.youtube.com/watch?v=YfleC1nWM6A](https://www.youtube.com/watch?v=YfleC1nWM6A)
 
+## Kaip objektus sudėti į masyvą ir iš jo išimti:
+
+```python
+class Kate:
+    def __init__(self, spalva, kojos):
+        self.spalva = spalva
+        self.kojos = kojos
+
+
+kates = []
+
+kate1 = Kate("Juoda", 4)
+kate2 = Kate("Balta", 4)
+kate3 = Kate("Pilka", 4)
+
+kates.append(kate1)
+kates.append(kate2)
+kates.append(kate3)
+
+for kate in kates:
+    print(kate.spalva, kate.kojos)
+
+# Juoda 4
+# Balta 4
+# Pilka 4
+```
+
 # Užduotys
 
 ## 1 užduotis:
