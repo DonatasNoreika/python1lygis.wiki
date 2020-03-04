@@ -260,3 +260,19 @@ Sukurti klasę, kuri turėtų savybę sukaktis (galima atskirai įvesti metus, m
 
 * Perdaryti 1 užduotį taip, kad spausdinant sakinio objektą, spausdintų ne objekto adresą, o įvestą tekstą
 * Perdaryti 2 užduotį taip, kad spausdinant datos objektą, spausdintų ne objekto adresą, o įvestą datą
+
+## 5 užduotis:
+
+Padaryti minibiudžeto programą, kuri:
+* Leistų vartotojui įvesti pajamas
+* Leistų vartotojui įvesti išlaidas
+* Leistų vartotojui parodyti pajamų/išlaidų balansą
+* Leistų vartotojui parodyti biudžeto ataskaitą (visus pajamų ir išlaidų įrašus su sumomis)
+
+* Programa turi turėti klasę _Irasas_, kuri turėtų argumentus Tipas (_Pajamos_ arba _Išlaidos_). Galima prirašyti __str__ metodą, kuris gražintų, kaip bus atvaizduojamas spausdinamas objektas.
+* Programa turi turėti klasę _Biudzetas_, kurioje būtų:
+1. Metodas __init__, kuriame sukurtas tuščias sąrašas _zurnalas_, į kurį bus dedami sukurti pajamų ir išlaidų objektai
+2. Metodas prideti_pajamu_irasa(self, suma), kuris priimtų paduotą sumą, sukurtų pajamų objektą ir įdėtų jį į biudžeto žurnalą
+3. Metodas prideti_islaidu_irasa(self, suma), kuris priimtų paduotą sumą, sukurtų išlaidų objektą ir įdėtų jį į biudžeto žurnalą
+4. Metodas gauti_balansą(self), kuris gražintų žurnale laikomų pajamų ir išlaidų balansą.
+5. Metodas parodyti_ataskaita(self), kuris atspausdintų visus pajamų ir išlaidų įrašus (nurodydamas kiekvieno įrašo tipą ir sumą).
