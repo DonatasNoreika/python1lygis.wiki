@@ -270,11 +270,11 @@ class Kates:
 
     def sukurti_kate(self, spalva, kojos):
         kate = Kate(spalva, kojos)
-        kates.append(kate)
+        self.kates.append(kate)
 
 
     def atspausdinti_kates(self):
-        for kate in kates:
+        for kate in self.kates:
             print(kate.spalva, kate.kojos)
 
 kates = Kates()
