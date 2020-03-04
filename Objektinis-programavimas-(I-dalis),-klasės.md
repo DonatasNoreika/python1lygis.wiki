@@ -329,6 +329,7 @@ Padaryti minibiudžeto programą, kuri:
 * Leistų vartotojui įvesti išlaidas
 * Leistų vartotojui parodyti pajamų/išlaidų balansą
 * Leistų vartotojui parodyti biudžeto ataskaitą (visus pajamų ir išlaidų įrašus su sumomis)
+* Leistų vartotojui išeiti iš programos
 
 ***
 
