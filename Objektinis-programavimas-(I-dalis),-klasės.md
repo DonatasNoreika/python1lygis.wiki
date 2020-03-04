@@ -288,6 +288,43 @@ kates.atspausdinti_kates()
 # Balta 4
 # Pilka 4
 ```
+## Dar vienas variantas:
+
+```python
+class Kate:
+    def __init__(self, spalva, kojos):
+        self.spalva = spalva
+        self.kojos = kojos
+
+    def __repr__(self):
+        return f"Katė: spalva - {self.spalva}, kojų kiekis {self.kojos}"
+
+
+kates = []
+
+
+def irasyti_kate(nauja_spalva, nauja_kojos):
+    nauja_kate = Kate(nauja_spalva, nauja_kojos)
+    kates.append(nauja_kate)
+
+
+def pavaizduoti_visas_kates():
+    for viena_kate in kates:
+        print(viena_kate)
+
+
+while True:
+    variantas = int(input("Pasirinkite veiksmą: 1 - įveskite katę, 2 - peržiūrėti kates"))
+    if variantas == 1:
+        spalva = input("Įveskite katės spalvą")
+        kojos = input("Įveskite katės kojų kiekį")
+        irasyti_kate(spalva, kojos)
+    if variantas == 2:
+        pavaizduoti_visas_kates()
+    if variantas == 0:
+        break
+
+```
 
 # Užduotys
 
