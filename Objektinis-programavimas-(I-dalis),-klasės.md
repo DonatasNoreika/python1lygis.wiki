@@ -370,7 +370,7 @@ Padaryti minibiudžeto programą, kuri:
 
 ***
 
-* Programa turi turėti klasę _Irasas_, kuri turėtų argumentus Tipas (_Pajamos_ arba _Išlaidos_). Galima prirašyti __str__ metodą, kuris gražintų, kaip bus atvaizduojamas spausdinamas objektas.
+* Programa turi turėti klasę _Irasas_, kuri turėtų argumentus _tipas_ (_Pajamos_ arba _Išlaidos_) ir _suma_. Galima prirašyti __str__ metodą, kuris gražintų, kaip bus atvaizduojamas spausdinamas objektas.
 * Programa turi turėti klasę _Biudzetas_, kurioje būtų:
 1. Metodas __init__, kuriame sukurtas tuščias sąrašas _zurnalas_, į kurį bus dedami sukurti pajamų ir išlaidų objektai
 2. Metodas prideti_pajamu_irasa(self, suma), kuris priimtų paduotą sumą, sukurtų pajamų objektą ir įdėtų jį į biudžeto žurnalą
