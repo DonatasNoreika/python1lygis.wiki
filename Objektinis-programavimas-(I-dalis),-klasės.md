@@ -269,6 +269,8 @@ Padaryti minibiudžeto programą, kuri:
 * Leistų vartotojui parodyti pajamų/išlaidų balansą
 * Leistų vartotojui parodyti biudžeto ataskaitą (visus pajamų ir išlaidų įrašus su sumomis)
 
+***
+
 * Programa turi turėti klasę _Irasas_, kuri turėtų argumentus Tipas (_Pajamos_ arba _Išlaidos_). Galima prirašyti __str__ metodą, kuris gražintų, kaip bus atvaizduojamas spausdinamas objektas.
 * Programa turi turėti klasę _Biudzetas_, kurioje būtų:
 1. Metodas __init__, kuriame sukurtas tuščias sąrašas _zurnalas_, į kurį bus dedami sukurti pajamų ir išlaidų objektai
