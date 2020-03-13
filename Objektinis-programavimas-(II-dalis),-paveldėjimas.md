@@ -76,3 +76,25 @@ vezlys.begti()
 
 # Aš lėtai einu, ne bėgu
 ```
+
+Kaip pasiekti tėvinės klasės metodą:
+
+```python
+class Gyvunas():
+    def __init__(self, vardas, spalva):
+        self.vardas = vardas
+        self.spalva = spalva
+
+    def begti(self):
+        print("Bėgu")
+
+
+class Vezlys(Gyvunas):
+    def begti(self):
+        super().begti()
+        print("Aš lėtai einu, ne bėgu")
+
+
+vezlys = Vezlys("Tadas", "Rudas")
+vezlys.begti()
+```
