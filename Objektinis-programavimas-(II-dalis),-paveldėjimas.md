@@ -98,3 +98,28 @@ class Vezlys(Gyvunas):
 vezlys = Vezlys("Tadas", "Rudas")
 vezlys.begti()
 ```
+
+## Kaip vaikinei klasei pridėti papildomas savybes:
+
+```python
+class Tevas:
+    def __init__(self, vardas, pavarde):
+        self.vardas = vardas
+        self.pavarde = pavarde
+
+
+class Vaikas(Tevas):
+    def __init__(self, vardas, pavarde, mokymosi_istaiga):
+        super().__init__(vardas, pavarde)
+        self.mokymosi_istaiga = mokymosi_istaiga
+
+
+tevas = Tevas("Rokas", "Budreika")
+vaikas = Vaikas("Urtė", "Budreikaitė", "Čiurlionio menų gimnazija")
+
+print(tevas.mokymosi_istaiga)
+# AttributeError: 'Tevas' object has no attribute 'mokymosi_istaiga'
+
+print(vaikas.mokymosi_istaiga)
+# Čiurlionio menų gimnazija
+```
