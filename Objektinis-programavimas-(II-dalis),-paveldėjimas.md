@@ -1,4 +1,4 @@
-# Objektinis programavimas (II dalis), paveldejimas
+# Objektinis programavimas (II dalis), paveldėjimas
 
 3. **Paveldėjimas (Inheritance)** – galimybė apjungti panašių objektų
 funkcionalumą, naudojant tėvines klases. Tai leidžia nekartoti panašaus
