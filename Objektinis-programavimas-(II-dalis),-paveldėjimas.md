@@ -33,4 +33,24 @@ vezlys.begti()
 vezlys.miaukseti()
 
 # AttributeError: 'Gyvunas' object has no attribute 'miaukseti'
+
+
+kate1 = Kate("Mūza", "Pilka")
+suo1 = Suo("Čakas", "Baltas")
+
+kate1.begti()
+
+# Bėgu
+
+kate1.miaukseti()
+
+# Miau
+
+kate1.loti()
+
+# AttributeError: 'Kate' object has no attribute 'loti'
+
+suo1.loti()
+
+# Au
 ```
