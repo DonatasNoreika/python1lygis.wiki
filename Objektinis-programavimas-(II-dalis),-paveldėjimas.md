@@ -1,9 +1,6 @@
 # Objektinis programavimas (II dalis), paveldėjimas
 
-**3. Paveldėjimas (Inheritance)** – galimybė apjungti panašių objektų
-funkcionalumą, naudojant tėvines klases. Tai leidžia nekartoti panašaus
-ar to paties kodo. Taip pat nekeičiant paties objekto kodo, papildyti arba
-keisti jo funkcionalumą.
+**3. Paveldėjimas (Inheritance)** – galimybė apjungti panašių objektų funkcionalumą, naudojant tėvines klases. Tai leidžia nekartoti panašaus ar to paties kodo. Taip pat nekeičiant paties objekto kodo, papildyti arba keisti jo funkcionalumą.
 
 ```python
 class Gyvunas():
@@ -54,3 +51,6 @@ suo1.loti()
 
 # Au
 ```
+
+**4. Polimorfizmas (Polymorphism)** – galimybė operacijas (metodus) vykdyti skirtingai, priklausomai nuo konkrečios klasės (ar duomenų tipo) realizacijos, metodo kvietėjui nežinant apie tuos skirtumus. Tai pasiekiama perrašant tam tikrus metodus vaikinėse klasėse.
+
