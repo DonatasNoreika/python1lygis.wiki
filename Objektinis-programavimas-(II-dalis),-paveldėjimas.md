@@ -54,3 +54,23 @@ suo1.loti()
 
 **4. Polimorfizmas (Polymorphism)** – galimybė operacijas (metodus) vykdyti skirtingai, priklausomai nuo konkrečios klasės (ar duomenų tipo) realizacijos, metodo kvietėjui nežinant apie tuos skirtumus. Tai pasiekiama perrašant tam tikrus metodus vaikinėse klasėse.
 
+Metodo (funkcijos) perrašymas (Overriding):
+
+```python
+class Gyvunas():
+    def __init__(self, vardas, spalva):
+        self.vardas = vardas
+        self.spalva = spalva
+
+    def begti(self):
+        print("Bėgu")
+
+
+class Vezlys(Gyvunas):
+    def begti(self):
+        print("Aš lėtai einu, ne bėgu")
+
+
+vezlys = Vezlys("Tadas", "Rudas")
+vezlys.begti()
+```
