@@ -73,4 +73,6 @@ class Vezlys(Gyvunas):
 
 vezlys = Vezlys("Tadas", "Rudas")
 vezlys.begti()
+
+# Aš lėtai einu, ne bėgu
 ```
