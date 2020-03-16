@@ -20,4 +20,5 @@
 ## 6 pamoka
 [Objektinis programavimas (II dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(II-dalis),-paveld%C4%97jimas)
 
-
+## 7 pamoka
+[Darbas su katalogais ir failais](https://github.com/DonatasNoreika/python1lygis/wiki/Darbas-su-katalogais-ir-failais)
