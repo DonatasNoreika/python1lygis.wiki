@@ -345,6 +345,8 @@ with open("logo.png", 'rb') as r_failas:
 # Kaip į failą išsaugoti kintamuosius/objektus
 (modulis pickle)
 
+## Išsaugome kintamąjį
+
 Įrašymas:
 ```python
 import pickle
@@ -356,7 +358,6 @@ with open("a.pkl", "wb") as pickle_out:
 ```
 
 Nuskaitymas:
-
 ```python
 import pickle
 
@@ -366,4 +367,55 @@ with open("a.pkl", "rb") as pickle_in:
 print(naujas_a)
 
 # 1024
+```
+
+## Išsaugome masyvą:
+
+Įrašymas:
+```python
+import pickle
+
+zodynas = {1:"Pirmas", 2:"Antras", 3:"Trečias"}
+
+with open("zodynas.pkl", "wb") as pickle_out:
+    pickle.dump(zodynas, pickle_out)
+```
+
+Nuskaitymas:
+```python
+import pickle
+
+with open("zodynas.pkl", "rb") as pickle_in:
+    naujas_zodynas = pickle.load(pickle_in)
+
+print(naujas_zodynas)
+
+# {1: 'Pirmas', 2: 'Antras', 3: 'Trečias'}
+```
+
+## Išsaugome objektą (Pickle):
+
+Įrašymas:
+```python
+import pickle
+
+class Auto:
+    def __init__(self, brand, model):
+        self.brand = brand
+        self.model = model
+
+tesla = Auto("Tesla", "Model Y")
+
+with open("tesla.pkl", "wb") as pickle_out:
+    pickle.dump(tesla, pickle_out)
+```
+
+Nuskaitymas:
+```python
+with open("tesla.pkl", "rb") as pickle_in:
+    nauja_tesla = pickle.load(pickle_in)
+
+print(nauja_tesla.brand, nauja_tesla.model)
+
+# Tesla Model Y
 ```
