@@ -101,6 +101,8 @@ Kaip sukurti tekstinį failą:
 with open("failas.txt", 'w') as failas:
     failas.write("Sveikas, pasauli!")
 ```
+> Sveikas, pasauli!
+
 arba (kitas būdas, kurio geriau nenaudoti):
 
 ```python
@@ -147,26 +149,22 @@ Sprendimas:
 ```python
 with open("failas.txt", 'w', encoding="utf-8") as failas:
     failas.write("Čia yra pirmas failo sakinys")
-
-# Faile: 
-# Čia yra pirmas failo sakinys
 ```
+> Čia yra pirmas failo sakinys
 
 Kaip nuskaityti failą su lietuviškais rašmenimis:
 
 ```python
 with open("failas.txt", 'r') as failas:
     print(failas.read())
-
-# ÄŒia yra pirmas failo sakinys
 ```
+> ÄŒia yra pirmas failo sakinys
 
 ```python
 with open("failas.txt", 'r', encoding="utf-8") as failas:
     print(failas.read())
-
-# Čia yra pirmas failo sakinys
 ```
+> Čia yra pirmas failo sakinys
 
 Kaip pridėti, o ne perrašyti failo eilutę:
 
@@ -178,10 +176,8 @@ with open("failas.txt", 'w', encoding="utf-8") as failas:
 
 with open("failas.txt", 'w', encoding="utf-8") as failas:
     failas.write("Čia yra antras sakinys \n")
-
-# Faile: 
-# Čia yra antras sakinys
 ```
+> Čia yra antras sakinys
 
 Sprendimas:
 
@@ -193,6 +189,7 @@ with open("failas.txt", 'a', encoding="utf-8") as failas:
     failas.write("Čia yra antras sakinys \n")
 ```
 > Čia yra pirmas sakinys
+
 > Čia yra antras sakinys
 
 Kaip perrašyti tekstą norimoje vietoje:
