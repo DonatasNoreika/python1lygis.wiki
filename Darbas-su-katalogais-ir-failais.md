@@ -511,3 +511,39 @@ Patarimai:
 * Kai kur galima panaudoti funkcijas iš praeitų pamokų
 
 ## 2 užduotis
+
+Sukurti klasę, kuri kaip savybę pasiimtų tekstą, kurį apdoros
+Šioje klasėje sukurti metodus, kurie įvykdytų 1 užduotyje aprašytus punktus (įrašytų paduotą tekstą į failą, pridėtų prie jo datą ir laiką, pakeistų jame tekstą, atspausdintų atbulai ir t.t.)
+Sukurti klasės objektą ir išbandyti visus sukurtus metodus
+Metodas, keičiantis tekstą, turėtų kaip argumentus pasiimti norimą keisti tekstą ir tą, į kurį norima pakeisti
+
+* Visa logika turi būti klasėje.
+* Visi metodai turi pasiekiami sukūrus objektą, kaip savybę paduodant jam tekstą, ir pasiekiant jo metodus per objektas.metodas()
+
+## 3 užduotis
+
+Sukurti programą, kuri:
+* Leistų vartotojui įvesti norimą eilučių kiekį
+* Įrašytų įvestą tekstą atskiromis eilutėmis į failą
+* Leistų vartotojui įrašyti norimą kuriamo failo pavadinimą
+
+Patarimai:
+* Sukurti while ciklą, kuris užsibaigtų tik įvedus vartotojui tuščią eilutę (nuspaudus ENTER)
+
+## 4 užduotis
+Sukurti programą, kuri:
+* Kompiuterio darbalaukyje (Desktop) sukurtų katalogą „Naujas Katalogas“
+* Šiame kataloge sukurtų tekstinį failą, kuriame būtų šiandienos data ir laikas
+* Atspausdintų šio tekstinio failo sukūrimo datą ir dydį baitais
+
+Patarimai:
+* Failo sukūrimo datą galima pasiekti per os.stat(„Failas.txt“).st_ctime
+
+## 5 užduotis
+Sukurti programą, kuri:
+* Turėtų klasę Darbuotojas su savybėmis Vardas, Pavardė, Atlyginimas
+* Inicijuoti kelis darbuotojų objektus ir išsaugoti juos faile su Pickle
+* Kitame faile nuskaityti objektus iš Pickle failo, ir atspausdinti visų jų savybes (kitame faile galima nukopijuoti klasės kodą)
+
+Patarimas:
+* import pickle
