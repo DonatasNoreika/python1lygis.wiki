@@ -228,5 +228,45 @@ Kaip nuskaityti failą po vieną eilutę:
 > Čia yra aštuntas sakinys
 
 > Čia yra devintas sakinys
+
 > Čia yra dešimtas sakinys
 
+```python
+with open("failas.txt", 'r', encoding="utf-8") as failas:
+    print(failas.readline())
+    print(failas.readline())
+    print(failas.readline())
+
+# Čia yra pirmas sakinys
+# Čia yra antras sakinys
+# Čia yra trečias sakinys
+```
+
+arba:
+
+```python
+with open("failas.txt", 'r', encoding="utf-8") as failas:
+    print(failas.readlines())
+
+# ['Čia yra pirmas sakinys \n', 'Čia yra antras sakinys \n', 'Čia
+# yra trečias sakinys \n', 'Čia yra ketvirtas sakinys \n', 'Čia yra
+# penktas sakinys \n', 'Čia yra šeštas sakinys \n', 'Čia yra septintas
+# sakinys \n', 'Čia yra aštuntas sakinys \n', 'Čia yra devintas sakinys \
+# n', 'Čia yra dešimtas sakinys \n']
+```
+
+Iteravimas per failo eilutes:
+
+```python
+with open("failas.txt", 'r', encoding="utf-8") as failas:
+    for eilute in failas:
+        print(eilute)
+
+# Čia yra pirmas sakinys
+
+# Čia yra antras sakinys
+
+# Čia yra trečias sakinys
+
+# Čia yra ketvirtas sakinys
+```
