@@ -48,3 +48,20 @@ print(os.listdir())
 
 # ['Demo katalogas', 'Naujas katalogas', 'paveikslelis.jpg', 'tekstas.txt']
 ```
+
+Kaip sužinoti failo/katalogo informaciją:
+
+```python
+print(os.stat("Demo Katalogas"))
+```
+arba:
+
+```python
+print(os.stat("naujas_tekstas.txt"))
+
+# os.stat_result(st_mode=33206,
+# st_ino=11258999068714091, st_dev=987816996,
+# st_nlink=1, st_uid=0, st_gid=0, st_size=279,
+# st_atime=1553103727, st_mtime=1553072965,
+# st_ctime=1553101362)
+```
