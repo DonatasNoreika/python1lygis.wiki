@@ -512,10 +512,10 @@ Patarimai:
 
 ## 2 užduotis
 
-Sukurti klasę, kuri kaip savybę pasiimtų tekstą, kurį apdoros
-Šioje klasėje sukurti metodus, kurie įvykdytų 1 užduotyje aprašytus punktus (įrašytų paduotą tekstą į failą, pridėtų prie jo datą ir laiką, pakeistų jame tekstą, atspausdintų atbulai ir t.t.)
-Sukurti klasės objektą ir išbandyti visus sukurtus metodus
-Metodas, keičiantis tekstą, turėtų kaip argumentus pasiimti norimą keisti tekstą ir tą, į kurį norima pakeisti
+* Sukurti klasę, kuri kaip savybę pasiimtų tekstą, kurį apdoros
+* Šioje klasėje sukurti metodus, kurie įvykdytų 1 užduotyje aprašytus punktus (įrašytų paduotą tekstą į failą, pridėtų prie jo datą ir laiką, pakeistų jame tekstą, atspausdintų atbulai ir t.t.)
+* Sukurti klasės objektą ir išbandyti visus sukurtus metodus
+* Metodas, keičiantis tekstą, turėtų kaip argumentus pasiimti norimą keisti tekstą ir tą, į kurį norima pakeisti
 
 * Visa logika turi būti klasėje.
 * Visi metodai turi pasiekiami sukūrus objektą, kaip savybę paduodant jam tekstą, ir pasiekiant jo metodus per objektas.metodas()
