@@ -133,3 +133,12 @@ with open("failas.txt", 'r') as failas:
 Sveikas, pasauli!Labas rytas, pasauli!
 ```
 
+Kaip į failą įrašyti lietuviškus rašmenis:
+Problema:
+
+```python
+with open("failas.txt", 'w') as failas:
+    failas.write("Čia yra pirmas failo sakinys")
+
+# UnicodeEncodeError: 'charmap' codec can't encode character '\u010c' in position 0: character maps to <undefined>
+```
