@@ -271,6 +271,8 @@ with open("failas.txt", 'r', encoding="utf-8") as failas:
 # Čia yra ketvirtas sakinys
 ```
 
+kad nebūtų tarpų tarp eilučių:
+
 ```python
 with open("failas.txt", 'r', encoding="utf-8") as failas:
     for eilute in failas:
@@ -284,4 +286,84 @@ with open("failas.txt", 'r', encoding="utf-8") as failas:
 # Čia yra šeštas sakinys
 # Čia yra septintas sakinys
 # .............
+```
+
+Kaip nuskaityti ribotą kiekį duomenų:
+
+```python
+with open("failas.txt", 'r', encoding="utf-8") as failas:
+    print(failas.read(100))
+
+# Čia yra pirmas sakinys
+# Čia yra antras sakinys
+# Čia yra trečias sakinys
+# Čia yra ketvirtas sakinys
+
+print(failas.read(100))
+
+# Čia yra penktas sakinys
+# Čia yra šeštas sakinys
+# Čia yra septintas sakinys
+# Čia yra aštuntas sakinys
+
+print(failas.read(100))
+
+# Čia yra devintas sakinys
+# Čia yra dešimtas sakinys
+```
+
+Darbas su dviem failais (teksto kopijavimas iš vieno į kitą):
+```python
+with open("failas.txt", 'r') as r_failas:
+    with open("failo_kopija.txt") as w_failas:
+        for r_eilute in r_failas:
+            w_failas.write(r_eilute)
+```
+(gauname tekstinio failo kopiją)
+
+Dvejetainių failų kopijavimas:
+
+Problema:
+```python
+with open("logo.png", 'r') as r_failas:
+    with open("logo_kopija.png", 'w') as w_failas:
+        for r_eilute in r_failas:
+            w_failas.write(r_eilute)
+
+# UnicodeDecodeError: 'charmap' codec can't decode byte 0x9d in position 65: character maps to <undefined>
+```
+
+Sprendimas:
+```python
+with open("logo.png", 'rb') as r_failas:
+    with open("logo_kopija.png", 'wb') as w_failas:
+        for r_eilute in r_failas:
+            w_failas.write(r_eilute)
+```
+(gauname paveikslėlio failo kopiją)
+
+# Kaip į failą išsaugoti kintamuosius/objektus
+(modulis pickle)
+
+Įrašymas:
+```python
+import pickle
+
+a = 1024
+
+with open("a.pkl", "wb") as pickle_out:
+    pickle.dump(a, pickle_out)
+```
+
+Nuskaitymas:
+
+```python
+import pickle
+
+with open("a.pkl", "rb") as pickle_in:
+    naujas_a = pickle.load(pickle_in)
+
+print(naujas_a)
+
+# 1024
 ```
