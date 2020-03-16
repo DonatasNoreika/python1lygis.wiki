@@ -270,3 +270,18 @@ with open("failas.txt", 'r', encoding="utf-8") as failas:
 
 # Čia yra ketvirtas sakinys
 ```
+
+```python
+with open("failas.txt", 'r', encoding="utf-8") as failas:
+    for eilute in failas:
+        print(eilute, end="")
+
+# Čia yra pirmas sakinys
+# Čia yra antras sakinys
+# Čia yra trečias sakinys
+# Čia yra ketvirtas sakinys
+# Čia yra penktas sakinys
+# Čia yra šeštas sakinys
+# Čia yra septintas sakinys
+# .............
+```
