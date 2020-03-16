@@ -142,3 +142,31 @@ with open("failas.txt", 'w') as failas:
 
 # UnicodeEncodeError: 'charmap' codec can't encode character '\u010c' in position 0: character maps to <undefined>
 ```
+Sprendimas:
+
+```python
+with open("failas.txt", 'w', encoding="utf-8") as failas:
+    failas.write("Čia yra pirmas failo sakinys")
+
+# Faile: 
+# Čia yra pirmas failo sakinys
+```
+
+Kaip nuskaityti failą su lietuviškais rašmenimis:
+
+```python
+with open("failas.txt", 'r') as failas:
+    print(failas.read())
+
+# ÄŒia yra pirmas failo sakinys
+```
+
+```python
+with open("failas.txt", 'r', encoding="utf-8") as failas:
+    print(failas.read())
+
+# Čia yra pirmas failo sakinys
+```
+
+Kaip pridėti, o ne perrašyti failo eilutę:
+
