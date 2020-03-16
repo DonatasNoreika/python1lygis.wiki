@@ -65,3 +65,29 @@ print(os.stat("naujas_tekstas.txt"))
 # st_atime=1553103727, st_mtime=1553072965,
 # st_ctime=1553101362)
 ```
+
+Kaip sužinoti failo dydį:
+
+```python
+print(os.stat("naujas_tekstas.txt").st_size)
+
+# 279 (baitais)
+```
+
+Kaip sužinoti kada failas buvo paskutinį kartą modifikuotas:
+
+```python
+print(os.stat("naujas_tekstas.txt").st_mtime)
+
+# 1553072965.1983721
+```
+
+Pakeitus suprantamu formatu:
+
+```python
+from datetime import datetime
+data = os.stat("naujas_tekstas.txt").st_mtime
+print(datetime.fromtimestamp(data))
+
+# 2019-03-20 11:09:25.198372
+```
