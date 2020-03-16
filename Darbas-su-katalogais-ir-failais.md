@@ -91,3 +91,45 @@ print(datetime.fromtimestamp(data))
 
 # 2019-03-20 11:09:25.198372
 ```
+
+# Tekstinių failų kūrimas ir nuskaitymas
+
+Kaip sukurti tekstinį failą:
+(jei failo nėra, bus sukurtas naujas, jei yra - bus įrašoma jame)
+
+```python
+with open("failas.txt", 'w') as failas:
+    failas.write("Sveikas, pasauli!")
+```
+arba (kitas būdas, kurio geriau nenaudoti):
+
+```python
+failas = open("failas.txt", 'w')
+failas.write("Sveikas, pasauli!")
+failas.close()
+```
+
+Kaip nuskaityti tekstą iš failo:
+
+```python
+with open("failas.txt", 'r') as failas:
+    print(failas.read())
+
+# Sveikas, pasauli!
+```
+
+Kaip įrašyti ir nuskaityti failą vienu metu:
+
+```python
+with open("failas.txt", 'r+') as failas:
+    print(failas.read())
+    failas.write("Labas rytas, pasauli!")
+
+# Sveikas, pasauli!
+
+with open("failas.txt", 'r') as failas:
+    print(failas.read())
+
+Sveikas, pasauli!Labas rytas, pasauli!
+```
+
