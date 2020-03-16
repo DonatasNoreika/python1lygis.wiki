@@ -191,11 +191,9 @@ with open("failas.txt", 'a', encoding="utf-8") as failas:
 
 with open("failas.txt", 'a', encoding="utf-8") as failas:
     failas.write("Čia yra antras sakinys \n")
-
-# Faile: 
-# Čia yra pirmas sakinys
-# Čia yra antras sakinys
 ```
+> Čia yra pirmas sakinys
+> Čia yra antras sakinys
 
 Kaip perrašyti tekstą norimoje vietoje:
 
@@ -203,19 +201,14 @@ Kaip perrašyti tekstą norimoje vietoje:
 with open("failas.txt", 'w', encoding="utf-8") as failas:
     failas.write("Test")
     failas.write("Test")
-
-# Faile:
-# TestTest
 ```
+> TestTest
 
 ```python
 with open("failas.txt", 'w', encoding="utf-8") as failas:
     failas.write("Test")
     failas.seek(0)
     failas.write("BE")
-
-# Faile:
-# BEst
 ```
 > BEst
 
