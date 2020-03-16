@@ -419,3 +419,74 @@ print(nauja_tesla.brand, nauja_tesla.model)
 
 # Tesla Model Y
 ```
+
+## Išsaugome daug kintamųjų (Pickle):
+
+Įrašymas:
+```python
+a = 10
+b = 7
+c = 23
+
+with open("abc.pkl", "wb") as pickle_out:
+    pickle.dump(a, pickle_out)
+    pickle.dump(b, pickle_out)
+    pickle.dump(c, pickle_out)
+```
+
+Nuskaitymas:
+
+```python
+with open("abc.pkl", "rb") as pickle_in:
+    nauja_a = pickle.load(pickle_in)
+    nauja_b = pickle.load(pickle_in)
+    nauja_c = pickle.load(pickle_in)
+
+print(nauja_a)
+print(nauja_b)
+print(nauja_c)
+
+# 10
+# 7
+# 23
+```
+
+arba:
+
+```python
+import pickle
+
+with open("abc.pkl", "rb") as pickle_in:
+    while True:
+        try:
+            print(pickle.load(pickle_in))
+        except EOFError:
+            break
+
+# 10
+# 7
+# 23
+```
+
+## Išsaugome objektų masyvą (Pickle):
+
+Įrašymas:
+```python
+sarasas = [tesla, toyota, chrysler]
+
+with open("sarasas.pkl", "wb") as pickle_out:
+    pickle.dump(sarasas, pickle_out)
+```
+
+Nuskaitymas:
+```python
+with open("sarasas.pkl", "rb") as pickle_in:
+    naujas_sarasas = pickle.load(pickle_in)
+
+for auto in naujas_sarasas:
+    print(auto.brand, auto.model)
+
+# Tesla Model Y
+# Toyota Auris
+# Chrysler Voyager
+```
