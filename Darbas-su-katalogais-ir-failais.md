@@ -228,6 +228,5 @@ Kaip nuskaityti failą po vieną eilutę:
 > Čia yra aštuntas sakinys
 
 > Čia yra devintas sakinys
-
 > Čia yra dešimtas sakinys
 
