@@ -13,7 +13,6 @@ print(sarasas_2)
 ```
 
 Būdas su map funkcija:
-
 ```python
 sarasas = [4, 3, 2, 1]
 naujas = map(lambda x: x**2, sarasas)
@@ -26,16 +25,19 @@ print(list(naujas))
 # [16, 9, 4, 1]
 ```
 
-data = "2000 3 25"
-y, m, d = map(int, data.split())
+Datos išskirtymas su map:
+```python
+data = "2000-03-25"
+y, m, d = map(int, data.split("-"))
 
 print(y)
 print(m)
 print(d)
 
-2000
-3
-25
+# 2000
+# 3
+# 25
+```
 
 skaiciai = "4, 3, 2, 1"
 p, a, t, k = map(float, skaiciai.split(", "))
