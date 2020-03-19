@@ -202,34 +202,33 @@ print(naujas)
 # [16, 9, 4, 1]
 ```
 
-
-sarasas = [2.5, 2, "Labas", True, 5, 7, 8, 2.8,
-"Vakaras"]
+```python
+sarasas = [2.5, 2, "Labas", True, 5, 7, 8, 2.8, "Vakaras"]
 
 int_kiekis = sum(type(c) is int for c in sarasas)
 print(int_kiekis)
 
-4
+# 4
 
 str_kiekis = sum(type(c) is str for c in sarasas)
 print(str_kiekis)
 
-2
-
-sarasas = [2.5, 2, "Labas", True, 5, 7, 8, 2.8,
-"Vakaras"]
-
+# 2
+```
+```python
+sarasas = [2.5, 2, "Labas", True, 5, 7, 8, 2.8, "Vakaras"]
 bool_kiekis = sum(type(c) is bool for c in sarasas)
 print(bool_kiekis)
 
-1
+# 1
 
-bool_kiekis = sum(type(c) is float for c in sarasas)
-print(bool_kiekis)
+float_kiekis = sum(type(c) is float for c in sarasas)
+print(float_kiekis )
 
-2
+# 2
+```
 
-Duomenų rūšiavimas (sort(), sorted())
+## Duomenų rūšiavimas (sort(), sorted())
 
 sarasas = [4, 3, 2, 1, 5, 6, 7, 10, 9, 8]
 
