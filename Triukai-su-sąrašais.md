@@ -65,117 +65,143 @@ print(daugiau_nei_2(sarasas))
 # [4, 3]
 ```
 
+Su funkcija filter:
+```python
 sarasas = [4, 3, 2, 1]
 naujas = filter(lambda x: x > 2, sarasas)
 print(list(naujas))
 
-[4, 3]
-
+# [4, 3]
+```
+```python
 sarasas = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 naujas = filter(lambda x: x % 2 == 0, sarasas)
 print(list(naujas))
 
-[2, 4, 6, 8, 10]
+# [2, 4, 6, 8, 10]
+```
 
-Funkcija reduce
+## Funkcija reduce
 
+```python
 from functools import reduce
 
 sarasas = [4, 3, 2, 1]
 naujas = reduce(lambda x, y: x + y, sarasas)
 print(naujas)
 
-10
-
+# 10
+```
+```python
 from functools import reduce
 
 sarasas = [4, 3, 2, 1]
 naujas = reduce(lambda x, y: x * y, sarasas)
 print(naujas)
 
-24
+# 24
+```
 
-Funkcijos sum, max, min
+## Funkcijos sum, max, min
 
+```python
 sarasas = [4, 3, 2, 1, 5, 6, 7, 10, 9, 8]
 
 print(sum(sarasas))
 
-55
+# 55
 
 print(min(sarasas))
 
-1
+# 1
 
 print(max(sarasas))
 
-10
+# 10
+```
 
-Vidurkis ir mediana
+## Vidurkis ir mediana
 
+```python
 from statistics import mean, median
 
 sarasas = [2, 9, 10, 39, 45]
 
 print(mean(sarasas))
 
-21
+# 21
 
 print(median(sarasas))
 
-10
+# 10
+```
 
-Sąrašo apimtis (List Comprehension)
+## Sąrašo apimtis (List Comprehension)
 
+```python
 sarasas = [4, 3, 2, 1]
 naujas = [x**2 for x in sarasas]
 print(naujas)
 
-[16, 9, 4, 1]
-
+# [16, 9, 4, 1]
+```
+```python
 sarasas = [4, 3, 2, 1]
 naujas = [x for x in sarasas if x > 2]
 print(naujas)
 
-[4, 3]
+# [4, 3]
+```
 
+Lyginių skaičių paieška (įprastas būdas):
+```python
 sarasas = list(range(20))
 
 def lyginiai(sarasas):
-naujas = []
-for skaicius in sarasas:
-if skaicius % 2 == 0:
-naujas.append(skaicius)
-return naujas
+    naujas = []
+    for skaicius in sarasas:
+        if skaicius % 2 == 0:
+            naujas.append(skaicius)
+    return naujas
 
 print(lyginiai(sarasas))
 
-[0, 2, 4, 6, 8, 10, 12, 14, 16, 18]
+# [0, 2, 4, 6, 8, 10, 12, 14, 16, 18]
+```
 
+Su list comprehension:
+```python
 sarasas = list(range(20))
 lyginiai = (x for x in sarasas if x % 2 == 0)
 
 print(lyginiai)
 
 [0, 2, 4, 6, 8, 10, 12, 14, 16, 18]
+```
 
-sarasas = [4, 3, 2, 1]
-naujas = [x**2 for x in sarasas]
-print(naujas)
+Atkreipkime dėmesį į rezultato kintamojo tipą!
 
-[16, 9, 4, 1]
-
+```python
 sarasas = [4, 3, 2, 1]
 naujas = (x**2 for x in sarasas)
 print(naujas)
 
-<generator object <genexpr> at
-
-0x0000029394577B10>
+# <generator object <genexpr> at 0x00000261CF927C00>
 
 print(list(naujas))
 
-[16, 9, 4, 1]
+# [16, 9, 4, 1]
+```
+
+arba:
+```python
+sarasas = [4, 3, 2, 1]
+naujas = [x**2 for x in sarasas]
+print(naujas)
+
+# [16, 9, 4, 1]
+```
+
 
 sarasas = [2.5, 2, "Labas", True, 5, 7, 8, 2.8,
 "Vakaras"]
