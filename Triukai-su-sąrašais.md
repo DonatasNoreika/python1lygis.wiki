@@ -202,6 +202,8 @@ print(naujas)
 # [16, 9, 4, 1]
 ```
 
+Sąrašo elementų tipų skaičiavimas:
+
 ```python
 sarasas = [2.5, 2, "Labas", True, 5, 7, 8, 2.8, "Vakaras"]
 
@@ -230,61 +232,69 @@ print(float_kiekis )
 
 ## Duomenų rūšiavimas (sort(), sorted())
 
+Sąrašų rūšiavimas:
+```python
 sarasas = [4, 3, 2, 1, 5, 6, 7, 10, 9, 8]
 
 sarasas.sort()
 print(sarasas)
 
-[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+# [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 
 naujas = sorted(sarasas)
 print(naujas)
 
-[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
-
-sarasas = [4, 3, 2, 1, 5, 6, 7, 10, 9, 8]
+# [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 
 sarasas.sort(reverse=True)
 print(sarasas)
 
-[10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+# [10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
 
 naujas = sorted(sarasas, reverse=True)
 print(naujas)
 
-[10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+# [10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+```
 
+```python
 tuple_sarasas = (4, 3, 2, 1, 5, 6, 7, 10, 9, 8)
-tuple_sarasas.sort()
 
+tuple_sarasas.sort()
 AttributeError: 'tuple' object has no attribute 'sort'
 
 naujas = sorted(tuple_sarasas)
 print(naujas)
 
-[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+# [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+```
 
-zodynas = {"Vardas": "Donatas", "Pavardė":
-"Noreika", "Amžius": None}
+Žodynų rūšiavimas:
+```python
+zodynas = {"Vardas": "Donatas", "Pavardė": "Noreika", "Amžius": None}
 surusiuotas = sorted(zodynas)
 
 print(surusiuotas)
+```
 
-['Amžius', 'Pavardė', 'Vardas']
+# ['Amžius', 'Pavardė', 'Vardas']
 
 Rušiavimas pagal absoliutinę reikšmę:
-
+```python
 sarasas = [-2, 5, -4, 7, -5, 9]
 surusiuotas = sorted(sarasas)
 print(surusiuotas)
 
-[-5, -4, -2, 5, 7, 9]
+# [-5, -4, -2, 5, 7, 9]
 
 sarasas = [-2, 5, -4, 7, -5, 9]
 surusiuotas = sorted(sarasas, key=abs)
 print(surusiuotas)
 
-[-2, -4, 5, -5, 7, 9]
+# [-2, -4, 5, -5, 7, 9]
+```
+
+Objektų rūšiavimas sąraše:
 
 class Darbuotojas:
 def __init__(self, vardas, pavarde,
