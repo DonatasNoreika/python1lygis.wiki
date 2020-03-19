@@ -1,7 +1,6 @@
 ## Funkcija map
 
-
-Įprastas būdas:
+Sąrašo keitimas (įprastas būdas):
 ```python
 sarasas_2 = []
 for skaicius in sarasas:
@@ -25,7 +24,7 @@ print(list(naujas))
 # [16, 9, 4, 1]
 ```
 
-Datos išskirtymas su map:
+Datos išskirstymas su map:
 ```python
 data = "2000-03-25"
 y, m, d = map(int, data.split("-"))
@@ -39,26 +38,32 @@ print(d)
 # 25
 ```
 
+```pyhton
 skaiciai = "4, 3, 2, 1"
 p, a, t, k = map(float, skaiciai.split(", "))
 print(p, a, t, k)
 
-4.0 3.0 2.0 1.0
+# 4.0 3.0 2.0 1.0
+```
 
-Funkcija filter
+## Funkcija filter
 
+Sąrašo filtravimas (įprastas būdas):
+
+```python
 sarasas = [4, 3, 2, 1]
 
 def daugiau_nei_2(sarasas):
-sarasas_2 = []
-for skaicius in sarasas:
-if skaicius > 2:
-sarasas_2.append(skaicius)
-return sarasas_2
+    sarasas_2 = []
+    for skaicius in sarasas:
+        if skaicius > 2:
+            sarasas_2.append(skaicius)
+    return sarasas_2
 
 print(daugiau_nei_2(sarasas))
 
-[4, 3]
+# [4, 3]
+```
 
 sarasas = [4, 3, 2, 1]
 naujas = filter(lambda x: x > 2, sarasas)
