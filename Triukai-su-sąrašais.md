@@ -2,6 +2,8 @@
 
 Sąrašo keitimas (įprastas būdas):
 ```python
+sarasas = [4, 3, 2, 1]
+
 sarasas_2 = []
 for skaicius in sarasas:
     sarasas_2.append(skaicius ** 2)
