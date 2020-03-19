@@ -275,9 +275,9 @@ zodynas = {"Vardas": "Donatas", "Pavardė": "Noreika", "Amžius": None}
 surusiuotas = sorted(zodynas)
 
 print(surusiuotas)
-```
 
 # ['Amžius', 'Pavardė', 'Vardas']
+```
 
 Rušiavimas pagal absoliutinę reikšmę:
 ```python
@@ -294,18 +294,17 @@ print(surusiuotas)
 # [-2, -4, 5, -5, 7, 9]
 ```
 
-Objektų rūšiavimas sąraše:
+## Objektų rūšiavimas sąraše:
 
+```python
 class Darbuotojas:
-def __init__(self, vardas, pavarde,
-atlyginimas):
-self.vardas = vardas
-self.pavarde = pavarde
-self.atlyginimas = atlyginimas
+    def __init__(self, vardas, pavarde, atlyginimas):
+        self.vardas = vardas
+        self.pavarde = pavarde
+        self.atlyginimas = atlyginimas
 
-def __repr__(self):
-return (f"({self.vardas},
-{self.pavarde}, {self.atlyginimas})")
+    def __repr__(self):
+        return (f"({self.vardas}, {self.pavarde}, {self.atlyginimas})")
 
 d1 = Darbuotojas("Tadas", "Rutkauskas", 1500)
 d2 = Darbuotojas("Domas", "Radzevičius", 2000)
@@ -313,28 +312,21 @@ d3 = Darbuotojas("Rokas", "Ramanauskas", 1000)
 sarasas = [d1, d2, d3]
 
 def rusiavimas(darbuotojas):
-return darbuotojas.vardas
+    return darbuotojas.vardas
 
 surusiuotas = sorted(sarasas, key=rusiavimas)
 print(surusiuotas)
 
-[(Domas, Radzevičius, 2000), (Rokas, Ramanauskas, 1000),
+#[(Domas, Radzevičius, 2000), (Rokas, Ramanauskas, 1000), (Tadas, Rutkauskas, 1500)]
 
-(Tadas, Rutkauskas, 1500)]
-
-surusiuotas = sorted(sarasas, key=lambda e:
-e.atlyginimas)
-
+surusiuotas = sorted(sarasas, key=lambda e: e.atlyginimas)
 print(surusiuotas)
 
-[(Rokas, Ramanauskas, 1000), (Tadas, Rutkauskas, 1500),
-
-(Domas, Radzevičius, 2000)]
+# [(Rokas, Ramanauskas, 1000), (Tadas, Rutkauskas, 1500), (Domas, Radzevičius, 2000)]
 
 from operator import attrgetter
-surusiuotas = sorted(sarasas,
-key=attrgetter("atlyginimas"))
+surusiuotas = sorted(sarasas, key=attrgetter("atlyginimas"))
 print(surusiuotas)
 
-[(Rokas, Ramanauskas, 1000), (Tadas, Rutkauskas, 1500),
-(Domas, Radzevičius, 2000)
+[(Rokas, Ramanauskas, 1000), (Tadas, Rutkauskas, 1500), (Domas, Radzevičius, 2000)
+```
