@@ -5,6 +5,9 @@
 Online paskaitų įrašai:
 
 [7 paskaita - Darbas su katalogais ir failais](https://youtu.be/rqhp8NbVacM)
+[8 paskaita - Triukai su sąrašais](https://youtu.be/sb94DdBMDuQ)
+
+
 
 Paskaitų sąrašas:
 Kovas: 3(612k),4(612k),13(612k),17(612k),19(513k),24(612k),26(513k),31(612k);
