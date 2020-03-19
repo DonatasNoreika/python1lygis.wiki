@@ -330,3 +330,48 @@ print(surusiuotas)
 
 [(Rokas, Ramanauskas, 1000), (Tadas, Rutkauskas, 1500), (Domas, Radzevičius, 2000)
 ```
+# Užduotys
+
+## 1 užduotis:
+Sukurti programą, kuri:
+* Prie kiekvieno sakinio „The Zen of Python tekstu“ žodžio pridėtų šauktuką ir atspausdintų naują sakinį.
+
+Patarimai:
+* Naudoti map (su lambda) arba comprehension, " ".join()
+
+## 2 užduotis:
+Sukurti programą, kuri:
+* Sukurtų sąrašą iš skaičių nuo 0 iki 50
+* Padaugintų visus sąrašo skaičius iš 10 ir atspausdintų
+* Atrinktų iš sąrašo skaičius, kurie dalinasi iš 7 ir atspausdintų
+* Pakeltų visus sąrašo skaičius kvadratu ir atspausdintų
+* Su kvadratų sąrašu atliktų šiuos veiksmus: atspausdintų sumą, mažiausią ir didžiausią skaičių, vidurkį, medianą
+* Surūšiuotų ir atspausdintų kvadratų sąrašą atbulai
+
+Patarimai:
+* Naudoti map, filter arba comprehension, sum, min, max, mean, median, %
+* from statistics import mean, median
+
+## 3 užduotis:
+Duotas sąrašas:
+sarasas = [2.5, 2, "Labas", True, 5, 7, 8, 2.8, "Vakaras"]
+
+Sukurti programą, kuri:
+* Paskaičiuotų ir atspausdintų visų sąrašo skaičių sumą
+* Sudėtų ir atspausdintų visus sąrašo žodžius
+* Suskaičiuotų ir atspausdintų, kiek sąraše yra loginių (boolean) kintamųjų su True reikšme
+
+Patarimai:
+* Naudoti filter arba comprehension, sum, " ".join()
+
+## 4 užduotis:
+Sukurti programą, kuri:
+* Turėtų klasę Zmogus, su savybėmis vardas ir amzius
+* Klasėje būtų __repr__ metodas, kuris atvaizduotų vardą ir amžių
+* Inicijuoti kelis Zmogus objektus su vardais ir amžiais
+* Įdėti sukurtus Zmogus objektus į naują sąrašą
+* Surūšiuotų ir atspausdintų sąrašo objektus pagal vardą ir pagal amžių (ir atbulai)
+
+Patarimai:
+* Naudoti sorted, attrgetter, reverse, funkciją __repr__
+* from operator import attrgetter
