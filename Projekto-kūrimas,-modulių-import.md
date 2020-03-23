@@ -83,8 +83,31 @@ print(kintamasis)
 # !iluasap ,sakievS
 # Čia yra testinis kintamasis
 ```
+## Kad kodas būtų paleidžiamas tik tiesiogiai paleidžiant failą:
+```python
+kintamasis = "Čia yra testinis kintamasis"
 
-## Importuoti modulį iš kito katalogo:
+print("mano_modulis sėkmingai importuotas!")
+
+def parasyti_atbulai(sakinys):
+    print(sakinys[::-1])
+
+if __name__ == '__main__':
+    print("Kodas vykdomas tik leidžiant tiesiogiai")
+```
+
+Failas _mano_pagrindinis.py_:
+```python
+import mano_modulis
+
+sakinys = "Sveikas, pasauli!"
+atbulai = mano_modulis.parasyti_atbulai(sakinys)
+
+# mano_modulis sėkmingai importuotas!
+# !iluasap ,sakievS
+```
+
+# Importuoti modulį iš kito katalogo:
 
 **Projekte turime du .py failus, taip pat katalogą moduliai su dar vienu .py failu**
 
