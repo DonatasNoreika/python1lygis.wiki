@@ -59,3 +59,27 @@ print(kintamasis)
 ```
 
 ## Importuoti vieną jų kaip trumpinį:
+```python
+from mano_modulis import parasyti_atbulai as pa, kintamasis
+
+sakinys = "Sveikas, pasauli!"
+atbulai = pa(sakinys)
+print(kintamasis)
+
+# mano_modulis sėkmingai importuotas!
+# !iluasap ,sakievS
+# Čia yra testinis kintamasis
+```
+
+## Importuoti viską:
+```python
+from mano_modulis import *
+
+sakinys = "Sveikas, pasauli!"
+atbulai = parasyti_atbulai(sakinys)
+print(kintamasis)
+
+# mano_modulis sėkmingai importuotas!
+# !iluasap ,sakievS
+# Čia yra testinis kintamasis
+```
