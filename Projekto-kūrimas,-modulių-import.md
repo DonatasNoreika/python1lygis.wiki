@@ -161,7 +161,87 @@ print(kintamasis3)
 # Čia yra testinis kintamasis 3
 ```
 . – tame pačiame pakete (kataloge)
+
 .. – aukščiau esančiame pakete (kataloge)
 
 
-## Kad kodas būtų paleidžiamas tik tiesiogiai paleidžiant failą:
+# Importavimas iš standartinės Python bibliotekos
+```python
+import random
+
+pasirinkimai = ["Istorija", "Fizika", "Medicina", "Informatika"]
+pasirinktas_kursas = random.choice(pasirinkimai)
+print(pasirinktas_kursas)
+
+# Istorija
+```
+
+```python
+import math
+
+saknis = math.sqrt(9)
+print(saknis)
+
+# 3
+```
+
+```python
+from datetime import date
+import calendar
+
+print(date.today())
+print(calendar.isleap(2017))
+print(calendar.isleap(2020))
+
+# 2019-03-29
+# False
+# True
+```
+
+```python
+import os
+
+print(os.getcwd())
+
+# C:\Users\Donoras\CodeAcademy\projektas
+```
+
+## Visi standartinės Python bibliotekos moduliai:
+
+[https://docs.python.org/3/library/](https://docs.python.org/3/library/)
+
+# Užduotys
+
+## 1 užduotis
+Python faile padaryti šiuos veiksmus (atskirai, ne iškart):
+1. Importuoti modulį datetime. Atsispausdinti šiandienos datą ir laiką kartu, tik datą (date.today()) bei tik laiką (.now().time()).
+2. Iš paketo datetime importuoti modulį date. Atsispausdinti šiandienos datą.
+3. Iš paketo datetime importuoti modulį date kaip data (as data). Atsispausdinti šiandienos datą.
+
+## 2 užduotis
+Sukurti naują projektą (PyCharm programoje)
+Jame sukurti failą modulis.py, kuriame:
+* Kintamajam kintamasis priskirti reikšmę „Čia yra kintamasis“
+* Sukurti funkciją funkcija(), kuri atspausdina „Čia yra funkcija“.
+* Sukurti klasę Objektas, kurį iniciavus atspausdina „Čia yra klasė“.
+
+Sukurti failą main.py, kuriame:
+* Importuoti modulį modulis
+* Atspausdinti importuotą kintamąjį kintamasis
+* Paleisti importuotą funkciją funkcija()
+* Inicijuoti importuotos klasės Objektas() objektą
+
+## 3 užduotis
+* Sukurti naują projektą Mokymas
+* Projekto kataloge sukurti katalogą modules
+* Kataloge modules sukurti failą kursas.py
+* Faile kursas.py sukurti objekto klasę Kursas, kuri turėtų savybes pavadinimas, destytojas, trukme, taip pat metodą destyti(), kuris spausdintų „Vyksta mokymas!“
+* Kataloge modules sukurti antrą failą python_kursas.py
+* Faile python_kursas.py sukurti objekto klasę PythonKursas, kuri paveldėtų viską iš klasės Kursas, bei perrašytų metodą destyti() taip, kad jis spausdintų „Vyksta programavimas!“
+
+* Pagrindiniame projekto kataloge sukurti failą main.py
+* Faile main.py importuoti PythonKursas modulį (failą)
+* Faile main.py inicijuoti Kursas objektą su norimomis savybėmis
+* Faile main.py inicijuoti PythonKursas objektą su norimomis savybėmis
+* Paleisti abiejų objektų metodą destyti()
+* Paleisti visą projektą komandinėje eilutėje (jei Windows – cmd)
