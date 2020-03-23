@@ -164,6 +164,7 @@ print(kintamasis3)
 
 .. – aukščiau esančiame pakete (kataloge)
 
+! Parodyti, kaip paleisti failą iš cmd
 
 # Importavimas iš standartinės Python bibliotekos
 ```python
