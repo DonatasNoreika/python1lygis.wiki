@@ -1,6 +1,6 @@
 Čia yra Python 1 lygio kurso mokymo medžiaga. Meniu dešinėje pasirinkite norimą temą.
 
-[Naujausia online paskaita](https://zoom.us/j/793182673?pwd=RzJwSWcwMHdFVEl1OC9xOWNTUXlwUT09)
+[Naujausia online paskaita](https://zoom.us/j/346854553?pwd=bm1seDFMQjBaUmRFQzF2ZG5RQkswdz09)
 
 ***
 
