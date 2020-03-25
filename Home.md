@@ -11,7 +11,7 @@ Online paskaitų įrašai:
 [8 paskaita - Triukai su sąrašais](https://youtu.be/sb94DdBMDuQ)
 
 
-Projektų kūrimas, modulių importavimas
+9 paskaita - Projektų kūrimas, modulių importavimas
 ***
 
 Paskaitų kalendorius:
