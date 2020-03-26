@@ -108,7 +108,7 @@ langas.mainloop()
 # Paspaustas ENTER!
 ```
 
-Kaip per grafinę sąsają nuskaityti ir atspausdinti duomenis:
+## Kaip per grafinę sąsają nuskaityti ir atspausdinti duomenis:
 ```python
 from tkinter import *
 
@@ -133,7 +133,7 @@ rezultatas.grid(row=1, columnspan=3)
 langas.mainloop()
 ```
 
-Kaip sukurti atvaizduojamą sąrašą:
+## Kaip sukurti atvaizduojamą sąrašą:
 ```python
 from tkinter import *
 
@@ -145,8 +145,7 @@ boksas.pack(side=LEFT)
 langas.mainloop()
 ```
 
-Kaip pridėti sąrašo slinkimo juostą:
-
+## Kaip pridėti sąrašo slinkimo juostą:
 ```python
 from tkinter import *
 langas = Tk()
@@ -162,7 +161,6 @@ langas.mainloop()
 ```
 
 Kaip pasiimti duomenis iš pažymėtos sąrašo vietos:
-
 ```python
 from tkinter import *
 
@@ -185,7 +183,7 @@ uzrasas.pack()
 langas.mainloop()
 ```
 
-Kaip sukurti meniu:
+## Kaip sukurti meniu:
 
 ```python
 from tkinter import *
@@ -252,7 +250,7 @@ menu=submeniu3)
 langas.mainloop()
 ```
 
-Statuso juostos (status bar) kūrimas:
+## Statuso juostos (status bar) kūrimas:
 
 ```python
 from tkinter import *
@@ -288,3 +286,29 @@ Jei statuso juosta formuojama lentelėje:
 status.grid(row=2, columnspan=3, sticky=W+E)
 ```
 
+# Užduotys
+## 1 užduotis
+Sukurti programą su grafine sąsaja, kuri:
+* Turėtų laukelį su užrašu "Įveskite vardą", kuriame vartotojas galėtų įvesti vardą
+* Turėtų mygtuką su užrašu "Patvirtinti", kurį nuspaudus, programa po lauku atspausdintų "Labas, {vardas}!"
+
+## 2 užduotis
+Patobulinti 1 užduoties programą, kad ji:
+* Atspausdintų pasisveikinimą ne tik nuspaudus mygtuką, bet ir paspaudus mygtuką "Enter"
+
+## 3 užduotis
+Patobulinti 2 užduoties programą, kad ji turėtų meniu pavadinimu "Meniu", kuriame:
+* Būtų punktas "Išvalyti", kurį paspaudus išsitrintų tekstas eilutėje, kurioje spausdinamas pasisveikinimo tekstas
+* Būtų punktas "Atkurti", kurį paspaudus pasisveikinimo teksto eilutėje butų atspausdintas paskutinis atspausdintas tekstas
+* Būtų punktas "Išeiti", kurį paspaudus užsidarytų programos langas
+* Tarp menių punktų "Atkurti" ir "Išeiti" būtų atskyrimo brūkšnys
+
+## 4 užduotis
+Patobulinti 3 užduoties programą, kad ji turėtų statuso juostą apačioje, kurioje:
+* Būtų rodoma "Sukurta", kai atspausdinamas pasisveikinimo tekstas
+* Būtų rodoma "Išvalyta", kai ištrinamas pasisveikinimo tekstas
+* Būtų rodoma "Atkurta", kai atkuriamas paskutinis pasisveikinimo tekstas
+Nuspaudus klaviatūros mygtuką "Escape", uždarytų programos langą
+
+## 5 užduotis (papildoma)
+Perdaryti bet kurią ankstesnėse pamokose sukurtą arba savo programą, kurioje vartotojas turėjo įvesti duomenis, į programą su grafine sąsaja. Pvz., tą, kuri atrenka keliamuosius metus, skaičiuoja laiką nuo praeitos datos, pateikia informaciją apie įvestą eilutę ar pan.
