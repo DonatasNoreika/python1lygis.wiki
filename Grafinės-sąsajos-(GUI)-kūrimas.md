@@ -302,6 +302,20 @@ link2.bind("<Button-1>", lambda e: callback("http://www.ecosia.org"))
 root.mainloop()
 ```
 
+## Kaip atidaryti nuotrauką:
+
+```python
+from tkinter import *
+from PIL import ImageTk, Image
+import os
+
+root = Tk()
+img = ImageTk.PhotoImage(Image.open("paveiksliukas.JPG"))
+panel = Label(root, image = img)
+panel.pack(side = "bottom", fill = "both", expand = "yes")
+root.mainloop()
+```
+
 # Užduotys
 ## 1 užduotis
 Sukurti programą su grafine sąsaja, kuri:
