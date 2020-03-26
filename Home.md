@@ -12,7 +12,7 @@ Online paskaitų įrašai:
 
 [9 paskaita - Projektų kūrimas, modulių importavimas](https://youtu.be/QepZi4PuqEA)
 
-[10 paskaita - Grafinės sąsajos (GUI) kūrimas](https://youtu.be/QepZi4PuqEA)
+[10 paskaita - Grafinės sąsajos (GUI) kūrimas](https://youtu.be/0ZsmvmD29aM)
 
 ***
 
