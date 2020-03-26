@@ -291,10 +291,12 @@ status.grid(row=2, columnspan=3, sticky=W+E)
 Sukurti programą su grafine sąsaja, kuri:
 * Turėtų laukelį su užrašu "Įveskite vardą", kuriame vartotojas galėtų įvesti vardą
 * Turėtų mygtuką su užrašu "Patvirtinti", kurį nuspaudus, programa po lauku atspausdintų "Labas, {vardas}!"
+![](https://github.com/DonatasNoreika/python1lygis/blob/master/tkinter%20pictures/uzduotis1.jpg)
 
 ## 2 užduotis
 Patobulinti 1 užduoties programą, kad ji:
 * Atspausdintų pasisveikinimą ne tik nuspaudus mygtuką, bet ir paspaudus mygtuką "Enter"
+
 
 ## 3 užduotis
 Patobulinti 2 užduoties programą, kad ji turėtų meniu pavadinimu "Meniu", kuriame:
@@ -302,6 +304,7 @@ Patobulinti 2 užduoties programą, kad ji turėtų meniu pavadinimu "Meniu", ku
 * Būtų punktas "Atkurti", kurį paspaudus pasisveikinimo teksto eilutėje butų atspausdintas paskutinis atspausdintas tekstas
 * Būtų punktas "Išeiti", kurį paspaudus užsidarytų programos langas
 * Tarp menių punktų "Atkurti" ir "Išeiti" būtų atskyrimo brūkšnys
+![](https://github.com/DonatasNoreika/python1lygis/blob/master/tkinter%20pictures/uzduotis3.jpg)
 
 ## 4 užduotis
 Patobulinti 3 užduoties programą, kad ji turėtų statuso juostą apačioje, kurioje:
@@ -309,6 +312,8 @@ Patobulinti 3 užduoties programą, kad ji turėtų statuso juostą apačioje, k
 * Būtų rodoma "Išvalyta", kai ištrinamas pasisveikinimo tekstas
 * Būtų rodoma "Atkurta", kai atkuriamas paskutinis pasisveikinimo tekstas
 Nuspaudus klaviatūros mygtuką "Escape", uždarytų programos langą
+![](https://github.com/DonatasNoreika/python1lygis/blob/master/tkinter%20pictures/uzduotis4.jpg)
 
 ## 5 užduotis (papildoma)
 Perdaryti bet kurią ankstesnėse pamokose sukurtą arba savo programą, kurioje vartotojas turėjo įvesti duomenis, į programą su grafine sąsaja. Pvz., tą, kuri atrenka keliamuosius metus, skaičiuoja laiką nuo praeitos datos, pateikia informaciją apie įvestą eilutę ar pan.
+![](https://github.com/DonatasNoreika/python1lygis/blob/master/tkinter%20pictures/uzduotis5.jpg)
