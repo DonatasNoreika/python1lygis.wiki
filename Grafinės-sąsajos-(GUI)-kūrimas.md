@@ -44,7 +44,7 @@ mygtukas4.pack(side=BOTTOM, fill=Y)
 langas.mainloop()
 ```
 
-Grafinių objektų formavimas lentelėje (su grid funkcija):
+## Grafinių objektų formavimas lentelėje (su grid funkcija):
 ```python
 from tkinter import *
 
@@ -63,4 +63,20 @@ laukas2.grid(row=1, column=1)
 varnele.grid(row=2, columnspan=2)
 
 langas.mainloop()
+```
+
+## Kaip įdėti funkciją paleidžiantį mygtuką:
+```python
+from tkinter import *
+langas = Tk()
+
+def spausdinti():
+    print("Spausdina!")
+
+mygtukas = Button(langas, text="Spausdinti",
+command=spausdinti)
+mygtukas.pack()
+langas.mainloop()
+
+# Spausdina!
 ```
