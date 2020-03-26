@@ -119,9 +119,7 @@ def spausdinti():
 
 uzrasas1 = Label(langas, text="Įrašykite žodį")
 laukas1 = Entry(langas)
-mygtukas = Button(langas, text="Įvesti",
-
-command=spausdinti)
+mygtukas = Button(langas, text="Įvesti", command=spausdinti)
 rezultatas = Label(langas, text="")
 
 uzrasas1.grid(row=0, column=0)
