@@ -160,3 +160,131 @@ scrollbaras.pack(side=RIGHT, fill=Y)
 boksas.pack(side=LEFT)
 langas.mainloop()
 ```
+
+Kaip pasiimti duomenis iš pažymėtos sąrašo vietos:
+
+```python
+from tkinter import *
+
+langas = Tk()
+sarasas = range(1, 200)
+
+def spausdinti():
+    pasirinkta = sarasas[boksas.curselection()[0]]
+    uzrasas["text"] = pasirinkta
+
+mygtukas = Button(langas, text="Spausdinti",
+command=spausdinti)
+
+uzrasas = Label(langas, text="Nieko")
+boksas = Listbox(langas, selectmode=SINGLE)
+boksas.insert(END, *sarasas)
+boksas.pack(side=LEFT)
+mygtukas.pack()
+uzrasas.pack()
+langas.mainloop()
+```
+
+Kaip sukurti meniu:
+
+```python
+from tkinter import *
+langas = Tk()
+
+meniu = Menu(langas)
+langas.config(menu=meniu)
+submeniu = Menu(meniu, tearoff = 0)
+
+meniu.add_cascade(label="Meniu", menu=submeniu)
+submeniu.add_command(label="Pirmas")
+submeniu.add_command(label="Antras")
+langas.mainloop()
+```
+
+Kaip meniu punktams priskirti funkcijas:
+
+```python
+from tkinter import *
+langas = Tk()
+
+meniu = Menu(langas)
+langas.config(menu=meniu)
+submeniu = Menu(meniu, tearoff = 0)
+
+def antras():
+    print("Antras!")
+
+meniu.add_cascade(label="Meniu", menu=submeniu)
+submeniu.add_command(label="Pirmas")
+submeniu.add_command(label="Antras",
+command=antras)
+langas.mainloop()
+
+# Antras!
+```
+
+Kaip sukurti daugiau meniu, juos atskirti:
+```python
+from tkinter import *
+langas = Tk()
+
+meniu = Menu(langas)
+langas.config(menu=meniu)
+submeniu = Menu(meniu, tearoff = 0)
+submeniu2 = Menu(meniu, tearoff = 0)
+submeniu3 = Menu(meniu, tearoff = 0)
+
+meniu.add_cascade(label="Meniu", menu=submeniu)
+submeniu.add_command(label="Pirmas")
+
+submeniu.add_command(label="Antras")
+submeniu.add_separator()
+submeniu.add_command(label="Trečias")
+
+meniu.add_cascade(label="Meniu 2",
+menu=submeniu2)
+submeniu2.add_command(label="1")
+submeniu2.add_command(label="2")
+
+meniu.add_cascade(label="Meniu 3",
+menu=submeniu3)
+
+langas.mainloop()
+```
+
+Statuso juostos (status bar) kūrimas:
+
+```python
+from tkinter import *
+langas = Tk()
+
+status = Label(langas, text="Nieko nedaro...",
+bd=1, relief=SUNKEN, anchor=W)
+status.pack(side=BOTTOM, fill=X)
+langas.mainloop()
+```
+
+Su mygtuku:
+```python
+from tkinter import *
+langas = Tk()
+
+def daryti():
+status["text"] = "Dabar daro"
+
+mygtukas = Button(langas, text="Daryti",
+command=daryti)
+status = Label(langas, text="Nieko nedaro...",
+bd=1, relief=SUNKEN, anchor=W)
+status.pack(side=BOTTOM, fill=X)
+
+mygtukas.pack()
+
+langas.mainloop()
+```
+
+Jei statuso juosta formuojama lentelėje:
+```python
+status.grid(row=2, columnspan=3, sticky=W+E)
+```
+
