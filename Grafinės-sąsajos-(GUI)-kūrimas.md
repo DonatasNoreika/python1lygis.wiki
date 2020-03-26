@@ -73,8 +73,7 @@ langas = Tk()
 def spausdinti():
     print("Spausdina!")
 
-mygtukas = Button(langas, text="Spausdinti",
-command=spausdinti)
+mygtukas = Button(langas, text="Spausdinti", command=spausdinti)
 mygtukas.pack()
 langas.mainloop()
 
