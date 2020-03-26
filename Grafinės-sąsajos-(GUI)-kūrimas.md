@@ -107,3 +107,56 @@ langas.mainloop()
 # Paspaustas dešinys pelės mygtukas!
 # Paspaustas ENTER!
 ```
+
+Kaip per grafinę sąsają nuskaityti ir atspausdinti duomenis:
+```python
+from tkinter import *
+
+langas = Tk()
+
+def spausdinti():
+    ivesta = laukas1.get()
+    rezultatas["text"] = ivesta
+
+uzrasas1 = Label(langas, text="Įrašykite žodį")
+laukas1 = Entry(langas)
+mygtukas = Button(langas, text="Įvesti",
+
+command=spausdinti)
+rezultatas = Label(langas, text="")
+
+uzrasas1.grid(row=0, column=0)
+laukas1.grid(row=0, column=1)
+mygtukas.grid(row=0, column=2)
+rezultatas.grid(row=1, columnspan=3)
+
+langas.mainloop()
+```
+
+Kaip sukurti atvaizduojamą sąrašą:
+```python
+from tkinter import *
+
+langas = Tk()
+boksas = Listbox(langas)
+sarasas = range(1, 200)
+boksas.insert(END, *sarasas)
+boksas.pack(side=LEFT)
+langas.mainloop()
+```
+
+Kaip pridėti sąrašo slinkimo juostą:
+
+```python
+from tkinter import *
+langas = Tk()
+masyvas = range(1, 200)
+scrollbaras = Scrollbar(langas)
+boksas = Listbox(langas,
+yscrollcommand=scrollbaras.set)
+scrollbaras.config(command=boksas.yview)
+boksas.insert(END, *masyvas)
+scrollbaras.pack(side=RIGHT, fill=Y)
+boksas.pack(side=LEFT)
+langas.mainloop()
+```
