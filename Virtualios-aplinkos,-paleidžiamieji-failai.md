@@ -3,7 +3,7 @@
 ## Kaip pažiūrėti, kokie paketai (moduliai) įdiegti sistemoje ?
 
 Windows komandinėje eilutėje (Win + c, m, d + Enter):
-```cmd
+```
 C:\Users\Vartotojas>pip list
 
 Package Version
