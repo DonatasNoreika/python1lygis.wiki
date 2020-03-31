@@ -287,6 +287,6 @@ Sukurti paleidžiamąjį failą iš programos, kuri:
 * Paleidžiamasis failas turi turėti norimą ikoną
 
 ## 3 Užduotis (pagal 10-4)
-* Padaryti paleidžiamąjį failą iš 11 paskaitos 4 programos (pilna programa su vartotojo sąsaja)
+* Padaryti paleidžiamąjį failą iš 10 paskaitos 4 programos (pilna programa su vartotojo sąsaja)
 * Programa turi turėti programos lango ikoną ir norimą pavadinimą
 * Paleidžiamasis failas turi turėti norimą ikoną
