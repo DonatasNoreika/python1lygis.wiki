@@ -286,6 +286,8 @@ Sukurti paleidžiamąjį failą iš programos, kuri:
 * Atspausdintų visus keliamuosius metus pagal duotą rėžį
 * Paleidžiamasis failas turi turėti norimą ikoną
 
+[Ikonos failą rasite čia](https://github.com/DonatasNoreika/python1lygis/blob/master/asmenys.ico)
+
 ## 3 Užduotis (pagal 10-4) - programa su GUI (tkinter)
 * Padaryti paleidžiamąjį failą iš 10 paskaitos 4 programos (pilna programa su vartotojo sąsaja)
 * Programa turi turėti programos lango ikoną ir norimą pavadinimą
