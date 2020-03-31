@@ -189,6 +189,87 @@ setuptools 40.6.2
 
 DEMONSTRACIJA
 
+# EXE failų kūrimas
+
+## Pyinstaller diegimas Windows sistemoje
+
+Diegimas Windows komandinėje eilutėje cmd (Win, c, m, d, ENTER):
+
+```cmd
+C:\Users\Donoras\Desktop\Projektas>pip install pyinstaller
+```
+
+## Padarome EXE failą iš programos su konsole
+
+```python
+print("Sveikas, pasauli!")
+```
+
+## Atidarome cmd arba PyCharm terminalą:
+
+Paleidžiame terminale:
+```cmd
+pyinstaller --onefile sveiki.py
+```
+
+Problema: dukart spragtelėjus, langas iškart užsidaro
+
+Sprendimas:
+```python
+print("Sveikas, pasauli!")
+input("Norėdami uždaryti spauskite ENTER")
+```
+
+## Padarome EXE failą iš programos su grafine sąsaja
+
+```python
+from tkinter import *
+
+pagrindinis = Tk()
+uzrasas = Label(pagrindinis, text="Sveikas,
+pasauli!")
+uzrasas.pack()
+pagrindinis.mainloop()
+```
+
+Paleidžiame terminale:
+```cmd
+pyinstaller --onefile -w sveiki2.py
+```
+
+## Kaip pakeisti lango ikoną, pavadinimą, lango dydį
+
+Kaip gauti programos ikoną:
+
+Kaip gauti norimą ikoną (PNG, 32px):
+www.flaticon.com
+
+Kaip konvertuoti ikoną į norimą formatą:
+https://icoconvert.com/
+
+```python
+from tkinter import *
+
+pagrindinis = Tk()
+uzrasas = Label(pagrindinis, width=40, height=10, text="Sveikas, pasauli!")
+pagrindinis.title("Mano programa")
+pagrindinis.iconbitmap(r'sveikinimasis.ico')
+uzrasas.pack()
+pagrindinis.mainloop()
+```
+
+Paleidžiame terminale:
+```cmd
+pyinstaller --onefile -w sveikinimas.py
+```
+
+Kaip pakeisti programos ikoną
+
+```cmd
+Paleidžiame terminale:
+pyinstaller --onefile -w --icon=sveikinimas.ico sveikinimas.py
+```
+
 # Užduotys
 
 ## 1 užduotis
@@ -197,3 +278,15 @@ Išbandyti šioje pamokoje aprašytus žingsnius:
 * Jame sukurti virtualią aplinką
 * Ją aktyvuoti
 * Į ją įdiegti, pavyzdžiui, pyinstaller paketą
+
+## 2 Užduotis (pagal 4-3)
+
+Sukurti paleidžiamąjį failą iš programos, kuri:
+* Leistų vartotojui įvesti metus nuo ir metus iki
+* Atspausdintų visus keliamuosius metus pagal duotą rėžį
+* Paleidžiamasis failas turi turėti norimą ikoną
+
+## 3 Užduotis (pagal 10-4)
+* Padaryti paleidžiamąjį failą iš 11 paskaitos 4 programos (pilna programa su vartotojo sąsaja)
+* Programa turi turėti programos lango ikoną ir norimą pavadinimą
+* Paleidžiamasis failas turi turėti norimą ikoną
