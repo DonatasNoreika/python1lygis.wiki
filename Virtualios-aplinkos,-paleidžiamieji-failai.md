@@ -189,7 +189,7 @@ setuptools 40.6.2
 
 DEMONSTRACIJA
 
-# Užduotis
+# Užduotys
 
 ## 1 užduotis
 Išbandyti šioje pamokoje aprašytus žingsnius:
