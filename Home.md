@@ -14,6 +14,8 @@ Online paskaitų įrašai:
 
 [10 paskaita - Grafinės sąsajos (GUI) kūrimas](https://youtu.be/0ZsmvmD29aM)
 
+[11 paskaita - Virtualios aplinkos, paleidžiamieji failai](https://youtu.be/IVoWFFFgWcc)
+
 ***
 
 Paskaitų kalendorius:
