@@ -113,7 +113,7 @@ setuptools 40.6.2
 
 Naujoje virtualioje aplinkoje:
 ```cmd
-C:\Users\Donoras\Desktop\Projektas>python -m venv venv –system-site-packages
+C:\Users\Donoras\Desktop\Projektas>python -m venv venv --system-site-packages
 
 C:\Users\Donoras\Desktop\Projektas>venv\Scripts\activate.bat
 
