@@ -32,3 +32,5 @@
 ## 10 pamoka
 [Grafinės sąsajos (GUI) kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/Grafin%C4%97s-s%C4%85sajos-(GUI)-k%C5%ABrimas)
 
+## 11 pamoka
+[Virtualios aplinkos, paleidžiamieji failai](https://github.com/DonatasNoreika/python1lygis/wiki/Virtualios-aplinkos,-paleid%C5%BEiamieji-failai)
