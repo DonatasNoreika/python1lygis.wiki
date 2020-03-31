@@ -279,14 +279,14 @@ Išbandyti šioje pamokoje aprašytus žingsnius:
 * Ją aktyvuoti
 * Į ją įdiegti, pavyzdžiui, pyinstaller paketą
 
-## 2 Užduotis (pagal 4-3)
+## 2 Užduotis (pagal 4-3) - programa su konsole
 
 Sukurti paleidžiamąjį failą iš programos, kuri:
 * Leistų vartotojui įvesti metus nuo ir metus iki
 * Atspausdintų visus keliamuosius metus pagal duotą rėžį
 * Paleidžiamasis failas turi turėti norimą ikoną
 
-## 3 Užduotis (pagal 10-4)
+## 3 Užduotis (pagal 10-4) - programa su GUI (tkinter)
 * Padaryti paleidžiamąjį failą iš 10 paskaitos 4 programos (pilna programa su vartotojo sąsaja)
 * Programa turi turėti programos lango ikoną ir norimą pavadinimą
 * Paleidžiamasis failas turi turėti norimą ikoną
