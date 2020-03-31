@@ -79,7 +79,7 @@ pywin32-ctypes==0.2.0
 ## Tai išsaugome į failą requirements.txt:
 
 ```cmd
-pip freeze > requirements.txt
+(venv) C:\Users\Donoras\Desktop\Projektas>pip freeze > requirements.txt
 ```
 
 ## Kaip įdiegti paketus iš reikalavimų failo?
