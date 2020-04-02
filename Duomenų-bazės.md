@@ -195,7 +195,7 @@ with conn:
 # Užduotys
 
 ## 1 užduotis
-Parsisiųskite lentelę, atsidarykite ją programoje [DB Browser for SQLite](https://sqlitebrowser.org/) ir skiltyje "Execute SQL" atlikite šias SQL užklausas:
+Parsisiųskite [lentelę](https://github.com/DonatasNoreika/python1lygis/blob/master/darbuotojai.db), atsidarykite ją programoje [DB Browser for SQLite](https://sqlitebrowser.org/) ir skiltyje "Execute SQL" atlikite šias SQL užklausas:
 
 1. Išrinkite visus duomenis iš lentelės “DARBUOTOJAI”.
 2. Išrinkite visus duomenis iš stulpelio “GIMIMO_DATA” - lentelėje “DARBUOTOJAS”.
