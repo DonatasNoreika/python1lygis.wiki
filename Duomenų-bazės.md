@@ -101,3 +101,34 @@ with conn:
     amzius integer
     )""")
 ```
+
+## Kaip dirbti su laikina duomenų baze:
+
+```python
+import sqlite3
+
+conn = sqlite3.connect(":memory:")
+c = conn.cursor()
+
+with conn:
+    c.execute("""CREATE TABLE IF NOT EXISTS
+    asmenys (
+    vardas text,
+    pavarde text,
+    amzius integer
+    )""")
+```
+
+## Kaip įdėti įrašą (eilutę) į lentelę:
+```sql
+import sqlite3
+
+conn = sqlite3.connect("duomenu_baze.db")
+c = conn.cursor()
+
+with conn:
+    c.execute("INSERT INTO darbuotojai VALUES ('Domantas', 'Rutkauskas', 1500)")
+
+    c.execute("INSERT INTO darbuotojai VALUES ('Rimas', 'Radzevičius', 1000)")
+```
+
