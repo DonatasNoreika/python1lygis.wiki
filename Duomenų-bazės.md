@@ -19,6 +19,21 @@
 
 # Svarbiausios DB (SQL) užklausos
 
+* **SELECT **sakinys naudojamas įrašams iš vienos ar daugiau lentelių atrinkti.
+* **FROM **sakinyje nurodomos lentelės, iš kurių reikia išrinkti eilutes (sąryšiai gali būti nurodomi skirtingais JOIN variantais).
+* **WHERE **sakinyje nurodoma sąlyga, kurią turi tenkinti grąžinamos eilutės.
+* **GROUP BY** sąlygoje nurodoma, kad reikia grupuoti tam tikras eilutes. Grupuojant eilutes, dažniausiai naudojamos agregatinės funkcijos maksimalioms, vidutinėms ir panašioms reikšmėms išrinkti iš grupuotų eilučių.
+
+* **ORDER BY** sakiniu nurodoma viena ar daugiau rikiavimo sąlygų.
+* **HAVING** sakinyje nurodomas kriterijus, taikomas grupuojamoms eilutėms;
+* **HAVING** raktinis žodis gali būti naudojamas tik tais atvejais, jeigu užklausoje yra GROUP BY sakinys.
+
+* **INSERT** vartojamas naujų įrašų įterpimui į lentelę.
+* **DELETE** leidžia ištrinti įrašus iš lentelės.
+* **UPDATE** naudojamas pakeisti vieno ar daugiau įrašų reikšmes.
+* **DISTINCT** - skirtingų reikšmių išrinkimas.
+* **DROP TABLE** pašalina visą lentelę.
+
 ## Kaip sukurti lentelę
 ```sql
 CREATE TABLE darbuotojai (vardas text, pavarde text, atlyginimas integer)
@@ -180,6 +195,26 @@ with conn:
 # Užduotys
 
 ## 1 užduotis
+Parsisiųskite lentelę, atsidarykite ją programoje [DB Browser for SQLite](https://sqlitebrowser.org/) ir skiltyje "Execute SQL" atlikite šias SQL užklausas:
+
+1. Išrinkite visus duomenis iš lentelės “DARBUOTOJAI”.
+2. Išrinkite visus duomenis iš stulpelio “GIMIMO_DATA” - lentelėje “DARBUOTOJAS”.
+3. Išrinkite visus duomenis iš stulpelių “VARDAS”,”PAVARDĖ”, “PAREIGOS” - lentelėje “DARBUOTOJAI”.
+4. Išrinkite skirtingas reikšmes iš stulpelio SKYRIUS_PAVADINIMAS - lentelėje “DARBUOTOJAI”.
+5. Išrinkite visus duomenis apie darbuotojus, kurie dirba Gamybos skyriuje.
+6. Išrinkite duomenis, kokias pareigas užima Giedrius
+7. Išrinkite visus duomenis apie darbuotojus, kurių gimimo data - 1986-09-19
+8. Išrinkite darbuotojų vardus, kurių pavardės yra Sabutis
+9. Išrinkite duomenis (vardą ir pavardę) apie programuotojus iš Gamybos skyriaus
+10. Įterpkite į lentelę “DARBUOTOJAI” naują darbuotoją, užpildydami visus reikiamus laukus (asmens kodą, vardą, pavardę, nuo kada pradėjo dirbti, gimimo metus, pareigas, skyriaus pavadinimą ir projekto numerį ).
+11. Įterpkite į lentelę “DARBUOTOJAI” naują darbuotoją, užpildydami tik laukus (asmens kodą, vardą, pavardę, nuo kada pradėjo dirbti, gimimo metus). Pareigas ir skyriaus pavadinimą palikite neužpildytus.
+12. Užpildykite likusius tuščius laukus “DARBUOTOJAI” lentelėje, jūsų prieš tai įterptame įraše. Priskirkite darbuotojui pareigas ir skyrių.
+13. Ištrinkite lentelės “DARBUOTOJAI” įrašą, kurio asmens kodas yra toks, kurį jūs sukūrėte.
+14. Įterpkite, du darbuotojus, pavarde Antanaitis kurių pareigos būtų “Programuotojas”.
+15. Pakeiskite, abiejų Antanaičių pareigas į “Testuotojas” vienu sakiniu.
+16. Suskaičiuokite, kiek įmonėje dirba Testuotojų.
+
+## 2 užduotis
 * Sukurti programą, kuri:
 * Sukurtų duomenų bazę (atmintyje)
 * Sukurtų lentelę paskaitos su stulpeliais pavadinimas, destytojas ir trukme
