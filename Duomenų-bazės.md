@@ -5,6 +5,8 @@
 * Reliacinė duomenų bazėje lentelės susijusios tarpusavyje ryšiais
 * Su duomenų baze komunikuojama užklausomis (taip kuriamos lentelės, stulpeliai, jų tipai, keičiami, trinami duomenys)
 
+Darbui su duomenų baze (be python) naudosime programą [DB Browser for SQLite](https://sqlitebrowser.org/)
+
 ## Duomenų bazių pavyzdžiai
 
 * Oracle
