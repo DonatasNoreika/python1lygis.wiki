@@ -132,3 +132,56 @@ with conn:
     c.execute("INSERT INTO darbuotojai VALUES ('Rimas', 'Radzevičius', 1000)")
 ```
 
+## Kaip ieškoti įrašų lentelėje:
+```sql
+import sqlite3
+
+conn = sqlite3.connect("duomenu_baze.db")
+c = conn.cursor()
+
+with conn:
+    c.execute("SELECT * From darbuotojai WHERE pavarde='Rutkauskas'")
+    print(c.fetchall())
+```
+
+## Kaip pakeisti įrašą lentelėje:
+```sql
+import sqlite3
+
+conn = sqlite3.connect("duomenu_baze.db")
+c = conn.cursor()
+
+with conn:
+    c.execute("UPDATE darbuotojai SET atlyginimas=3000 WHERE pavarde='Radzevičius'")
+
+    with conn:
+        c.execute("SELECT * From darbuotojai")
+        print(c.fetchall())
+```
+
+## Kaip ištrinti įrašą (eilutę) lentelėje:
+```python
+import sqlite3
+
+conn = sqlite3.connect("duomenu_baze.db")
+c = conn.cursor()
+
+with conn:
+    c.execute("DELETE from darbuotojai WHERE pavarde='Rutkauskas'")
+
+with conn:
+    c.execute("SELECT * From darbuotojai")
+    print(c.fetchall())
+```
+
+# Užduotys
+
+## 1 užduotis
+* Sukurti programą, kuri:
+* Sukurtų duomenų bazę (atmintyje)
+* Sukurtų lentelę paskaitos su stulpeliais pavadinimas, destytojas ir trukme
+* Sukurtų tris paskaitas: ('Vadyba', 'Domantas', 40), ('Python', 'Donatas', 80) ir ('Java', 'Tomas', 80)
+* Atspausdintų tik tas paskaitas, kurių trukmė didesnė už 50
+* Atnaujintų paskaitos „Python“ pavadinimą į „Python programavimas“
+* Ištrintų paskaitą, kurios dėstytojas – „Tomas“
+* Atspausdintų visas paskaitas (visą lentelę)
