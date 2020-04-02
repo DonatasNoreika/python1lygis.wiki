@@ -20,3 +20,50 @@
 ```sql
 CREATE TABLE darbuotojai (vardas text, pavarde text, atlyginimas integer)
 ```
+
+## Kaip įdėti įrašą (eilutę) į lentelę:
+```sql
+INSERT INTO darbuotojai (vardas, pavarde, atlyginimas) VALUES (naujasvardas, naujapavarde, naujasatlyginimas)
+```
+
+## Kaip peržiūrėti įrašus lentelėje:
+```sql
+SELECT * FROM darbuotojai
+```
+arba
+```sql
+SELECT * FROM darbuotojai WHERE pavarde = ieskomapavarde
+```
+
+## Kaip pakeisti įrašą lentelėje:
+```sql
+UPDATE darbuotojai SET atlyginimas = naujasatlyginimas WHERE pavarde = ieskomapavarde
+```
+
+## Kaip ištrinti lentelės įrašą:
+```sql
+DELETE from darbuotojai WHERE vardas = ieskomasvardas AND pavarde = ieskomapavarde
+```
+
+# Kaip dirbti su SQLite per Python kodą
+
+```python
+import sqlite3
+
+conn = sqlite3.connect("duomenu_baze.db")
+c = conn.cursor()
+
+c.execute("""CREATE TABLE darbuotojai (
+            vardas text,
+            pavarde text,
+            atlyginimas integer
+            )""")
+
+conn.commit()
+conn.close()
+```
+
+Jei pakartosime kodą dar kartą:
+```cmd
+sqlite3.OperationalError: table darbuotojai already exists
+```
