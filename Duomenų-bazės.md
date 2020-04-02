@@ -63,7 +63,7 @@ UPDATE darbuotojai SET atlyginimas = naujasatlyginimas WHERE pavarde = ieskomapa
 DELETE from darbuotojai WHERE vardas = ieskomasvardas AND pavarde = ieskomapavarde
 ```
 
-# Kaip dirbti su SQLite per Python kodą
+# Darbas su duomenų baze per Python
 
 ```python
 import sqlite3
