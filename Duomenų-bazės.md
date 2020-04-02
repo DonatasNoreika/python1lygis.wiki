@@ -67,3 +67,37 @@ Jei pakartosime kodą dar kartą:
 ```cmd
 sqlite3.OperationalError: table darbuotojai already exists
 ```
+
+## Kaip nekurti lentelės, jei ji yra:
+
+```python
+import sqlite3
+
+conn = sqlite3.connect("duomenu_baze.db")
+c = conn.cursor()
+
+c.execute("""CREATE TABLE IF NOT EXISTS darbuotojai (
+            vardas text,
+            pavarde text,
+            atlyginimas integer
+            )""")
+
+conn.commit()
+conn.close()
+```
+
+## Kaip išvengti commit ir close kvietimo
+```python
+import sqlite3
+
+conn = sqlite3.connect("duomenu_baze.db")
+c = conn.cursor()
+
+with conn:
+    c.execute("""CREATE TABLE IF NOT EXISTS
+    asmenys (
+    vardas text,
+    pavarde text,
+    amzius integer
+    )""")
+```
