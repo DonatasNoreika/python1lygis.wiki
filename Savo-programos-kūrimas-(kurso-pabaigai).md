@@ -24,3 +24,18 @@ Svarbiausia – kad programa pačiam būtų įdomi ir aktuali :)
 * Testas
 * **Žaidimas**. Kryžiukai/nuliukai. Akmuo, lapas, žirklės
 * Bet kokia kita norima programa
+
+## Galima panaudoti:
+* Objektus, paveldėjimą
+* Failus
+* Programą sukurti keliuose failuose
+* Papildomus importuojamus modulius
+* Try/except
+* Vartotojo sąsają (Tkinter ar kitą)
+* Duomenų bazes (SQLite, SQLAlchemy)
+* Unit testus
+* Klaidų žurnalą (loginimą)
+* Pageidautina sukurti programos exe failą su ikona ir t.t.
+* Kitas technologijas
+
+Pageidautina naudoti kurse išmoktas technologijas, bet nebūtinai.
