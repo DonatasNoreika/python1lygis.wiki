@@ -40,3 +40,5 @@
 
 ## 13 pamoka
 [Duomenų bazės 2 - SQLAlchemy ORM](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s-2)
+[Savo programos kūrimas (kurso pabaigai)](https://github.com/DonatasNoreika/python1lygis/wiki/Savo-programos-k%C5%ABrimas-(kurso-pabaigai))
+
