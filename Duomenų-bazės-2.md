@@ -65,15 +65,44 @@ session.commit()
 ```python
 projektas1 = session.query(Projektas).get(1)
 
-projektas2 = session.query(Projektas).filter_by(name="2 projektas").one()
-
-projektai = session.query(Projektas).all()
-
 print(projektas1.name)
 # Naujas pr.
+```
+
+```python
+projektas2 = session.query(Projektas).filter_by(name="2 projektas").one()
+```
+
+```python
+projektai = session.query(Projektas).all()
 
 for projektas in projektai:
     print(projektas.name, projektas.price)
 # Naujas pr. 20000.0
 # 2 projektas 55000.0
 ```
+
+## Kaip pakeisti duomenis lentelėje (crUd):
+```python
+projektas1 = session.query(Projektas).get(1)
+projektas1.price = 22000
+session.commit()
+```
+
+```python
+projektas2 = session.query(Projektas).filter_by(name="2 projektas").one()
+projektas2.name = "2 projektas tikrai"
+session.commit()
+```
+
+## Kaip ištrinti duomenis lentelėje (cruD):
+```python
+projektas1 = session.query(Projektas).filter_by(name="Naujas pr.").one()
+
+session.delete(projektas1)
+session.commit()
+```
+
+# Užduotys
+
+## 1 užduotis
