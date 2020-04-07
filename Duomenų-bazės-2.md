@@ -49,4 +49,5 @@ Session = sessionmaker(bind=engine)
 session = Session()
 ```
 
-## Kaip įrašyti duomenis į lentelę (Crud):
+## Kaip įrašyti duomenis į lentelę:
+(**C**rud)
