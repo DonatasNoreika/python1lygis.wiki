@@ -223,3 +223,5 @@ Parsisiųskite [lentelę](https://github.com/DonatasNoreika/python1lygis/blob/ma
 * Atnaujintų paskaitos „Python“ pavadinimą į „Python programavimas“
 * Ištrintų paskaitą, kurios dėstytojas – „Tomas“
 * Atspausdintų visas paskaitas (visą lentelę)
+
+[Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Duomen%C5%B3%20baz%C4%97s%201%20-%20SQLite3)
