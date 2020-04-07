@@ -12,3 +12,15 @@ Jei programa paprastesnė, būtų gerai, kad sukurtumėte jai grafine sąsają,
 papildomų funkcijų
 
 Svarbiausia – kad programa pačiam būtų įdomi ir aktuali :)
+
+## Idėjos
+* **Katalogai** (asmenų, darbuotojų, paskaitų ir t.t.). Duomenų saugojimui galima panaudoti DB, failus arba Pickle. Įgyvendinti CRUD (create, read, update, delete) – programa turėtų leisti įvesti, nuskaityti, pakeisti, ištrinti įrašus apie objektus
+* **Darbas su failais.** Įrašyti pasirinktą informaciją į failus, ją nuskaityti, analizuoti tekstinius failus ir t.t.
+* Kalkuliatorius
+* Arabiškų skaičių konvertavimas į romėniškus ir atvirkščiai
+* Boulingo taškų skaičiuoklė
+* Saugių slaptažodžių generatorius
+* Klausimynas
+* Testas
+* **Žaidimas**. Kryžiukai/nuliukai. Akmuo, lapas, žirklės
+* Bet kokia kita norima programa
