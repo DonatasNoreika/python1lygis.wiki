@@ -1,7 +1,37 @@
 # Darbas su SQLAlchemy
 
 ## Modulis SQLAlchemy susideda iš dviejų dalių:
-* **SQL Alchemy Core** – įrankis, skirtas manipuliuoti, modifikuoti ir paleisti įvairias SQL užklausas (labai panašiai, kaip su SQlite3, tik dirba su visomis duomenų bazėmis):
+* **SQL Alchemy Core** – įrankis, skirtas manipuliuoti, modifikuoti ir paleisti įvairias SQL užklausas. Labai panašiai, kaip ir SQlite3, tik dirba su visomis duomenų bazėmis:
 [https://docs.sqlalchemy.org/en/13/core/engines.html](https://docs.sqlalchemy.org/en/13/core/engines.html)
 
 * **SQL Alchemy ORM** (ORM – Object Related Mapping) – įrankis, skirtas automatiškai susieti Python objektus su lentelėmis duomenų bazėje ir vykdyti įvairius veiksmus (CRUD), nenaudojant SQL užklausų
+
+SQLAlchemy nėra vienintelis ORM funkcionalumą siūlantis modulis. Net ir Python pagrindu yra sukurta daugiau įrankių. Panašius modulius turi JAVA (Hibernate), kitos programavimo kalbos.
+
+# SQL Alchemy ORM
+
+## Kaip susikurti objekto klasę, iš kurios bus sukurta lentelė:
+Tam, kad sukurtume reikiamos struktūros duomenų bazę ir ja naudotumės, užtenka sukurti SQLAlchemy klasę ir ją paleisti.
+
+```python
+import datetime
+from sqlalchemy import Column, Integer, String, DateTime, create_engine
+from sqlalchemy.ext.declarative import declarative_base
+
+engine = create_engine('sqlite:///projektai.db')
+Base = declarative_base()
+
+class Projektas(Base):
+    __tablename__ = 'Projektas'
+    id = Column(Integer, primary_key=True)
+    name = Column("Pavadinimas", String)
+    price = Column("Kaina", String)
+    created_date = Column("Sukūrimo data", DateTime, default=datetime.datetime.utcnow)
+
+def __init__(self, name, price):
+    self.name = name
+    self.price = price
+
+Base.metadata.create_all(engine)
+```
+
