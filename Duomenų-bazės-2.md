@@ -15,7 +15,7 @@ Tam, kad sukurtume reikiamos struktūros duomenų bazę ir ja naudotumės, užte
 
 ```python
 import datetime
-from sqlalchemy import Column, Integer, String, DateTime, create_engine
+from sqlalchemy import Column, Integer, String, Float, DateTime, create_engine
 from sqlalchemy.ext.declarative import declarative_base
 
 engine = create_engine('sqlite:///projektai.db')
@@ -25,7 +25,7 @@ class Projektas(Base):
     __tablename__ = 'Projektas'
     id = Column(Integer, primary_key=True)
     name = Column("Pavadinimas", String)
-    price = Column("Kaina", String)
+    price = Column("Kaina", Float)
     created_date = Column("Sukūrimo data", DateTime, default=datetime.datetime.utcnow)
 
 def __init__(self, name, price):
@@ -51,3 +51,12 @@ session = Session()
 
 ## Kaip įrašyti duomenis į lentelę:
 (**C**rud)
+```python
+projektas1 = Projektas ("Naujas pr.", 20000)
+session.add(projektas1)
+session.commit()
+
+projektas2 = Projektas ("2 projektas", 55000)
+session.add(projektas2)
+session.commit()
+```
