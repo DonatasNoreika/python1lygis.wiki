@@ -35,3 +35,18 @@ def __init__(self, name, price):
 Base.metadata.create_all(engine)
 ```
 
+# Kaip įrašyti, nuskaityti, atnaujinti, ištrinti duomenys SQLAlchemy lentelėje
+(CRUD – create, read, update, delete)
+
+## Kaip sukurti ryšį su sukurta DB kitame faile:
+```python
+from sqlalchemy import create_engine
+from sqlalchemy.orm import sessionmaker
+from projektas import Projektas
+
+engine = create_engine('sqlite:///projektai.db')
+Session = sessionmaker(bind=engine)
+session = Session()
+```
+
+## Kaip įrašyti duomenis į lentelę (Crud):
