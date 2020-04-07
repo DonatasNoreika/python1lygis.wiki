@@ -60,3 +60,20 @@ projektas2 = Projektas ("2 projektas", 55000)
 session.add(projektas2)
 session.commit()
 ```
+
+## Kaip gauti duomenis iš lentelės (cRud):
+```python
+projektas1 = session.query(Projektas).get(1)
+
+projektas2 = session.query(Projektas).filter_by(name="2 projektas").one()
+
+projektai = session.query(Projektas).all()
+
+print(projektas1.name)
+# Naujas pr.
+
+for projektas in projektai:
+    print(projektas.name, projektas.price)
+# Naujas pr. 20000.0
+# 2 projektas 55000.0
+```
