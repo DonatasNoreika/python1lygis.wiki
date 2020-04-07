@@ -28,9 +28,9 @@ class Projektas(Base):
     price = Column("Kaina", Float)
     created_date = Column("Sukūrimo data", DateTime, default=datetime.datetime.utcnow)
 
-def __init__(self, name, price):
-    self.name = name
-    self.price = price
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
 
 Base.metadata.create_all(engine)
 ```
