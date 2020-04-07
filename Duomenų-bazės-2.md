@@ -55,11 +55,11 @@ session = Session()
 ## Kaip įrašyti duomenis į lentelę:
 (**C**rud)
 ```python
-projektas1 = Projektas ("Naujas pr.", 20000)
+projektas1 = Projektas("Naujas pr.", 20000)
 session.add(projektas1)
 session.commit()
 
-projektas2 = Projektas ("2 projektas", 55000)
+projektas2 = Projektas("2 projektas", 55000)
 session.add(projektas2)
 session.commit()
 ```
