@@ -40,3 +40,44 @@ logging.warning(f"Dalyba: {a} / {b} = {padalinom}")
 **ERROR** Due to a more serious problem, the software has not been able to perform some function.
 
 **CRITICAL** A serious error, indicating that the program itself may be unable to continue running.
+
+## Kaip nustatyti loginimo pranešimų lygį:
+```python
+import logging
+
+logging.basicConfig(level=logging.DEBUG)
+
+def dalyba(a, b):
+    return a / b
+
+a = 10
+b = 5
+
+padalinom = dalyba(a, b)
+
+logging.debug(f"Dalyba: {a} / {b} = {padalinom}")
+
+# DEBUG:root:Dalyba: 10 / 5 = 2.0
+```
+
+## Kaip nustatyti loginimą į failą:
+```python
+import logging
+
+logging.basicConfig(filename='aritmetika.log',
+level=logging.DEBUG)
+
+def dalyba(a, b):
+    return a / b
+
+a = 10
+b = 5
+padalinom = dalyba(a, b)
+
+logging.debug(f"Dalyba: {a} / {b} = {padalinom}")
+```
+
+faile aritmetika.log:
+```
+# DEBUG:root:Dalyba: 10 / 5 = 2.0
+```
