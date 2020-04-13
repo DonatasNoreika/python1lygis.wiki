@@ -169,3 +169,105 @@ Failo aritmetika.log nėra
 2020-04-13 15:40:31,564:INFO:Sukurtas darbuotojas: Tomas Kucinskas
 2020-04-13 15:40:31,564:INFO:Sukurtas darbuotojas: Rokas Radzevicius
 ```
+
+Problema!
+
+**Sprendimas:**
+
+**Faile aritmetika.py:**
+```python
+import logging
+logger = logging.getLogger(__name__)
+file_handler = logging.FileHandler('aritmetika.log')
+logger.addHandler(file_handler)
+
+logger.setLevel(logging.DEBUG)
+
+formatter = logging.Formatter('%(asctime)s:%(levelname)s:%(name)s:%(message)s')
+file_handler.setFormatter(formatter)
+
+def dalyba(a, b):
+    return a / b
+
+a = 10
+b = 5
+
+padalinom = dalyba(a, b)
+logger.info(f"Dalyba: {a} / {b} = {padalinom}")
+```
+
+**Faile aritmetika.log:**
+```
+2019-04-16 11:52:14,076:INFO:__main__:Dalyba: 20 / 5 = 4.0
+```
+
+Tą patį galime padaryti ir faile asmenys.py
+
+## Kaip loginti klaidas ir į failą ir į konsolę:
+```python
+import logging
+logger = logging.getLogger(__name__)
+file_handler = logging.FileHandler('aritmetika.log')
+logger.addHandler(file_handler)
+
+logger.setLevel(logging.DEBUG)
+
+formatter = logging.Formatter('%(asctime)s:%(levelname)s:%(name)s:%(message)s')
+file_handler.setFormatter(formatter)
+
+stream_handler = logging.StreamHandler()
+stream_handler.setFormatter(formatter)
+logger.addHandler(stream_handler)
+
+def dalyba(a, b):
+    return a / b
+
+a = 10
+b = 5
+
+padalinom = dalyba(a, b)
+logger.info(f"Dalyba: {a} / {b} = {padalinom}")
+```
+
+**Ir faile aritmetika.log ir konsolėje:**
+
+## Kaip loginti klaidas:
+```python
+import logging
+logger = logging.getLogger(__name__)
+file_handler = logging.FileHandler('aritmetika.log')
+logger.addHandler(file_handler)
+
+logger.setLevel(logging.DEBUG)
+
+formatter = logging.Formatter('%(asctime)s:%(levelname)s:%(name)s:%(message)s')
+file_handler.setFormatter(formatter)
+
+stream_handler = logging.StreamHandler()
+stream_handler.setFormatter(formatter)
+logger.addHandler(stream_handler)
+
+def dalyba(a, b):
+    try:
+        rezultatas = a / b
+
+    except ZeroDivisionError:
+        logger.exception("Dalyba is nulio")
+    else:
+        return rezultatas
+
+a = 20
+b = 0
+
+padalinom = dalyba(a, b)
+logger.info(f"Dalyba: {a} / {b} = {padalinom}")
+```
+
+**Ir faile aritmetika.log ir konsolėje:**
+```
+2020-04-13 15:53:35,486:ERROR:__main__:Dalyba is nulio
+Traceback (most recent call last):
+  File "C:/Users/Donoras/PycharmProjects/loginimas_12/aritmetika.py", line 17, in dalyba
+    rezultatas = a / b
+ZeroDivisionError: division by zero
+```
