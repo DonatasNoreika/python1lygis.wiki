@@ -46,3 +46,5 @@
 ## 14 pamoka
 [Duomenų analizė, vizualizacija](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija.ipynb)
 
+## 15 pamoka
+[Loginimas](https://github.com/DonatasNoreika/python1lygis/wiki/Loginimas)
