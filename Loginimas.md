@@ -64,8 +64,7 @@ logging.debug(f"Dalyba: {a} / {b} = {padalinom}")
 ```python
 import logging
 
-logging.basicConfig(filename='aritmetika.log',
-level=logging.DEBUG)
+logging.basicConfig(filename='aritmetika.log', level=logging.DEBUG)
 
 def dalyba(a, b):
     return a / b
@@ -77,7 +76,58 @@ padalinom = dalyba(a, b)
 logging.debug(f"Dalyba: {a} / {b} = {padalinom}")
 ```
 
-faile aritmetika.log:
+**faile aritmetika.log:**
 ```
 # DEBUG:root:Dalyba: 10 / 5 = 2.0
 ```
+
+## Kaip nustatyti loginimo pranešimų formatą:
+[https://docs.python.org/3/library/](https://docs.python.org/3/library/)
+
+```python
+import logging
+
+logging.basicConfig(filename='aritmetika.log', level=logging.DEBUG, format='%(asctime)s:%(levelname)s:%(message)s')
+
+def dalyba(a, b):
+    return a / b
+
+a = 10
+b = 5
+
+padalinom = dalyba(a, b)
+logging.debug(f"Dalyba: {a} / {b} = {padalinom}")
+```
+
+**faile aritmetika.log:**
+```
+2020-04-13 15:29:00,473:DEBUG:Dalyba: 10 / 5 = 2.0
+```
+
+## Loginimas su objektais:
+```python
+import logging
+
+logging.basicConfig(filename='asmenys.log', level=logging.INFO, format='%(asctime)s:%(levelname)s:%(message)s')
+
+class Asmuo:
+
+    def __init__(self, vardas, pavarde):
+        self.vardas = vardas
+        self.pavarde = pavarde
+        logging.info(f"Sukurtas darbuotojas: {self.vardas} {self.pavarde}")
+
+tadas = Asmuo("Tomas", "Kucinskas")
+rokas = Asmuo("Rokas", "Radzevicius")
+```
+
+**faile asmenys.log:**
+```
+2020-04-13 15:31:00,451:INFO:Sukurtas darbuotojas: Tomas Kucinskas
+2020-04-13 15:31:00,451:INFO:Sukurtas darbuotojas: Rokas Radzevicius
+```
+
+## Savo logerio sukūrimas:
+
+**Faile aritmetika.py:**
+```python
