@@ -271,3 +271,41 @@ Traceback (most recent call last):
     rezultatas = a / b
 ZeroDivisionError: division by zero
 ```
+
+# Užduotys:
+
+## 1 užduotis
+
+Sukurti funkcijas, kurios:
+* Gražintų visų paduotų skaičių sumą (su *args argumentu)
+* Gražintų paduoto skaičiaus šaknį (panaudoti math.sqrt())
+* Gražintų paduoto sakinio simbolių kiekį (su len())
+* Gražintų rezultatą, skaičių x padalinus iš y
+
+Nustatyti standartinį logerį (logging) taip, kad jis:
+* Saugotų pranešimus į norimą failą
+* Saugotų INFO lygio žinutes
+* Pranešimai turi būti tokiu formatu: data/laikas, lygis, žinutė
+
+Kiekviena funkcija turi sukurti INFO lygio log pranešimą apie tai, ką
+atliko, pvz.:
+
+```python
+logging.info(f"Skaiciu {args} suma lygi: {sum(args)}")
+```
+
+Paleisti kiekvieną funkciją su norimais argumentais
+
+## 2 užduotis
+
+Perdaryti 1 užduoties programą, kad:
+* Į šaknies funkciją padavus string tipo argumetrą, į log failą būtų išsaugoma išimties klaida su norimu tekstu
+* Į dalybos funkciją antrą argumentą padavus 0, į log failą būtų išsaugoma išimties klaida su norimu tekstu
+
+**Patarimas**: panaudoti try/except/else, logging.exception()
+
+## 3 užduotis
+
+Perdaryti 2 užduoties programą, kad:
+* Būtų sukurtas savo logeris, kuris fikstuotus visus anksčiau aprašytus pranešimus
+* Sukurtas logeris ne tik išsaugotų pranešimus faile, bet ir atvaizduotų juos konsolėje
