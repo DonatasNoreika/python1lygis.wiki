@@ -129,5 +129,43 @@ rokas = Asmuo("Rokas", "Radzevicius")
 
 ## Savo logerio sukūrimas:
 
+**Faile asmenys.py:**
+```python
+import logging
+
+logging.basicConfig(filename='asmenys.log', level=logging.INFO, format='%(asctime)s:%(levelname)s:%(message)s')
+
+class Asmuo:
+
+    def __init__(self, vardas, pavarde):
+        self.vardas = vardas
+        self.pavarde = pavarde
+        logging.info(f"Sukurtas darbuotojas: {self.vardas} {self.pavarde}")
+
+tadas = Asmuo("Tomas", "Kucinskas")
+rokas = Asmuo("Rokas", "Radzevicius")
+```
+
 **Faile aritmetika.py:**
 ```python
+import logging
+import log_asmenys
+
+logging.basicConfig(filename='aritmetika.log', level=logging.DEBUG, format='%(asctime)s:%(levelname)s:%(name)s:%(message)s')
+
+def dalyba(a, b):
+    return a / b
+
+a = 10
+b = 5
+
+padalinom = dalyba(a, b)
+logging.debug(f"Dalyba: {a} / {b} = {padalinom}")
+```
+**Rezultatas:**
+Failo aritmetika.log nėra
+**Faile asmenys.log:**
+```
+2020-04-13 15:40:31,564:INFO:Sukurtas darbuotojas: Tomas Kucinskas
+2020-04-13 15:40:31,564:INFO:Sukurtas darbuotojas: Rokas Radzevicius
+```
