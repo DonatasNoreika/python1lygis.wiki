@@ -377,3 +377,5 @@ Padaryti minibiudžeto programą, kuri:
 3. Metodas prideti_islaidu_irasa(self, suma), kuris priimtų paduotą sumą, sukurtų išlaidų objektą ir įdėtų jį į biudžeto žurnalą
 4. Metodas gauti_balansą(self), kuris gražintų žurnale laikomų pajamų ir išlaidų balansą.
 5. Metodas parodyti_ataskaita(self), kuris atspausdintų visus pajamų ir išlaidų įrašus (nurodydamas kiekvieno įrašo tipą ir sumą).
+
+[Atsakymas: minibiudžetas](https://github.com/DonatasNoreika/minibiudzetas)
