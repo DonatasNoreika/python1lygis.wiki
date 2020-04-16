@@ -48,3 +48,7 @@
 
 ## 15 pamoka
 [Loginimas](https://github.com/DonatasNoreika/python1lygis/wiki/Loginimas)
+
+## 16 pamoka
+[WEB vartotojo sąsajos kūrimas (su Flask)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-(%C4%AF%C5%BEanga))
+
