@@ -309,3 +309,5 @@ Perdaryti 1 užduoties programą, kad:
 Perdaryti 2 užduoties programą, kad:
 * Būtų sukurtas savo logeris, kuris fikstuotus visus anksčiau aprašytus pranešimus
 * Sukurtas logeris ne tik išsaugotų pranešimus faile, bet ir atvaizduotų juos konsolėje
+
+[Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Loginimas)
