@@ -380,4 +380,5 @@ Padaryti minibiudžeto programą, kuri:
 
 ***
 [Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Objektinis%20programavimas%20I)
+
 [Atsakymas: minibiudžetas](https://github.com/DonatasNoreika/minibiudzetas)
