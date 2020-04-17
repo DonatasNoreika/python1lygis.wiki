@@ -392,3 +392,7 @@ The Zen of Python:
 ```python
 import this
 ```
+
+***
+
+[Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Kintamieji%2C%20if%20s%C4%85lyga)
