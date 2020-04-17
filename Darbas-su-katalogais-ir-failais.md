@@ -547,3 +547,6 @@ Sukurti programą, kuri:
 
 Patarimas:
 * import pickle
+
+***
+[Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Darbas%20su%20katalogais%20ir%20failais)
