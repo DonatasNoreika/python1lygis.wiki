@@ -306,3 +306,7 @@ Pakeisti 1 ir 3 užduotis taip, kad neteisingai įvedus duomenis ar įvykus klai
 try/except)
 
 Patarimas: naudoti try/except
+
+***
+
+[Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Boolean%2C%20data%2C%20laikas%2C%20i%C5%A1imtys)
