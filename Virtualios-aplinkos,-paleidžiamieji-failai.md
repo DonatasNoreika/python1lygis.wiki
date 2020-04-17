@@ -292,3 +292,6 @@ Sukurti paleidžiamąjį failą iš programos, kuri:
 * Padaryti paleidžiamąjį failą iš 10 paskaitos 4 programos (pilna programa su vartotojo sąsaja)
 * Programa turi turėti programos lango ikoną ir norimą pavadinimą
 * Paleidžiamasis failas turi turėti norimą ikoną
+
+***
+[Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/paleid%C5%BEiam%C5%B3j%C5%B3%20fail%C5%B3%20k%C5%ABrimas)
