@@ -392,3 +392,7 @@ Perdaryti 5 užduoti taip, kad programa atspausdintų visus keliamuosius metus, 
 **Keliamieji metai yra kas 4 metus, išskyrus paskutinius amžiaus metus, kurie keliamieji yra tik kas 400 metų**
 
 **Patarimas: Google! :)**
+
+***
+
+[Masyvai, ciklai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Programos%20-%20Masyvai%2C%20ciklai)
