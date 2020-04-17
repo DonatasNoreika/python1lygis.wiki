@@ -224,4 +224,7 @@ Parsisiųskite [lentelę](https://github.com/DonatasNoreika/python1lygis/blob/ma
 * Ištrintų paskaitą, kurios dėstytojas – „Tomas“
 * Atspausdintų visas paskaitas (visą lentelę)
 
-[Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Duomen%C5%B3%20baz%C4%97s%201%20-%20SQLite3)
+***
+[Atsakymai 1](https://github.com/DonatasNoreika/python1lygis/blob/master/Programos/Duomen%C5%B3%20baz%C4%97s%201/DB%20uzduotys%201%20-%20atsakymai.pdf)
+
+[Atsakymai 2](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Duomen%C5%B3%20baz%C4%97s%201%20-%20SQLite3)
