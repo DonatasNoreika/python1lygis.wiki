@@ -349,3 +349,6 @@ Nuspaudus klaviatūros mygtuką "Escape", uždarytų programos langą
 Perdaryti bet kurią ankstesnėse pamokose sukurtą arba savo programą, kurioje vartotojas turėjo įvesti duomenis, į programą su grafine sąsaja. Pvz., tą, kuri atrenka keliamuosius metus, skaičiuoja laiką nuo praeitos datos, pateikia informaciją apie įvestą eilutę ar pan.
 
 ![](https://github.com/DonatasNoreika/python1lygis/blob/master/tkinter%20pictures/uzduotis5.jpg)
+
+***
+[Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Grafin%C4%97s%20s%C4%85sajos%20(GUI)%20k%C5%ABrimas)
