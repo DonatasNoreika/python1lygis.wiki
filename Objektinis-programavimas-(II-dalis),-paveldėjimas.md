@@ -152,3 +152,6 @@ Sukurti programą, kuri:
 * Sukurti norimą Darbuotojo objektą
 * Sukurti norimą NormalusDarbuotojas objektą
 * Su abiem objektais paleisti funkciją paskaiciuoti_atlyginima
+
+***
+[Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Objektinis%20programavimas%20II)
