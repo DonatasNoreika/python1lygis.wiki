@@ -378,4 +378,6 @@ Padaryti minibiudžeto programą, kuri:
 4. Metodas gauti_balansą(self), kuris gražintų žurnale laikomų pajamų ir išlaidų balansą.
 5. Metodas parodyti_ataskaita(self), kuris atspausdintų visus pajamų ir išlaidų įrašus (nurodydamas kiekvieno įrašo tipą ir sumą).
 
+***
+[Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Objektinis%20programavimas%20I)
 [Atsakymas: minibiudžetas](https://github.com/DonatasNoreika/minibiudzetas)
