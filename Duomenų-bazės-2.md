@@ -153,3 +153,5 @@ Perdaryti programą 1 užduotyje, kad ji:
 * Leistų paredaguoti įvesto asmens duomenis ir įrašyti atnaujinimus į duomenų bazę
 Sukurti paleidžiamąjį programos failą (exe, su ikona)
 
+***
+[Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Duomen%C5%B3%20baz%C4%97s%202%20-%20SQLAlchemy%20ORM)
