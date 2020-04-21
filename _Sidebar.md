@@ -52,3 +52,5 @@
 ## 16 pamoka
 [WEB vartotojo sąsajos kūrimas (su Flask)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-(%C4%AF%C5%BEanga))
 
+## 17 pamoka
+[Informacijos traukimas iš interneto](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
