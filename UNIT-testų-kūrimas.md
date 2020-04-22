@@ -124,3 +124,81 @@ Keliamieji != Nekeliamieji
 Expected :Nekeliamieji
 Actual   :Keliamieji
 ```
+
+## Kita situacija:
+### Failas: aritmetika.py:
+```python
+def sudetis(a, b):
+    return a + b
+
+def atimtis(a, b):
+    return a - b
+
+def daugyba(a, b):
+    return a * b
+
+def dalyba(a, b):
+    return a / b
+```
+
+### Failas: test_aritmetika.py:
+```python
+import unittest
+import aritmetika
+
+
+class TestAritmetika(unittest.TestCase):
+    def test_sudetis(self):
+        self.assertEqual(15, aritmetika.sudetis(10, 5))
+        self.assertEqual(0, aritmetika.sudetis(-1, 1))
+        self.assertEqual(-2, aritmetika.sudetis(-1, -1))
+
+    def test_atimtis(self):
+        self.assertEqual(5, aritmetika.atimtis(10, 5))
+        self.assertEqual(-2, aritmetika.atimtis(-1, 1))
+        self.assertEqual(0, aritmetika.atimtis(-1, -1))
+
+    def test_daugyba(self):
+        self.assertEqual(50, aritmetika.daugyba(10, 5))
+        self.assertEqual(-1, aritmetika.daugyba(-1, 1))
+        self.assertEqual(1, aritmetika.daugyba(-1, -1))
+
+    def test_dalyba(self):
+        self.assertEqual(2, aritmetika.dalyba(10, 5))
+        self.assertEqual(-1, aritmetika.dalyba(-1, 1))
+        self.assertEqual(1, aritmetika.dalyba(-1, -1))
+
+
+# Ran 4 tests in 0.002s
+
+# OK
+```
+
+## Klaida daugyboje:
+### Failas: aritmetika.py:
+```python
+def sudetis(a, b):
+    return a + b
+
+def atimtis(a, b):
+    return a - b
+
+def daugyba(a, b):
+    return a ** b
+
+def dalyba(a, b):
+    return a / b
+```
+
+### Leidžiant testą:
+```cmd
+Ran 4 tests in 0.004s
+
+FAILED (failures=1)
+
+
+100000 != 50
+
+Expected :50
+Actual   :100000
+```
