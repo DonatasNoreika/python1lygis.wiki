@@ -162,8 +162,5 @@ git clone git@github.com:DonatasNoreika/test.git
 (norimos repozitorijos adresą galite rasti nuėję į jos puslapį www.github.com ir paspaudę mygtuką Clone or download).
 
 # Užduotys
-## 1 užduotis
-Savarankiškai išbandyti visus GIT veiksmus, aprašytus šios pamokos skaidrėse
-
-## 2 užduotis
-Sukurti programą, fiksuojant visus kodo pakeitimus GitHub (galima kurti norimą programą arba panaudoti bet kurią iš buvusių paskaitų)
+1. Savarankiškai išbandyti visus GIT veiksmus, aprašytus šios pamokos skaidrėse
+2. Sukurti programą, fiksuojant visus kodo pakeitimus GitHub (galima kurti norimą programą arba panaudoti bet kurią iš buvusių paskaitų)
