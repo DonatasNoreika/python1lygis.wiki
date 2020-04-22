@@ -404,3 +404,4 @@ class TestSkaiciavimas(unittest.TestCase):
 
 ***
 
+[Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/UNIT%20test%C5%B3%20k%C5%ABrimas)
