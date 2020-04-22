@@ -101,3 +101,4 @@ class TestKeliamieji(unittest.TestCase):
 
 ## UNIT testų metodai:
 
+![UNIT TESTŲ METODAI](https://github.com/DonatasNoreika/python1lygis/blob/master/UNIT%20test%C5%B3%20metodai.png)
