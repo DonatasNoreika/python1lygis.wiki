@@ -333,3 +333,41 @@ class TestKeliamieji3(unittest.TestCase):
         lukestis = [1980, 1984, 1988, 1992, 1996]
         self.assertEqual(lukestis, rezultatas)
 ```
+
+## Patogesnis būdas:
+### Failas: test_keliamieji3.py
+```python
+import unittest
+from keliamieji3 import Keliamieji
+
+class TestKeliamieji3(unittest.TestCase):
+    def setUp(self):
+        self.objektas = Keliamieji()
+
+    def test_tikrinti(self):
+        self.assertTrue(self.objektas.tikrinti(2000))
+        self.assertTrue(self.objektas.tikrinti(2020))
+        self.assertFalse(self.objektas.tikrinti(2100))
+
+    def test_diapazonas(self):
+        rezultatas = self.objektas.diapazonas(1980, 2000)
+        lukestis = [1980, 1984, 1988, 1992, 1996]
+        self.assertEqual(lukestis, rezultatas)
+```
+
+## UNIT testų privalumai
+* Galimybė išvengti klaidų rašant ar taisant kodą
+* UNIT testai gali būti panaudoti kaip būsimos programos dokumentacija
+* Sutaupo laiko testuotojų komandai
+* Taupo pinigus (klaidų taisymas vėliau yra brangus)
+
+## Testavimu paremtas programavimas (TDD)
+
+Iš pradžių sukuriame testą – po to parašome kodą
+
+# Užduotys
+## 1 užduotis
+Sukurti UNIT testą šiai programai
+Kiekvienai funkcijai turi būti mažiausiai 3 patikrinimai
+Kai kurias funkcijas galima perdaryti taip, kad jos gražintų duomenis vietoje spausdinimo
+Maksimaliai patobulinti kodą, nuolatos leidžiant sukurtą UNIT testą
