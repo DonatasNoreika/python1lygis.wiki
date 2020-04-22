@@ -54,3 +54,7 @@
 
 ## 17 pamoka
 [Informacijos traukimas iš interneto](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
+
+## 18 pamoka
+[UNIT testų kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/UNIT-test%C5%B3-k%C5%ABrimas)
+
