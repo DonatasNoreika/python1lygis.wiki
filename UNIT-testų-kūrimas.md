@@ -275,3 +275,61 @@ OK
         with self.assertRaises(ZeroDivisionError):
             aritmetika.dalyba(10, 0)
 ```
+
+## Kaip ištestuoti gražinamas True/False reikšmes:
+### Failas: test_keliamieji2.py:
+```python
+def ar_keliamieji2(metai):
+    return (metai % 400 == 0) or (metai % 100 !=0 and metai % 4 == 0)
+```
+
+### Failas: test_keliamieji2.py:
+```python
+import unittest
+from keliamieji2 import ar_keliamieji2
+
+class TestKeliamieji2(unittest.TestCase):
+    def test_ar_keliamieji(self):
+        self.assertTrue(ar_keliamieji2(2000))
+        self.assertTrue(ar_keliamieji2(2020))
+        self.assertFalse(ar_keliamieji2(2100))
+
+# Ran 1 test in 0.002s
+
+# OK
+```
+
+## Objektų klasių testavimas
+### Failas: keliamieji3.py:
+```python
+class Keliamieji:
+
+    def tikrinti(self, metai):
+        return (metai % 400 == 0) or (metai % 100 != 0 and metai % 4 == 0)
+
+    def diapazonas(self, nuo, iki):
+        sarasas = []
+        for metai in range(nuo, iki):
+            if (metai % 400 == 0) or (metai %100 != 0 and metai % 4 == 0):
+                sarasas.append(metai)
+        return sarasas
+```
+
+### Failas: test_keliamieji3.py:
+```python
+import unittest
+from keliamieji3 import Keliamieji
+
+class TestKeliamieji3(unittest.TestCase):
+    def test_tikrinti(self):
+        objektas = Keliamieji()
+        self.assertTrue(objektas.tikrinti(2000))
+        self.assertTrue(objektas.tikrinti(2020))
+        self.assertFalse(objektas.tikrinti(2100))
+
+    def test_diapazonas(self):
+        objektas = Keliamieji()
+        rezultatas = objektas.diapazonas(1980, 2000)
+        lukestis = [1980, 1984, 1988, 1992, 1996]
+        self.assertEqual(lukestis, rezultatas)
+```
