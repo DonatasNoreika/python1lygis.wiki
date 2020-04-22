@@ -75,7 +75,8 @@ git init
 git add README.md
 ```
 
-arba:
+### arba:
+
 ```cmd
 git add .
 ```
@@ -92,64 +93,77 @@ git commit -m "pirmas commit"
 
 ## Kaip išsaugoti pakeitimus į www.github.com?
 
-1. Nustatyti nuotolinės repozitorijos, į kurią bus keliami pakeitimai,
-kelią, pvz.:
-git remote add origin
-git@github.com:DonatasNoreika/test.git (kelią rasite
+1. Nustatyti nuotolinės repozitorijos, į kurią bus keliami pakeitimai, kelią, pvz.:
+```cmd
+git remote add origin git@github.com:DonatasNoreika/test.git 
+```
+(kelią rasite
 užėję į norimą projektą www.github.com svetainėje).
 
 2. Užfiksuokite pakeitimus, paleidę komandą:
-git push -u origin master (į klausimą are you sure you
-want to continue connecting (yes/no)?, atsakykite įvesdami yes ir
-spausdami Enter)
+```cmd
+git push -u origin master
+```
+(į klausimą are you sure you want to continue connecting (yes/no)?, atsakykite įvesdami yes ir spausdami Enter)
 
-Kaip pridėti failą į GIT repozitoriją?
+## Kaip pridėti failą į GIT repozitoriją?
 
 1. Projekto kataloge sukurkite naują failą, pvz. paleisdami komandą:
+```cmd
 echo "# naujas" >> failas2.txt
+```
 
 2. Pridėkite į repozitoriją sukurtą failą, paleisdami komandą:
+```cmd
 git add failas.txt
-arba
+```
+### arba:
+```cmd
 git add .
+```
 
 3. Užfiksuokite pakeitimus, paleisdami komandą:
+```cmd
 git commit -m "pridetas antras failas"
+```
 
 4. Užfiksuokite pakeitimus į GitHub, paleidę komandą:
+```cmd
 git push -u origin master.
-Padarę vieno iš repozitorijos failo pakeitimą ir pakartoję 2-4 žingsnius,
-galite taip pat užfiksuoti šiuos pakeitimus į GitHub.
+```
+Padarę vieno iš repozitorijos failo pakeitimą ir pakartoję 2-4 žingsnius, galite taip pat užfiksuoti šiuos pakeitimus į GitHub.
 
-Kaip panaikinti paskutinius pakeitimus?
+## Kaip panaikinti paskutinius pakeitimus?
 
-1. Paredaguokite norimą failą, pvz. failas2.txt. Įvedę šią komandą
-matysite, kuriame faile buvo atlikti pakeitimai:
+1. Paredaguokite norimą failą, pvz. failas2.txt. Įvedę šią komandą matysite, kuriame faile buvo atlikti pakeitimai:
+```cmd
 git status
+```
 
 2. Atšaukite paskutinius pakeitimus, įvedę komandą:
+```cmd
 git checkout failas2.txt
+```
 
 3. Patikrinkite, ar pakeitimai buvo atlikti, įvedę:
+```cmd
 git status
+```
 
-Kaip sukurti GitHub repozitorijos kopiją kompiuteryje?
+## Kaip sukurti GitHub repozitorijos kopiją kompiuteryje?
 
-1. Atidarykite Windows konsolę (Win + c, m, d + Enter), atidarykite
-vietą, kur kursite projekto failus (norėdami dirbti Windows
-darbastalyje, konsolėje įveskite cd Desktop ir spauskite Enter).
+1. Atidarykite Windows konsolę (Win + c, m, d + Enter), atidarykite vietą, kur kursite projekto failus (norėdami dirbti Windows darbastalyje, konsolėje įveskite cd Desktop ir spauskite Enter).
 
 2. Padarykite nutolusios repozitorijos kopiją, paleisdami komandą:
+```cmd
 git clone git@github.com:DonatasNoreika/test.git
-(norimos repozitorijos adresą galite rasti nuėję į jos puslapį
-www.github.com ir paspaudę mygtuką Clone or download).
+```
 
-Užduotis 1
+(norimos repozitorijos adresą galite rasti nuėję į jos puslapį www.github.com ir paspaudę mygtuką Clone or download).
 
-Savarankiškai išbandyti visus GIT veiksmus, aprašytus šios pamokos
-skaidrėse
+# Užduotys
+## 1 užduotis
+Savarankiškai išbandyti visus GIT veiksmus, aprašytus šios pamokos skaidrėse
 
-Užduotis 2
-
-Sukurti programą, fiksuojant visus kodo pakeitimus GitHub (galima
-kurti norimą programą arba panaudoti bet kurią iš buvusių paskaitų)
+## 2 užduotis
+Sukurti programą, fiksuojant visus kodo pakeitimus GitHub (galima kurti norimą programą arba panaudoti bet kurią iš buvusių paskaitų)
