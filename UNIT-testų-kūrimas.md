@@ -401,3 +401,6 @@ class TestSkaiciavimas(unittest.TestCase):
         with self.assertRaises(ValueError):
             kmi(80, 3.40)
 ```
+
+***
+
