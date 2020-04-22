@@ -1,0 +1,47 @@
+## Kaip patikrinti, ar programa teisingai veikia?
+
+### Failas: keliamieji.py:
+```python
+def ar_keliamieji(metai):
+    if (metai % 400 == 0) or (metai % 100 != 0 and metai % 4 == 0):
+        return("Keliamieji")
+    else:
+        return("Nekeliamieji")
+
+print(ar_keliamieji(2000))
+print(ar_keliamieji(2020))
+print(ar_keliamieji(2100))
+
+# Keliamieji
+# Keliamieji
+# Nekeliamieji
+```
+
+## Kaip ištestuoti programą UNIT testų pagalba
+
+### Failas: test_keliamieji.py:
+```python
+import unittest
+from keliamieji import *
+
+class TestKeliamieji(unittest.TestCase):
+
+    def test_ar_keliamieji(self):
+        rezultatas = ar_keliamieji(2000)
+        lukestis = "Keliamieji"
+        self.assertEqual(rezultatas, lukestis)
+
+# Ran 1 test in 0.007s
+# OK
+```
+
+## Testo paleidimas komandinėje eilutėje (cmd):
+```cmd
+python -m unittest test_keliamieji.py
+
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+```
