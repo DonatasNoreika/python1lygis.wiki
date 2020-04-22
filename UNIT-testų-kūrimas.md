@@ -29,7 +29,7 @@ class TestKeliamieji(unittest.TestCase):
     def test_ar_keliamieji(self):
         rezultatas = ar_keliamieji(2000)
         lukestis = "Keliamieji"
-        self.assertEqual(rezultatas, lukestis)
+        self.assertEqual(lukestis, rezultatas)
 
 # Ran 1 test in 0.007s
 # OK
@@ -60,3 +60,25 @@ test_keliamieji.py
 
 **Pastaba:** paleidžiant testą PyCharm programoje, to nereikia
 
+## Pats testas turi būti teisingas:
+### Failas: test_keliamieji.py:
+```python
+import unittest
+from keliamieji import ar_keliamieji
+class TestKeliamieji(unittest.TestCase):
+    def test_ar_keliamieji(self):
+        self.assertEqual("Keliamieji", ar_keliamieji(2000))
+        self.assertEqual("Keliamieji", ar_keliamieji(2020))
+        self.assertEqual("Keliamieji", ar_keliamieji(2100))
+
+
+# Ran 1 test in 0.003s
+
+# FAILED (failures=1)
+
+
+# Nekeliamieji != Keliamieji
+
+# Expected :Keliamieji
+# Actual   :Nekeliamieji
+```
