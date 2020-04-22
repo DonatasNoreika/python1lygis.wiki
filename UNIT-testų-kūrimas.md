@@ -45,3 +45,18 @@ Ran 1 test in 0.000s
 
 OK
 ```
+
+## Testo paleidimas tiesiogiai:
+### Faile test_keliamieji.py prirašyti:
+```pyhton
+if __name__ == '__main__':
+    unittest.main()
+```
+
+### Komandinėje eilutėje:
+```cmd
+test_keliamieji.py
+```
+
+**Pastaba:** paleidžiant testą PyCharm programoje, to nereikia
+
