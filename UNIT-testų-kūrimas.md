@@ -102,3 +102,25 @@ class TestKeliamieji(unittest.TestCase):
 ## UNIT testų metodai:
 
 ![UNIT TESTŲ METODAI](https://github.com/DonatasNoreika/python1lygis/blob/master/UNIT%20test%C5%B3%20metodai.png)
+
+## Kai yra klaida kode:
+### Failas: keliamieji.py
+```python
+def ar_keliamieji(metai):
+    if (metai % 400 == 0) or (metai % 4 == 0):
+        return("Keliamieji")
+    else:
+        return("Nekeliamieji")
+```
+
+### Leidžiant testą:
+```cmd
+Ran 1 test in 0.003s
+
+FAILED (failures=1)
+
+Keliamieji != Nekeliamieji
+
+Expected :Nekeliamieji
+Actual   :Keliamieji
+```
