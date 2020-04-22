@@ -367,7 +367,8 @@ Iš pradžių sukuriame testą – po to parašome kodą
 
 # Užduotys
 ## 1 užduotis
-Sukurti UNIT testą šiai programai
-Kiekvienai funkcijai turi būti mažiausiai 3 patikrinimai
-Kai kurias funkcijas galima perdaryti taip, kad jos gražintų duomenis vietoje spausdinimo
-Maksimaliai patobulinti kodą, nuolatos leidžiant sukurtą UNIT testą
+1. Pasiimti anksčiau sukurtą [programos kodą](https://github.com/DonatasNoreika/python1lygis/blob/master/Programos/Funkcijos/1uzduotis.py)
+2. Funkcijas perdaryti taip, kad jos gražintų duomenis
+3. Sukurti UNIT testą visoms funkcijoms
+4. Kiekvienai funkcijai turi būti mažiausiai 3 patikrinimai
+5. Maksimaliai patobulinti kodą, nuolatos leidžiant sukurtą UNIT testą
