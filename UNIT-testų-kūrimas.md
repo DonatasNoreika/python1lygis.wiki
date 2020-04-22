@@ -202,3 +202,76 @@ FAILED (failures=1)
 Expected :50
 Actual   :100000
 ```
+
+## Bet: kita klaida (dalyboje):
+### Failas: aritmetika.py:
+```python
+def sudetis(a, b):
+    return a + b
+
+def atimtis(a, b):
+    return a - b
+
+def daugyba(a, b):
+    return a * b
+
+def dalyba(a, b):
+    return a // b
+```
+
+Leidžiant testą:
+```cmd
+Ran 4 tests in 0.002s
+
+OK
+```
+
+**Problema:** klaida kode yra, o testas jos nerodo
+
+## Todėl taisome testą:
+### Faile test_aritmetika.py:
+```python
+    def test_dalyba(self):
+        self.assertEqual(2, aritmetika.dalyba(10, 5))
+        self.assertEqual(-1, aritmetika.dalyba(-1, 1))
+        self.assertEqual(1, aritmetika.dalyba(-1, -1))
+        self.assertEqual(2.5, aritmetika.dalyba(5, 2))
+```
+
+### Dabar leidžiant testą:
+```cmd
+2 != 2.5
+
+Expected :2.5
+Actual   :2
+```
+Pataisome kodą
+
+## Kaip patikrinti, ar kodas išmeta reikiamą klaidą
+### Faile test_aritmetika.py:
+```python
+    def test_dalyba(self):
+        self.assertEqual(2, aritmetika.dalyba(10, 5))
+        self.assertEqual(-1, aritmetika.dalyba(-1, 1))
+        self.assertEqual(1, aritmetika.dalyba(-1, -1))
+        self.assertEqual(2.5, aritmetika.dalyba(5, 2))
+        self.assertRaises(ZeroDivisionError, aritmetika.dalyba, 10, 0)
+```
+
+### Leidžiant testą:
+```cmd
+Ran 4 tests in 0.002s
+
+OK
+```
+
+### Arba:
+```python
+    def test_dalyba(self):
+        self.assertEqual(2, aritmetika.dalyba(10, 5))
+        self.assertEqual(-1, aritmetika.dalyba(-1, 1))
+        self.assertEqual(1, aritmetika.dalyba(-1, -1))
+        self.assertEqual(2.5, aritmetika.dalyba(5, 2))
+        with self.assertRaises(ZeroDivisionError):
+            aritmetika.dalyba(10, 0)
+```
