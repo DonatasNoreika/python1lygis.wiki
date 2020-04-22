@@ -98,3 +98,6 @@ class TestKeliamieji(unittest.TestCase):
 
 # OK
 ```
+
+## UNIT testų metodai:
+
