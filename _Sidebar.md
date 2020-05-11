@@ -68,3 +68,7 @@
 
 ## 19 pamoka
 [Versijų valdymo sistemos (GIT)](https://github.com/DonatasNoreika/python1lygis/wiki/Versij%C5%B3-valdymo-sistemos-(GIT))
+
+[Regex-I](https://github.com/robotautas/kursas/wiki/Regex-I)
+
+[Regex-II](https://github.com/robotautas/kursas/wiki/Regex-II)
