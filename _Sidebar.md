@@ -55,20 +55,9 @@
 ## 17 pamoka
 [Informacijos traukimas iš interneto](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
 
-[El. laiško siuntimas](https://github.com/robotautas/kursas/wiki/Email)
-
-[El. laiško siuntimo užduotys](https://github.com/robotautas/kursas/wiki/Email-u%C5%BEduotys)
-
 ## 18 pamoka
 [UNIT testų kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/UNIT-test%C5%B3-k%C5%ABrimas)
 
-[Grafikai (Seaborn)](https://github.com/robotautas/kursas/blob/master/Seaborn/Seaborn.ipynb)
-[Grafikai (Seaborn) - užduotys](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_uzduotys.ipynb)
-[Grafikai (Seaborn) - atsakymai](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_atsakymai.ipynb)
 
 ## 19 pamoka
 [Versijų valdymo sistemos (GIT)](https://github.com/DonatasNoreika/python1lygis/wiki/Versij%C5%B3-valdymo-sistemos-(GIT))
-
-[Regex-I](https://github.com/robotautas/kursas/wiki/Regex-I)
-
-[Regex-II](https://github.com/robotautas/kursas/wiki/Regex-II)
