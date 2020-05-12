@@ -349,7 +349,7 @@ Parašyti programą, kuri:
 
 Patarimas: naudoti if, elif, else sąlygas
 ## 2 užduotis
-Parašyti programą, kuri su eilute „Zen of Python“ darytų šiuos
+Parašyti programą, kuri su eilute "Zen of Python" darytų šiuos
 veiksmus:
 * Atspausdintų paskutinį antro žodžio simbolį
 * Atspausdintų pirmą trečio žodžio simbolį
@@ -357,7 +357,7 @@ veiksmus:
 * Atspausdintų tik paskutinį žodį
 * Atspausdintų visą frazę atbulai
 * Atskirtų žodžius ir juos atspausdintų
-* Žodį „Python“ pakeistų į „Programming“ ir atspausdintų naują sakinį
+* Žodį "Python" pakeistų į "Programming" ir atspausdintų naują sakinį
 
 Patarimas: naudoti string karpymo įrankius, funkcijas split(), replace()
 ## 3 užduotis (papildoma)
