@@ -313,7 +313,7 @@ for one in range(0, 6):
 # 5
 ```
 
-Sąlyga [else] for ir while cikluose:
+## Sąlyga [else] for ir while cikluose:
 
 ```python
 for skaicius in range(1, 5):
@@ -328,6 +328,19 @@ else:
 # 3
 # 4
 # Ciklas užbaigtas
+```
+
+```python
+sarasas = [2, 8, 45, 787, 45, 89, 45, 78, 78, 9, 4]
+ieskomasis = int(input("Įveskite ieškomą skaičių"))
+
+for x in sarasas:
+    print(x)
+    if x == ieskomasis:
+        print("Skaičius rastas")
+        break
+else:
+    print("Skaičius nerastas")
 ```
 
 # Užduotys
