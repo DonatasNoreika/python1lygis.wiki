@@ -204,6 +204,20 @@ print(zodis.replace('Code', 'Music'))
 # Music Academy
 ```
 
+## Geras būdas formuoti stringus iš kintamųjų:
+
+```python
+a = 5
+
+zodis = "Labas"
+dar_vienas = "Šitas žodis"
+
+print("a lygu: " + str(a) + ", žodis: " + zodis + ", dar vienas žodis – " + dar_vienas)
+
+# Geresnis variantas:
+print(f"a lygu {a}, žodis: {zodis}, dar vienas žodis – {dar_vienas}")
+```
+
 ## Veiksmai su skirtingais tipais (konvertavimas):
 
 ```python
