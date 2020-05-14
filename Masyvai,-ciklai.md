@@ -341,6 +341,8 @@ for x in sarasas:
         break
 else:
     print("Skaičius nerastas")
+
+print("Programos pabaiga")
 ```
 
 # Užduotys
