@@ -114,7 +114,7 @@ spausdinti_reiksmes(5, 2, "Labas", 5.26)
 # 5.26
 ```
 
-## Globalūs ir lokalūs argumentai
+## Globalūs ir lokalūs kintamieji
 
 ```python
 globalus = 10
