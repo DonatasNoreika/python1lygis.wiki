@@ -67,8 +67,8 @@ class Kate:
         self.kojos = kojos
 
 
-def miaukseti(self):
-    print("Miau")
+    def miaukseti(self):
+        print("Miau")
 ```
 
 ```python
@@ -96,16 +96,16 @@ class Kate:
         self.spalva = spalva
         self.kojos = kojos
 
-def _judinti_kojas(self):
-    pass
+    def _judinti_kojas(self):
+        pass
 
-def _ziureti_kur_begi(self):
-    pass
+    def _ziureti_kur_begi(self):
+        pass
 
-def begti(self):
-    self._judinti_kojas()
-    self._ziureti_kur_begi()
-    print("Bėgu")
+    def begti(self):
+        self._judinti_kojas()
+        self._ziureti_kur_begi()
+        print("Bėgu")
 ```
 
 ```python
