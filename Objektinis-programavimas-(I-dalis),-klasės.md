@@ -343,7 +343,7 @@ Susikurti kelis klasės objektus ir išbandyti visus metodus
 
 ## 2 užduotis:
 
-Sukurti klasę, kuri turėtų savybę sukaktis (galima atskirai įvesti metus, mėnesius ir kt.) ir metodus, kurie:
+Sukurti klasę Sukakti, kuri turėtų savybę data (galima atskirai įvesti metus, mėnesius ir kt.) ir metodus, kurie:
 * Gražina, kiek nuo įvestos sukakties praėjo metų, savaičių, dienų, valandų, minučių, sekundžių
 * Gražina, ar nurodytos sukakties metai buvo keliamieji
 * Atima iš nurodytos datos nurodytą kiekį dienų ir gražina naują datą
