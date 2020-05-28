@@ -154,7 +154,6 @@ Sukurti programą, kuri:
 * Su abiem objektais paleisti funkciją paskaiciuoti_atlyginima
 
 # 3 užduotis
-## 1 etapas:
 Patobulinti 5 pamokos biudžeto programą:
 * Sukurti tėvinę klasę _Irasas_, kurioje būtų savybės _suma_ , iš kurios klasės _PajamuIrasas_ ir _IslaiduIrasas_ paveldėtų visas savybes.
 * Į klasę _PajamuIrasas_ papildomai pridėti savybes _siuntejas_ ir _papildoma_informacija_, kurias vartotojas galėtų įrašyti.
