@@ -314,6 +314,16 @@ panel.pack(side = "bottom", fill = "both", expand = "yes")
 root.mainloop()
 ```
 
+## Kintamųjų naudojimas Tkinter programoje:
+Jei kuriant programą su Tkinter, prireiks funkcijose panaudoti kintamąjį, standartiniai kintamieji (pvz. kintamasis = "") nesuveiks. Todėl patartina naudoti StringVar, IntVar kintamuosius.
+
+StringVar panaudojimo pavyzdys:
+```python
+kintamasis = StringVar("")
+kintamasis.set("Naujas tekstas")
+print(kintamasis.get())
+```
+
 # Užduotys
 ## 1 užduotis
 Sukurti programą su grafine sąsaja, kuri:
