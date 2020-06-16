@@ -278,6 +278,7 @@ Išbandyti šioje pamokoje aprašytus žingsnius:
 * Jame sukurti virtualią aplinką
 * Ją aktyvuoti
 * Į ją įdiegti, pavyzdžiui, pyinstaller paketą
+* Susikurti iš virtualios aplinkos requirements.txt failą
 
 ## 2 Užduotis (pagal 4-3) - programa su konsole
 
