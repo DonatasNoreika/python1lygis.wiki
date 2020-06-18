@@ -3,7 +3,7 @@
 Galima konsultuotis su mokytoju, kurso kolegomis, internetu
 
 Programoje naudoti šiame kurse išmoktą medžiagą. Gali būti panaudota
-ir tai, ko nesimokėme. Pageidautina nenaudoti Frameworkų
+ir tai, ko nesimokėme.
 
 Programos sudėtingumą pasirinkite pagal savo galimybes. Tikrai
 nereikia pasirinkti sudėtingiausios, bet ir kad būtų pakankamas iššūkis
