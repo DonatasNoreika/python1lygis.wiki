@@ -216,7 +216,7 @@ Parsisiųskite [lentelę](https://github.com/DonatasNoreika/python1lygis/blob/ma
 
 ## 2 užduotis
 * Sukurti programą, kuri:
-* Sukurtų duomenų bazę (atmintyje)
+* Sukurtų duomenų bazę
 * Sukurtų lentelę paskaitos su stulpeliais pavadinimas, destytojas ir trukme
 * Sukurtų tris paskaitas: ('Vadyba', 'Domantas', 40), ('Python', 'Donatas', 80) ir ('Java', 'Tomas', 80)
 * Atspausdintų tik tas paskaitas, kurių trukmė didesnė už 50
