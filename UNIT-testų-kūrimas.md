@@ -55,7 +55,7 @@ if __name__ == '__main__':
 
 ### Komandinėje eilutėje:
 ```cmd
-test_keliamieji.py
+python test_keliamieji.py
 ```
 
 **Pastaba:** paleidžiant testą PyCharm programoje, to nereikia
