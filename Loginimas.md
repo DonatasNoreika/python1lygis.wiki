@@ -82,7 +82,7 @@ logging.debug(f"Dalyba: {a} / {b} = {padalinom}")
 ```
 
 ## Kaip nustatyti loginimo pranešimų formatą:
-[https://docs.python.org/3/library/](https://docs.python.org/3/library/)
+[https://docs.python.org/3/library/logging.html#logrecord-attributes](https://docs.python.org/3/library/logging.html#logrecord-attributes)
 
 ```python
 import logging
