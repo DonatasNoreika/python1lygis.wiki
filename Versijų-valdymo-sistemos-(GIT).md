@@ -31,7 +31,7 @@ git config --global user.email el@pastas.com
 
 3. Patikrinti ar pasikeitė:
 ```cmd
-git config –list
+git config --list
 ```
 
 ## Kaip susieti kompiuterį su GitHub (per SSH raktą)?
