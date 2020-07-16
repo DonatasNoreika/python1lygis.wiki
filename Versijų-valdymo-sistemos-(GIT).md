@@ -5,7 +5,7 @@ Versijų valdymo sistemos (angl. Version Control System arba VCS) seka bendrų p
 Naudosime vieną populiariausių versijų valdymo sistemą GIT – www.github.com (dar yra GitLab, Bitbucket)
 
 ## Ką leidžia VCS (GIT)?
-* Saugoti visus kodo pakeitimus ir nesunkiai gražinti kodoą į norimą, prieš tai buvusią padėtį
+* Saugoti visus kodo pakeitimus ir nesunkiai gražinti kodą į norimą, prieš tai buvusią padėtį
 * Su tuo pačiu kodu lygiagrečiai dirbti (keisti) daugeliui žmonių
 * Lengvai dalintis, rodyti, leisti peržiūrėti kolegoms parašytą kodą per specialią svetainę (pvz. www.github.com)
 * Nuolat išsaugoti paskutinius pakeitimus ne tik lokaliai, bet ir serveryje
