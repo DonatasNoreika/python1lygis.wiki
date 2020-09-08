@@ -64,4 +64,5 @@ TESTAS
 DARBŲ PRISTATYMAS, PABAIGA
 
 [Savo programos kūrimas (kurso pabaigai)](https://github.com/DonatasNoreika/python1lygis/wiki/Savo-programos-k%C5%ABrimas-(kurso-pabaigai))
+
 [Papildomos užduotys](https://github.com/DonatasNoreika/python1lygis/wiki/Papildomos-u%C5%BEduotys)
