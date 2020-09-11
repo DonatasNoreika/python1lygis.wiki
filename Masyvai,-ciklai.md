@@ -367,7 +367,7 @@ Parašyti programą, kuri:
 * Jei įvestas skaičius yra teigiamas, paprašyti įvesti dar vieną skaičių
 * Jei įvestas skaičius neigiamas, nutraukti programą ir atspausdinti visų įvestų teigiamų skaičių sumą
 
-Patarimas: Naudoti ciklą while, sąlygą if, brake
+Patarimas: Naudoti ciklą while, sąlygą if, break
 
 ## 3 užduotis
 
