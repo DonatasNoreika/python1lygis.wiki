@@ -374,7 +374,7 @@ veiksmus:
 * Žodį "Python" pakeistų į "Programming" ir atspausdintų naują sakinį
 
 Patarimas: naudoti string karpymo įrankius, funkcijas split(), replace()
-## 3 užduotis (papildoma)
+## 3 užduotis
 Programoje išbandyti daugiau string funkcijų:
 * upper()
 * casefold()
