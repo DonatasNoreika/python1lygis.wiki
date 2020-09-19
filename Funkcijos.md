@@ -259,9 +259,8 @@ Sukurkite ir išsibandykite funkcijas, kurios:
 10. Gražina, kiek nuo paduotos sukakties praėjo metų, mėnesių, dienų, valandų, minučių, sekundžių.
 
 ## 2 užduotis
-1. Sukurti funkciją, kuri patikrintų, ar paduotas Lietuvos piliečio asmens kodas yra validus
-2. Sukurti programą, kuri patikrintų, ar vartotojo įvestas asmens kodas yra validus (panaudojus anksčiau sukurtą funkciją)
-3. Padaryti, kad programa sugeneruotų teisingą asmens kodą pagal įvestą lytį, gimimo datą ir eilės numerį).
+1. Sukurti funkciją, kuri patikrintų, ar paduotas Lietuvos piliečio asmens kodas yra validus.
+2. Padaryti, kad programa sugeneruotų teisingą asmens kodą (panaudojus anksčiau sukurtą funkciją) pagal įvestą lytį, gimimo datą ir eilės numerį).
 
 
 ***
