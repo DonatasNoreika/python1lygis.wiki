@@ -256,7 +256,7 @@ Sukurkite ir išsibandykite funkcijas, kurios:
 7. Gražintų, ar paduotas skaičius yra pirminis.
 8. Išrikiuotų paduoto stringo žodžius nuo paskutinio iki pirmojo
 9. Gražina, ar paduoti metai yra keliamieji, ar ne.
-10. Gražina, kiek nuo paduotos sukakties praėjo metų, mėnesių, dienų, valandų, minučių, sekundžių.
+10. Atspausdina, kiek nuo paduotos sukakties praėjo metų, mėnesių, dienų, valandų, minučių, sekundžių.
 
 ## 2 užduotis
 1. Sukurti funkciją, kuri patikrintų, ar paduotas Lietuvos piliečio asmens kodas yra validus.
