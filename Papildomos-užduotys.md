@@ -5,3 +5,7 @@ Kaskart praneštų, ar spėjamas skaičius yra mažesnis, ar didesnis už įvest
 Kai spėjamas skaičius sutampa, spausdintų “Laimėjai” ir spėjimų skaičių.
 
 [Atsakymas](https://github.com/DonatasNoreika/python1lygis/wiki/Papildomos-u%C5%BEduotys:-atsakymai)
+
+## 2. Sukurti programą, kuri:
+Spręsti užduotis CodingBat svetainėje:
+https://codingbat.com/python
