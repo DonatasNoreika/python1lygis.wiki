@@ -343,7 +343,7 @@ Susikurti kelis klasės objektus ir išbandyti visus metodus
 
 ## 2 užduotis:
 
-Sukurti klasę Sukakti, kuri turėtų savybę data (galima atskirai įvesti metus, mėnesius ir kt.) ir metodus, kurie:
+Sukurti klasę Sukaktis, kuri turėtų savybę data (galima atskirai įvesti metus, mėnesius ir kt.) ir metodus, kurie:
 * Gražina, kiek nuo įvestos sukakties praėjo metų, savaičių, dienų, valandų, minučių, sekundžių
 * Gražina, ar nurodytos sukakties metai buvo keliamieji
 * Atima iš nurodytos datos nurodytą kiekį dienų ir gražina naują datą
@@ -369,7 +369,7 @@ Padaryti minibiudžeto programą, kuri:
 * Leistų vartotojui išeiti iš programos
 
 ***
-
+## Rekomendacija, kaip galima būtų padaryti:
 * Programa turi turėti klasę _Irasas_, kuri turėtų argumentus _tipas_ (_Pajamos_ arba _Išlaidos_) ir _suma_. Galima prirašyti __str__ metodą, kuris gražintų, kaip bus atvaizduojamas spausdinamas objektas.
 * Programa turi turėti klasę _Biudzetas_, kurioje būtų:
 1. Metodas __init__, kuriame sukurtas tuščias sąrašas _zurnalas_, į kurį bus dedami sukurti pajamų ir išlaidų objektai
