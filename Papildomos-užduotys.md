@@ -6,6 +6,5 @@ Kai spėjamas skaičius sutampa, spausdintų “Laimėjai” ir spėjimų skaič
 
 [Atsakymas](https://github.com/DonatasNoreika/python1lygis/wiki/Papildomos-u%C5%BEduotys:-atsakymai)
 
-## 2. Sukurti programą, kuri:
-Spręsti užduotis CodingBat svetainėje:
+## 2. Spręsti užduotis CodingBat svetainėje:
 https://codingbat.com/python
