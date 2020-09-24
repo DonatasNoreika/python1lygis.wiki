@@ -124,7 +124,9 @@ print(vaikas.mokymosi_istaiga)
 # Čiurlionio menų gimnazija
 ```
 
+
 ## Kaip patikrinti, kokiai klasei priklauso objektas (biudžeto pavyzdys):
+```python
 class Irasas:
     def __init__(self, suma):
         self.suma = suma
@@ -149,7 +151,7 @@ for x in biudzetas:
     elif isinstance(x, IslaiduIrasas):
         print(x.suma)
         print("Čia Išlaidos")
-
+```
 # Užduotys
 
 # 1 užduotis
