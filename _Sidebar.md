@@ -18,7 +18,7 @@
 ## 6 pamoka
 [Objektinis programavimas (II dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(II-dalis),-paveld%C4%97jimas)
 
-[Property,setter metodai](https://github.com/DonatasNoreika/python1lygis/blob/master/GetSet%20metodai.pdf)
+[Property, setter metodai](https://github.com/DonatasNoreika/python1lygis/blob/master/GetSet%20metodai.pdf)
 
 ## 7 pamoka
 [Darbas su katalogais ir failais](https://github.com/DonatasNoreika/python1lygis/wiki/Darbas-su-katalogais-ir-failais)
