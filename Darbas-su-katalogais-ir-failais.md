@@ -472,6 +472,17 @@ with open("abc.pkl", "rb") as pickle_in:
 
 Įrašymas:
 ```python
+import pickle
+
+class Auto:
+    def __init__(self, brand, model):
+        self.brand = brand
+        self.model = model
+
+tesla = Auto("Tesla", "Model S")
+toyota = Auto("Toyota", "Camry")
+chrysler = Auto("Chrysler", "300M")
+
 sarasas = [tesla, toyota, chrysler]
 
 with open("sarasas.pkl", "wb") as pickle_out:
