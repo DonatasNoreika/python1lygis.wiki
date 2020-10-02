@@ -27,10 +27,10 @@
 [Triukai su sąrašais](https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais)
 
 ## 9 pamoka
-[Projektų kūrimas, modulių importavimas](https://github.com/DonatasNoreika/python1lygis/wiki/Projekto-k%C5%ABrimas,-moduli%C5%B3-import)
+[Grafinės sąsajos (GUI) kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/Grafin%C4%97s-s%C4%85sajos-(GUI)-k%C5%ABrimas)
 
 ## 10 pamoka
-[Grafinės sąsajos (GUI) kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/Grafin%C4%97s-s%C4%85sajos-(GUI)-k%C5%ABrimas)
+[Projektų kūrimas, modulių importavimas](https://github.com/DonatasNoreika/python1lygis/wiki/Projekto-k%C5%ABrimas,-moduli%C5%B3-import)
 
 ## 11 pamoka
 [Virtualios aplinkos, paleidžiamieji failai](https://github.com/DonatasNoreika/python1lygis/wiki/Virtualios-aplinkos,-paleid%C5%BEiamieji-failai)
