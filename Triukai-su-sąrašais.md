@@ -383,3 +383,5 @@ Padaryti kryžiukų-nuliukų žaidimą
 
 ***
 [Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Triukai%20su%20s%C4%85ra%C5%A1ais)
+
+[Kryžiukų-nuliukų žaidimas](https://github.com/DonatasNoreika/kryziukai_nuliukai)
