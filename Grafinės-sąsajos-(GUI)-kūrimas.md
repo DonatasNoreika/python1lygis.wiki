@@ -319,7 +319,12 @@ Jei kuriant programą su Tkinter, prireiks funkcijose panaudoti kintamąjį, sta
 
 StringVar panaudojimo pavyzdys:
 ```python
+from tkinter import *
+
+langas = Tk()
+
 kintamasis = StringVar("")
+# kintamasis = ""
 
 def funkcija():
     kintamasis.set("Naujas tekstas")
