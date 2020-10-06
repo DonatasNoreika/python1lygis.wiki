@@ -5,7 +5,7 @@
 from tkinter import *
 
 langas = Tk()
-
+langas.geometry("250x200")
 uzrasas = Label(langas, text="Tiesiog tekstas")
 uzrasas.pack()
 langas.mainloop()
