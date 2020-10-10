@@ -1,5 +1,5 @@
 * 15 klausimų
-* Trukmė - 15 minučių
+* Trukmė - 30 minučių
 * Į kiekvieną klausimą - vienas teisingas atsakymas
 * Testas išlaikytas, jei atsakyta į 10 klausimų iš 15
 * Jei kyla klausimų ar neaiškumų - klauskite manęs
