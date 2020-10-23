@@ -44,24 +44,22 @@
 [Duomenų bazės 2 - SQLAlchemy ORM](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s-2)
 
 ## 14 pamoka
-[Duomenų analizė, vizualizacija](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija.ipynb)
-
-## 15 pamoka
-[Loginimas](https://github.com/DonatasNoreika/python1lygis/wiki/Loginimas)
-
-## 16 pamoka
 [WEB vartotojo sąsajos kūrimas (su Flask)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-(%C4%AF%C5%BEanga))
 
-## 17 pamoka
+## 15 pamoka
+[Duomenų analizė, vizualizacija](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija.ipynb)
+
+## 16 pamoka
 [Informacijos traukimas iš interneto](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
+
+## 17 pamoka
+[Loginimas](https://github.com/DonatasNoreika/python1lygis/wiki/Loginimas)
 
 ## 18 pamoka
 [UNIT testų kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/UNIT-test%C5%B3-k%C5%ABrimas)
 
-
 ## 19 pamoka
 TESTAS
-
 [Versijų valdymo sistemos (GIT)](https://github.com/DonatasNoreika/python1lygis/wiki/Versij%C5%B3-valdymo-sistemos-(GIT))
 
 ## 20 pamoka
