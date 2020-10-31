@@ -76,6 +76,7 @@
 
 ## 19 pamoka
 TESTAS
+
 [Versijų valdymo sistemos (GIT)](https://github.com/DonatasNoreika/python1lygis/wiki/Versij%C5%B3-valdymo-sistemos-(GIT))
 
 ## 20 pamoka
