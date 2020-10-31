@@ -51,15 +51,15 @@
 
 ## 16 pamoka
 * [Requests](https://github.com/robotautas/kursas/wiki/Requests)
-* [Užduotys](https://github.com/robotautas/kursas/wiki/Requests-u%C5%BEduotys)
-* [Atsakymai](https://github.com/robotautas/kursas/wiki/Requests-atsakymai)
+[Užduotys](https://github.com/robotautas/kursas/wiki/Requests-u%C5%BEduotys)
+[Atsakymai]https://github.com/robotautas/kursas/wiki/Requests-atsakymai)
 * [JSON](https://github.com/robotautas/kursas/wiki/JSON)
-* [Užduotys](https://github.com/robotautas/kursas/wiki/JSON-U%C5%BEduotys)
-* [Atsakymai](https://github.com/robotautas/kursas/wiki/JSON-Atsakymai)
+[Užduotys](https://github.com/robotautas/kursas/wiki/JSON-U%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/JSON-Atsakymai)
 * [API's naudojimas](https://github.com/robotautas/kursas/wiki/API's)
-* [Užduotys](https://github.com/robotautas/kursas/wiki/API's-u%C5%BEduotys)
-* [Atsakymai](https://github.com/robotautas/kursas/wiki/API's-atsakymai)
-[Informacijos traukimas iš interneto]
+[Užduotys](https://github.com/robotautas/kursas/wiki/API's-u%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/API's-atsakymai)
+* [Informacijos traukimas iš interneto]
 (https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
 
 ## 17 pamoka
