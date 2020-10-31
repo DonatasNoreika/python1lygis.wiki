@@ -64,10 +64,15 @@
 * [Informacijos traukimas iš interneto (Web Scraping)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
 
 ## 17 pamoka
-[Loginimas](https://github.com/DonatasNoreika/python1lygis/wiki/Loginimas)
+* [RegEx sintaksė](https://github.com/robotautas/kursas/wiki/Regex-I)
+[Užduotys](https://github.com/robotautas/kursas/wiki/Regex-I-u%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/Regex-I-atsakymai)
+* [RegEx Python'e](https://github.com/robotautas/kursas/wiki/Regex-II)
+[Užduotys](https://github.com/robotautas/kursas/wiki/Regex-II-u%C5%BEduotys)
+[Atsakymai](https://github.com/robotautas/kursas/wiki/Regex-II-atsakymai)
 
 ## 18 pamoka
-[UNIT testų kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/UNIT-test%C5%B3-k%C5%ABrimas)
+[Loginimas](https://github.com/DonatasNoreika/python1lygis/wiki/Loginimas)
 
 ## 19 pamoka
 TESTAS
