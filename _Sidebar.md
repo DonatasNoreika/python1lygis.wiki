@@ -61,7 +61,7 @@
 * [API's naudojimas](https://github.com/robotautas/kursas/wiki/API's)
 [Užduotys](https://github.com/robotautas/kursas/wiki/API's-u%C5%BEduotys)
 [Atsakymai](https://github.com/robotautas/kursas/wiki/API's-atsakymai)
-* [Informacijos traukimas iš interneto](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
+* [Informacijos traukimas iš interneto (Web Scraping)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
 
 ## 17 pamoka
 [Loginimas](https://github.com/DonatasNoreika/python1lygis/wiki/Loginimas)
