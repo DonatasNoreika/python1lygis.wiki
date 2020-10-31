@@ -49,6 +49,8 @@
 ## 15 pamoka
 [Duomenų analizė, vizualizacija](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija.ipynb)
 
+[Atsakymai](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija_atsakymai.ipynb)
+
 ## 16 pamoka
 * [Requests](https://github.com/robotautas/kursas/wiki/Requests)
 [Užduotys](https://github.com/robotautas/kursas/wiki/Requests-u%C5%BEduotys)
