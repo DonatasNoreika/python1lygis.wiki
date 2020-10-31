@@ -50,7 +50,17 @@
 [Duomenų analizė, vizualizacija](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija.ipynb)
 
 ## 16 pamoka
-[Informacijos traukimas iš interneto](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
+* [Requests](https://github.com/robotautas/kursas/wiki/Requests)
+* [Užduotys](https://github.com/robotautas/kursas/wiki/Requests-u%C5%BEduotys)
+* [Atsakymai](https://github.com/robotautas/kursas/wiki/Requests-atsakymai)
+* [JSON](https://github.com/robotautas/kursas/wiki/JSON)
+* [Užduotys](https://github.com/robotautas/kursas/wiki/JSON-U%C5%BEduotys)
+* [Atsakymai](https://github.com/robotautas/kursas/wiki/JSON-Atsakymai)
+* [API's naudojimas](https://github.com/robotautas/kursas/wiki/API's)
+* [Užduotys](https://github.com/robotautas/kursas/wiki/API's-u%C5%BEduotys)
+* [Atsakymai](https://github.com/robotautas/kursas/wiki/API's-atsakymai)
+[Informacijos traukimas iš interneto]
+(https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
 
 ## 17 pamoka
 [Loginimas](https://github.com/DonatasNoreika/python1lygis/wiki/Loginimas)
