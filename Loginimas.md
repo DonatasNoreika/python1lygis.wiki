@@ -201,7 +201,27 @@ logger.info(f"Dalyba: {a} / {b} = {padalinom}")
 2019-04-16 11:52:14,076:INFO:__main__:Dalyba: 20 / 5 = 4.0
 ```
 
-Tą patį galime padaryti ir faile asmenys.py
+Tą patį galime padaryti ir faile asmenys.py:
+```python
+import logging
+
+logger = logging.getLogger(__name__)
+file_handler = logging.FileHandler('asmenys.log')
+logger.addHandler(file_handler)
+logger.setLevel(logging.DEBUG)
+formatter = logging.Formatter('%(asctime)s:%(levelname)s:%(name)s:%(message)s')
+file_handler.setFormatter(formatter)
+
+class Asmuo:
+
+    def __init__(self, vardas, pavarde):
+        self.vardas = vardas
+        self.pavarde = pavarde
+        logger.info(f"Sukurtas darbuotojas: {self.vardas} {self.pavarde}")
+
+tadas = Asmuo("Tomas", "Kucinskas")
+rokas = Asmuo("Rokas", "Radzevicius")
+```
 
 ## Kaip loginti klaidas ir į failą ir į konsolę:
 ```python
