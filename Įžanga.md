@@ -29,7 +29,6 @@ Tinkama programavimo kalba pradedantiesiems!
 * Duomenų bazių pagrindai
 * Paleidžiamųjų exe failų kūrimas
 * Virtualių aplinkų naudojimas (VENV)
-* Unit testų kūrimas
 * Loginimas
 * Versijavimas (GIT)
 * Savo programos kūrimas
