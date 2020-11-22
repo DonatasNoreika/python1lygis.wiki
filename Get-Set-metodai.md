@@ -36,5 +36,5 @@ class Darbuotojas:
 domas = Darbuotojas("Domas", "Rutkauskas", 1200)
 domas.set_atlyginimas(-1200)
 
-
+# Atlyginimas negali būti neigiamas
 ```
