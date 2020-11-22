@@ -1,0 +1,40 @@
+Kas yra get/set metodai?
+
+```python
+class Darbuotojas:
+    def __init__(self, vardas, pavarde, atlyginimas):
+        self.vardas = vardas
+        self.pavarde = pavarde
+        self.atlyginimas = atlyginimas
+
+domas = Darbuotojas("Domas", "Rutkauskas", 1200)
+domas.atlyginimas = 1500
+print(domas.atlyginimas)
+```
+
+Problema
+```python
+domas = Darbuotojas("Domas", "Rutkauskas", 1200)
+domas.atlyginimas = -150
+print(domas.atlyginimas)
+```
+
+Variantas:
+```python
+class Darbuotojas:
+    def __init__(self, vardas, pavarde, atlyginimas):
+        self.vardas = vardas
+        self.pavarde = pavarde
+        self.__atlyginimas = atlyginimas
+
+    def set_atlyginimas(self, naujas):
+        if naujas < 0:
+            print("Atlyginimas negali būti neigiamas")
+        else:
+            self.__atlyginimas = naujas
+
+domas = Darbuotojas("Domas", "Rutkauskas", 1200)
+domas.set_atlyginimas(-1200)
+
+
+```
