@@ -1,4 +1,4 @@
-## Kas yra get/set metodai?
+## Kada gali prireikti get/set metodų?
 
 ```python
 class Darbuotojas:
