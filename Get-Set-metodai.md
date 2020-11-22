@@ -37,4 +37,8 @@ domas = Darbuotojas("Domas", "Rutkauskas", 1200)
 domas.set_atlyginimas(-1200)
 
 # Atlyginimas negali būti neigiamas
+
+print(domas.atlyginimas)
+
+# AttributeError: 'Darbuotojas' object has no attribute 'atlyginimas'
 ```
