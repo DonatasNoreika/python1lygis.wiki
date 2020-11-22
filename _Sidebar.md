@@ -1,0 +1,1 @@
+Norėdami grįžti į meniu, naršyklės lange spauskite "<".
