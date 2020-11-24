@@ -92,8 +92,7 @@ print (len(pats_ilgiausias_zodis))
 # Žodynai (Dictionary):
 
 ```python
-amzius = {"Rokas": 20, "Andrius": 34, "Laura":
-25}
+amzius = {"Rokas": 20, "Andrius": 34, "Laura": 25}
 print(amzius)
 
 # {'Rokas': 20, 'Andrius': 34, 'Laura': 25}
