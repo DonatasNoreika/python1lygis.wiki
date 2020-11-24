@@ -1,4 +1,6 @@
 # Kintamieji (skaičiai):
+
+## Sveikieji skaičiai – Integer (int):
 ```python
 
 a = 5
@@ -89,7 +91,6 @@ Kintamaisiais negali būti python raktiniai žodžiai:
 Python kalboje sudurtinius kintamųjų pavadinimus priimta sudarinėti taip:
 
 - first_block, vandens_temperatura
-## Sveikieji skaičiai – Integer (int):
 
 ## Paprastesnis veiksmų atlikimas:
 
