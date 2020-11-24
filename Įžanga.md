@@ -4,7 +4,7 @@
 * Didelės galimybės
 * Veikia keliose platformose
 * Platus palaikymas
-* Lengvai plečiama
+* Lengvai plečiama (daug bibliotekų)
 * Paprastas darbas su duomenų bazėmis
 * Naudoja Google, NASA, CIA, Disney
 
