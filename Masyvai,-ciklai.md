@@ -70,7 +70,7 @@ print(sarasas2)
 
 ```python
 sarasas = [6, 98, 159, "zodziai", 5.55, True]
-print len(sarasas)
+print(len(sarasas))
 
 # 6
 
