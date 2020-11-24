@@ -29,7 +29,7 @@ print(a)
 # 6
 ```
 
-## Skaičiai su slankiuoju kableliu – float:
+## Skaičiai su kableliu – float:
 
 ```python
 a = 8.56
