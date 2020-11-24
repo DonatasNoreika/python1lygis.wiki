@@ -233,7 +233,7 @@ except FileNotFoundError:
 ```
 
 ## Finally
-# (kodas, vykdomas nepaisant to, kas įvyksta try/except blokuose)
+(kodas, vykdomas nepaisant to, kas įvyksta try/except blokuose)
 
 ```python
 try:
