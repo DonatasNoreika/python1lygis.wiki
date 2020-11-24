@@ -232,7 +232,8 @@ except FileNotFoundError:
 # Nepavyko atidaryti failo
 ```
 
-## Finally:
+## Finally
+# (kodas, vykdomas nepaisant to, kas įvyksta try/except blokuose)
 
 ```python
 try:
