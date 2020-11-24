@@ -6,7 +6,6 @@
 * Platus palaikymas
 * Lengvai plečiama (daug bibliotekų)
 * Paprastas darbas su duomenų bazėmis
-* Naudoja Google, NASA, CIA, Disney
 
 Tinkama programavimo kalba pradedantiesiems!
 
