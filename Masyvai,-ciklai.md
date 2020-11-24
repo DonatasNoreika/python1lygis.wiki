@@ -102,8 +102,7 @@ print(amzius)
 ## Kaip pasiekti konkretų žodyno įrašą:
 
 ```python
-amzius = {"Rokas": 20, "Andrius": 34, "Laura":
-25}
+amzius = {"Rokas": 20, "Andrius": 34, "Laura": 25}
 
 print(amzius["Laura"])
 # 25
