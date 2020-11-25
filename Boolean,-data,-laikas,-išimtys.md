@@ -97,14 +97,36 @@ print(suma)
 
 # Data, laikas (Datetime)
 
-Datetime gali išsaugoti datą ir/arba laiką
-Tai ne kintamasis, o importuojamas modulis
+Datetime kintamasis gali išsaugoti datą ir/arba laiką. Jis importuojamas per _import datetime_
 
+Dabartinė data ir laikas:
 ```python
 import datetime
-x = datetime.datetime.now()
+
+x = datetime.datetime.today()
 print(x)
-# 2019-03-07 09:34:19.321528
+
+# 2020-11-25 12:41:47.651313
+```
+
+Tik data:
+```python
+import datetime
+
+x = datetime.date.today()
+print(x)
+
+# 2020-11-25
+```
+
+Tik laikas:
+```python
+import datetime
+
+x = datetime.datetime.today().time()
+print(x)
+
+# 12:43:45.571871
 ```
 
 ```python
