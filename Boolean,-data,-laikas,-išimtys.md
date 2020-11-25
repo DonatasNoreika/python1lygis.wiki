@@ -371,7 +371,7 @@ Parašyti programą, kuri:
 
 Patarimas: naudoti datetime, .days, .total_seconds()
 
-Skaičių suapvalinimo pavyzdys (kurio gali prireikti paskaitoje):
+Skaičių suapvalinimo pavyzdys (kurio gali prireikti šioje užduotyje):
 ```python
 skaicius = 4.66
 
