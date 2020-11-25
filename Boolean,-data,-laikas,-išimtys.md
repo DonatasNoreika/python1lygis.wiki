@@ -3,18 +3,17 @@
 Dvi reikšmės = True (tiesa) arba False (klaidinga)
 
 ```python
-loginis = bool()
-print(loginis)
-# False
-
-
-ar_karalius_nuogas = True
-print(ar_karalius_nuogas)
+teisybe = True
+print(teisybe)
 # True
 
 
-ar_karalius_nuogas = False
-print(ar_karalius_nuogas)
+teisybe2  = False
+print(teisybe2)
+# False
+
+loginis = bool()
+print(loginis)
 # False
 
 
@@ -31,8 +30,8 @@ print(logika)
 # True
 
 
-atvirkstine_logika = not 2 * 2 == 4
-print(atvirkstine_logika)
+atvirkstine = not 2 * 2 == 4
+print(atvirkstine)
 # False
 ```
 
