@@ -39,17 +39,16 @@ print(atvirkstine)
 
 ```python
 sakinys = "Sveikas, pasauli"
-print(sakinys)
-# Sveikas, pasauli
-
 
 as_skaicius = sakinys.isalnum()
 print(as_skaicius)
+
 # False
 
 
 ar_prasideda_s = sakinys.startswith("S")
 print(ar_prasideda_s)
+
 # True
 ```
 Daugiau apie boolean:
