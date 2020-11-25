@@ -367,6 +367,7 @@ Parašyti programą, kuri:
 4. Valandų
 5. Minučių
 6. Sekundžių
+* Kadangi tiksliai galima paskaičiuoti tik dienas ir sekundes, metus, mėnesius ir t.t. paskaičiuokite apytiksliai.
 
 Patarimas: naudoti datetime, .days, .total_seconds()
 
