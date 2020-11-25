@@ -51,7 +51,7 @@ ar_prasideda_raide_s = sakinys.startswith("S")
 print(ar_prasideda_raide_s)
 # True
 ```
-
+Daugiau apie boolean:
 [https://www.pythonforbeginners.com/basics/boolean](https://www.pythonforbeginners.com/basics/boolean)
 
 # Kaip patikrinti kintamojo tipą (funkcija type):
@@ -100,6 +100,7 @@ print(y.strftime("%A, %d. %B %Y %I:%M%p"))
 # Saturday, 29. February 2020 06:20PM
 ```
 
+Datetime formatavimo kodai:
 [https://www.w3schools.com/python/python_datetime.asp](https://www.w3schools.com/python/python_datetime.asp)
 
 ## Kaip pridėti ar atimti laiką:
