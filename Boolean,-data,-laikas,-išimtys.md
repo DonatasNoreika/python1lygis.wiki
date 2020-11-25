@@ -107,15 +107,16 @@ Datetime formatavimo kodai:
 
 ```python
 import datetime
-from datetime import timedelta
 now = datetime.datetime.now()
 print(now)
-print(now - timedelta(days=5))
-print(now + timedelta(hours=5))
+print(now - datetime.timedelta(days=5))
+print(now + datetime.timedelta(hours=5))
+print(now + datetime.timedelta(days=20, hours=8))
 
-# 2019-03-07 10:35:56.873530
-# 2019-03-02 10:35:56.873530
-# 2019-03-07 15:35:56.873530
+# 2020-11-25 12:26:14.575023
+# 2020-11-20 12:26:14.575023
+# 2020-11-25 17:26:14.575023
+# 2020-12-15 20:26:14.575023
 ```
 
 ## Kaip sužinoti datų skirtumą (pvz. dienomis):
