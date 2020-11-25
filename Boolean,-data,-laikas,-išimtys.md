@@ -40,7 +40,7 @@ print(atvirkstine)
 ```python
 sakinys = "Sveikas, pasauli"
 
-as_skaicius = sakinys.isalnum()
+as_skaicius = sakinys.isdigit()
 print(as_skaicius)
 
 # False
