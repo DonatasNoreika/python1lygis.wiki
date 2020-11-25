@@ -17,11 +17,11 @@ print(loginis)
 # False
 
 
-1 == 1 or 2 == 2
+print(1 == 1 or 2 == 2)
 # True
 
 
-2 < 1 or 3 > 6
+print(2 < 1 or 3 > 6)
 # False
 
 
