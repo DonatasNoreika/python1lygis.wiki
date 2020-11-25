@@ -179,6 +179,8 @@ print(skaiciu_suma)
 # 904
 ```
 
+Kaip veikia ciklai, galima išsamiai išnagrinėti naudojant PyCharm debug režimą.
+
 ## Kaip iteruoti per žodyno įrašus:
 
 ```python
