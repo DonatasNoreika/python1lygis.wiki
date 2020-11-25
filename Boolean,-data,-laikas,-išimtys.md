@@ -157,6 +157,15 @@ print(now.hour)
 print(now.minute)
 print(now.second)
 print(now.microsecond)
+
+# 2020
+# 11
+# 2
+# 25
+# 12
+# 13
+# 45
+# 760594
 ```
 
 ## Išimtys, jų suvaldymas (su try/except/finally):
