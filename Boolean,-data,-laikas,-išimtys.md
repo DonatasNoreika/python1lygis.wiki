@@ -249,6 +249,9 @@ except FileNotFoundError:
 # Nepavyko atidaryti failo
 ```
 
+Galimų klaidų sąrašas:
+[https://docs.python.org/3/library/exceptions.html](https://docs.python.org/3/library/exceptions.html)
+
 ## Finally
 (kodas, vykdomas nepaisant to, kas įvyksta try/except blokuose)
 
