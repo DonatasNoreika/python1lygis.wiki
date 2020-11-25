@@ -262,6 +262,8 @@ Sukurkite ir išsibandykite funkcijas, kurios:
 1. Sukurti funkciją, kuri patikrintų, ar paduotas Lietuvos piliečio asmens kodas yra validus.
 2. Padaryti, kad programa sugeneruotų teisingą asmens kodą (panaudojus anksčiau sukurtą funkciją) pagal įvestą lytį, gimimo datą ir eilės numerį).
 
+## 3 užduotis
+[codingbat.com :)](https://codingbat.com/python)
 
 ***
 [Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Funkcijos)
