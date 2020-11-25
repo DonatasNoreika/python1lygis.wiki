@@ -1,6 +1,6 @@
 # Loginis kintamasis (Boolean)
 
-Dvi reikšmės = True (tiesa) arba False (klaidinga)
+**Dvi reikšmės = True (tiesa) arba False (klaidinga)**
 
 ```python
 teisybe = True
