@@ -35,19 +35,21 @@ print(atvirkstine)
 # False
 ```
 
+## Funkcijos, gražinančios boolean (True arba False) reikšmę
+
 ```python
 sakinys = "Sveikas, pasauli"
 print(sakinys)
 # Sveikas, pasauli
 
 
-as_tai_skaicius = sakinys.isalnum()
-print(as_tai_skaicius)
+as_skaicius = sakinys.isalnum()
+print(as_skaicius)
 # False
 
 
-ar_prasideda_raide_s = sakinys.startswith("S")
-print(ar_prasideda_raide_s)
+ar_prasideda_s = sakinys.startswith("S")
+print(ar_prasideda_s)
 # True
 ```
 Daugiau apie boolean:
