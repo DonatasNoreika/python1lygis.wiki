@@ -79,6 +79,20 @@ print(type(loginis))
 # <class 'bool'>
 ```
 
+Programa, kuri paskaičiuoja sąrašo skaičių sumą:
+
+```python
+sarasas = [5, 8, "Lietuva", 95, "Žodis", True]
+
+suma = 0
+
+for x in sarasas:
+    if type(x) is int:
+        suma += x
+
+print(suma)
+```
+
 # Data, laikas (Datetime)
 
 Datetime gali išsaugoti datą ir/arba laiką
