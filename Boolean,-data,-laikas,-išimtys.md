@@ -79,7 +79,7 @@ print(type(loginis))
 # <class 'bool'>
 ```
 
-Programa, kuri paskaičiuoja sąrašo skaičių sumą:
+Programa, kuri paskaičiuoja ir atspausdina sąrašo skaičių (sveikų) sumą:
 
 ```python
 sarasas = [5, 8, "Lietuva", 95, "Žodis", True]
@@ -91,6 +91,8 @@ for x in sarasas:
         suma += x
 
 print(suma)
+
+# 108
 ```
 
 # Data, laikas (Datetime)
