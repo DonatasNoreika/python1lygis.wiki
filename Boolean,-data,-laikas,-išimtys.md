@@ -141,6 +141,23 @@ print(skirtumas.days)
 # Įveskite datą: 2004-03-29 00:00:00
 # 5604
 ```
+## Kaip iš datetime atskirai ištraukti metus, mėnesį, valandas...?
+
+```python
+
+import datetime
+
+now = datetime.datetime.today()
+
+print(now.year)
+print(now.month)
+print(now.weekday())
+print(now.day)
+print(now.hour)
+print(now.minute)
+print(now.second)
+print(now.microsecond)
+```
 
 ## Išimtys, jų suvaldymas (su try/except/finally):
 
