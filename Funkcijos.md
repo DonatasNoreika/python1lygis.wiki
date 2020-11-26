@@ -34,7 +34,6 @@ def kvadratas(skaicius):
     print(kvadratu)
 
 kvadratas(2)
-
 # 4
 ```
 
@@ -65,7 +64,6 @@ def kvadratu(skaicius):
 
 daugyba = kvadratu(3) * 2
 print(daugyba)
-
 # 18
 ```
 
@@ -78,7 +76,6 @@ def skaiciu_suma(skaicius1, skaicius2, skaicius3):
     return daugyba
 
 print(skaiciu_suma(2, 5, 20))
-
 # 140
 ```
 
@@ -113,7 +110,19 @@ print(skaiciu_suma(2, 5, 4))
 # 28
 ```
 
-## Kaip priskirti konkretų argumentą:
+## Kaip priskirti konkretų argumentą (-us):
+
+```python
+def skaiciu_suma(skaicius1=10, skaicius2=10, skaicius3=1):
+    rezultatas = (skaicius1 + skaicius2) * skaicius3
+    return rezultatas
+
+print(skaiciu_suma(skaicius3=3))
+print(skaiciu_suma(skaicius1=20, skaicius3=3))
+
+# 60
+# 90
+```
 
 ## Funkcijos su neribotais argumentais:
 
