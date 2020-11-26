@@ -231,13 +231,25 @@ def funkcija(parametras1, parametras2):
 ```
 
 ## Anoniminės (Lambda) funkcijos
+Tai supaprastinta funkcija, paprastai naudojama tik kartą, visas kodas telpa vienoje eilutėje.
+
+Paprastą funkciją:
+```python
+def kvadratu(a):
+    return a ** 2
+```
+Galima pakeisti į:
+```python
+lambda a: a ** 2
+```
+Ją taip pat galima prisiskirti kintamajam ir iškviesti:
+```python
+kvadratu = lambda a: a ** 2
+
+print(kvadratu(2))
+```
 
 ```python
-kvadratu = lambda a : a ** 2
-print(kvadratu(5))
-
-# 25
-
 suma = lambda a, b : a + b
 print(suma(2, 3))
 
