@@ -40,6 +40,24 @@ kvadratas(2)
 
 ## Funkcijos su gražinama reikšme (return):
 
+Funkcijos be return trūkumas:
+```python
+def kvadratu(skaicius):
+    rezultatas = skaicius ** 2
+    print(rezultatas)
+
+kvadratu(2)
+# 4
+
+daugyba = kvadratu(3) * 2
+print(daugyba)
+# TypeError: unsupported operand type(s) for *: 'NoneType' and 'int'
+
+print(kvadratu(3))
+None
+```
+
+Su return:
 ```python
 def kvadratas(skaicius):
     kvadratu = skaicius ** 2
