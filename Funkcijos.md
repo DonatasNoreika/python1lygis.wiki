@@ -16,6 +16,19 @@ pasisveikinti()
 ## Funkcijos su argumentais:
 
 ```python
+def pasisveikinti(vardas):
+    print(f"Sveikas, {vardas}")
+
+pasisveikinti("Tomas")
+pasisveikinti("Jonas")
+pasisveikinti("")
+
+# Sveikas, Tomas
+# Sveikas, Jonas
+# Sveikas, 
+```
+
+```python
 def kvadratas(skaicius):
     kvadratu = skaicius ** 2
     print(kvadratu)
