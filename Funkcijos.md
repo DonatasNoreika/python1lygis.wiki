@@ -85,10 +85,10 @@ print(skaiciu_suma(2, 5, 20))
 ## Funkcijos su nebūtinais argumentais:
 
 ```python
-def skaiciu_suma(skaicius1, skaicius2, skaicius3 = 1):
-    suma = skaicius1 + skaicius2
-    daugyba = suma * skaicius3
-    return daugyba
+def skaiciu_suma(skaicius1, skaicius2, skaicius3=1):
+    rezultatas = (skaicius1 + skaicius2) * skaicius3
+    return rezultatas
+
 
 print(skaiciu_suma(2, 5, 4))
 # 28
@@ -96,6 +96,24 @@ print(skaiciu_suma(2, 5, 4))
 print(skaiciu_suma(2, 5))
 # 7
 ```
+
+```python
+def skaiciu_suma(skaicius1=10, skaicius2=10, skaicius3=1):
+    rezultatas = (skaicius1 + skaicius2) * skaicius3
+    return rezultatas
+
+print(skaiciu_suma())
+print(skaiciu_suma(2))
+print(skaiciu_suma(2, 5))
+print(skaiciu_suma(2, 5, 4))
+
+# 20
+# 12
+# 7
+# 28
+```
+
+## Kaip priskirti konkretų argumentą:
 
 ## Funkcijos su neribotais argumentais:
 
