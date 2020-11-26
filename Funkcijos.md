@@ -266,7 +266,7 @@ Sukurkite ir išsibandykite funkcijas, kurios:
 [Veikiantis validatorius/generatorius pavyzdys](http://www.runa.lt/useful/asmens_kodas)
 
 ## 3 užduotis
-[codingbat.com :)](https://codingbat.com/python)
+[codingbat.com](https://codingbat.com/python) :)
 
 ***
 [Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Funkcijos)
