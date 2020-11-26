@@ -1,12 +1,12 @@
 # Funkcijos
 
 ```python
-def sveikas_pasauli():
+def pasisveikinti():
     print("Sveikas, pasauli!")
 
-sveikas_pasauli()
-sveikas_pasauli()
-sveikas_pasauli()
+pasisveikinti()
+pasisveikinti()
+pasisveikinti()
 
 # Sveikas, pasauli!
 # Sveikas, pasauli!
