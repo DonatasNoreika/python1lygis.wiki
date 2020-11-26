@@ -251,12 +251,15 @@ print(kvadratu(2))
 
 Bet naudingiau panaudoti, pavyzdžiui, tokiu atveju:
 ```python
-suma = lambda a, b : a + b
-print(suma(2, 3))
+sarasas = [2, 5, 4, 65, 78, 99, 38]
 
-# 5
+sarasas2 = map(lambda a: a ** 2, sarasas)
+
+for skaicius in sarasas2:
+    print(skaicius)
 ```
 
+Dar poros 
 ```python
 daugyba_is_saves = [lambda i=skaicius: i*i for skaicius in range(1, 6)]
 for vienas in daugyba_is_saves:
