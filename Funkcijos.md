@@ -148,11 +148,26 @@ def spausdinti_reiksmes(**kwargs):
         print(raktas, reiksme)
 
 
-spausdinti_reiksmes(vardas="Tomas", pavarde="Rutkauskas", lytis="Vyras", amzius=29,
-                    daiktai=["Telefonas", "Ausinės", "Krepšys"])
+spausdinti_reiksmes(vardas="Tomas", pavarde="Rutkauskas", lytis="Vyras", amzius=29, daiktai=["Telefonas", "Ausinės", "Krepšys"])
 
 # vardas Tomas
 # pavarde Rutkauskas
+# lytis Vyras
+# amzius 29
+# daiktai ['Telefonas', 'Ausinės', 'Krepšys']
+```
+
+## Funkcijos su įprastais ir neribotais argumentais:
+
+```python
+def spausdinti_reiksmes(vardas, pavarde, **kwargs):
+    print(f"Vardas: {vardas}, Pavardė: {pavarde}")
+    for raktas, reiksme in kwargs.items():
+        print(raktas, reiksme)
+
+spausdinti_reiksmes("Tomas", "Rutkauskas", lytis="Vyras", amzius=29, daiktai=["Telefonas", "Ausinės", "Krepšys"])
+
+# Vardas: Tomas, Pavardė: Rutkauskas
 # lytis Vyras
 # amzius 29
 # daiktai ['Telefonas', 'Ausinės', 'Krepšys']
