@@ -46,8 +46,8 @@ def kvadratu(skaicius):
     rezultatas = skaicius ** 2
     print(rezultatas)
 
-kvadratu(2)
-# 4
+kvadratu(3)
+# 9
 
 daugyba = kvadratu(3) * 2
 print(daugyba)
@@ -59,15 +59,14 @@ None
 
 Su return:
 ```python
-def kvadratas(skaicius):
-    kvadratu = skaicius ** 2
-    return kvadratu
+def kvadratu(skaicius):
+    rezultatas = skaicius ** 2
+    return rezultatas
 
-kvadratas(2)
+daugyba = kvadratu(3) * 2
+print(daugyba)
 
-print(kvadratas(3))
-
-# 9
+# 18
 ```
 
 ## Funkcijos su keliais argumentais:
