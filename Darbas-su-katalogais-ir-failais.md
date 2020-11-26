@@ -393,33 +393,6 @@ print(naujas_zodynas)
 # {1: 'Pirmas', 2: 'Antras', 3: 'Trečias'}
 ```
 
-## Išsaugome objektą (Pickle):
-
-Įrašymas:
-```python
-import pickle
-
-class Auto:
-    def __init__(self, brand, model):
-        self.brand = brand
-        self.model = model
-
-tesla = Auto("Tesla", "Model Y")
-
-with open("tesla.pkl", "wb") as pickle_out:
-    pickle.dump(tesla, pickle_out)
-```
-
-Nuskaitymas:
-```python
-with open("tesla.pkl", "rb") as pickle_in:
-    nauja_tesla = pickle.load(pickle_in)
-
-print(nauja_tesla.brand, nauja_tesla.model)
-
-# Tesla Model Y
-```
-
 ## Išsaugome daug kintamųjų (Pickle):
 
 Įrašymas:
@@ -466,40 +439,6 @@ with open("abc.pkl", "rb") as pickle_in:
 # 10
 # 7
 # 23
-```
-
-## Išsaugome objektų masyvą (Pickle):
-
-Įrašymas:
-```python
-import pickle
-
-class Auto:
-    def __init__(self, brand, model):
-        self.brand = brand
-        self.model = model
-
-tesla = Auto("Tesla", "Model S")
-toyota = Auto("Toyota", "Camry")
-chrysler = Auto("Chrysler", "300M")
-
-sarasas = [tesla, toyota, chrysler]
-
-with open("sarasas.pkl", "wb") as pickle_out:
-    pickle.dump(sarasas, pickle_out)
-```
-
-Nuskaitymas:
-```python
-with open("sarasas.pkl", "rb") as pickle_in:
-    naujas_sarasas = pickle.load(pickle_in)
-
-for auto in naujas_sarasas:
-    print(auto.brand, auto.model)
-
-# Tesla Model Y
-# Toyota Auris
-# Chrysler Voyager
 ```
 
 # Užduotys
