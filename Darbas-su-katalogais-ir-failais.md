@@ -470,7 +470,7 @@ Sukurti programą, kuri:
 Patarimai:
 * Sukurti while ciklą, kuris užsibaigtų tik įvedus vartotojui tuščią eilutę (nuspaudus ENTER)
 
-## 4 užduotis
+## 3 užduotis
 Sukurti programą, kuri:
 * Kompiuterio darbalaukyje (Desktop) sukurtų katalogą „Naujas Katalogas“
 * Šiame kataloge sukurtų tekstinį failą, kuriame būtų šiandienos data ir laikas
@@ -479,7 +479,7 @@ Sukurti programą, kuri:
 Patarimai:
 * Failo sukūrimo datą galima pasiekti per os.stat(„Failas.txt“).st_ctime
 
-## 5 užduotis
+## 4 užduotis
 Sukurti programą, kuri:
 * Turėtų klasę Darbuotojas su savybėmis Vardas, Pavardė, Atlyginimas
 * Inicijuoti kelis darbuotojų objektus ir išsaugoti juos faile su Pickle
