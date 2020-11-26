@@ -249,6 +249,7 @@ kvadratu = lambda a: a ** 2
 print(kvadratu(2))
 ```
 
+Bet naudingiau panaudoti, pavyzdžiui, tokiu atveju:
 ```python
 suma = lambda a, b : a + b
 print(suma(2, 3))
