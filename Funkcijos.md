@@ -292,6 +292,7 @@ Sukurkite ir išsibandykite funkcijas, kurios:
 2. Padaryti, kad programa sugeneruotų teisingą asmens kodą (panaudojus anksčiau sukurtą funkciją) pagal įvestą lytį, gimimo datą ir eilės numerį).
 
 [Info apie asmens kodo sudarymą](https://lt.wikipedia.org/wiki/Asmens_kodas)
+
 [Veikiantis validatorius/generatorius pavyzdys](http://www.runa.lt/useful/asmens_kodas)
 
 ## 3 užduotis
