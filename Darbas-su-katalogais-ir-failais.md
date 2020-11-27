@@ -446,14 +446,14 @@ with open("abc.pkl", "rb") as pickle_in:
 ## 1 užduotis
 
 Sukurti programą, kuri:
-* Sukurtų failą „Tekstas.txt“ su pilnu tekstu, gauto python kode paleidus „import this“.
-* Atspausdintų tekstą iš sukurto failo
-* Paskutinėje sukurto failo eilutėje pridėtų šiandienos datą ir laiką
-* Sunumeruotų teksto eilutes (kiekvienos pradžioje pridėtų skaičių).
-* Sukurtame faile eilutę "Beautiful is better than ugly." pakeistų į "Gražu yra geriau nei bjauru."
-* Atspausdintų visą failo tekstą atbulai
-* Atspausdintų, kiek failo tekste yra žodžių, skaičių, didžiųjų ir mažųjų raidžių
-* Nukopijuotų visą sukurto failą tekstą į naują failą, tik DIDŽIOSIOMIS RAIDĖMIS
+1. * Sukurtų failą „Tekstas.txt“ su pilnu tekstu, gauto python kode paleidus „import this“.
+2. * Atspausdintų tekstą iš sukurto failo
+3. * Paskutinėje sukurto failo eilutėje pridėtų šiandienos datą ir laiką
+4. * Sunumeruotų teksto eilutes (kiekvienos pradžioje pridėtų skaičių).
+5. * Sukurtame faile eilutę "Beautiful is better than ugly." pakeistų į "Gražu yra geriau nei bjauru."
+6. * Atspausdintų visą failo tekstą atbulai
+7. * Atspausdintų, kiek failo tekste yra žodžių, skaičių, didžiųjų ir mažųjų raidžių
+8. * Nukopijuotų visą sukurto failą tekstą į naują failą, tik DIDŽIOSIOMIS RAIDĖMIS
 
 Patarimai:
 * Naudoti from datetime import datetime, datetime.today()
