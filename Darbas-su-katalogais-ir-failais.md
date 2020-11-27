@@ -460,6 +460,22 @@ Patarimai:
 * Kintamajam priskirti sakinį, kuriuo bus operuojama, eilutėmis
 * Kai kur galima panaudoti funkcijas iš praeitų pamokų
 
+Gali prireikti užduotyje:
+
+```python
+sarasas = ["Vienas", "Du", "Trys"]
+
+for numeris, zodis in enumerate(sarasas):
+    print(numeris + 1, zodis)
+
+# 1
+# Vienas
+# 2
+# Du
+# 3
+# Trys
+```
+
 ## 2 užduotis
 
 Sukurti programą, kuri:
