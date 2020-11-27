@@ -460,7 +460,7 @@ Patarimai:
 * Kintamajam priskirti sakinį, kuriuo bus operuojama, eilutėmis
 * Kai kur galima panaudoti funkcijas iš praeitų pamokų
 
-Gali prireikti užduotyje:
+Galima panaudoti 4 užduotyje:
 
 ```python
 sarasas = ["Vienas", "Du", "Trys"]
