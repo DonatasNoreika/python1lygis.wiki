@@ -376,7 +376,7 @@ Sukurti programą, kuri:
 * Pridėtų įvestus žodžius į sąrašą
 * Atspausdintų kiekvieną žodį, jo ilgį ir eilės numerį sąraše (nuo 1)
 
-Sudėtingiau: kad programa leistų įvesti norimą skaičių kiekį
+Sudėtingiau: kad programa leistų įvesti norimą žodžių kiekį
 
 Patarimas: Naudoti sąrašą (list), ciklą for, funkcijas len ir index
 
