@@ -206,8 +206,8 @@ Parsisiųskite [lentelę](https://github.com/DonatasNoreika/python1lygis/blob/ma
 7. Išrinkite visus duomenis apie darbuotojus, kurių gimimo data - 1986-09-19
 8. Išrinkite darbuotojų vardus, kurių pavardės yra Sabutis
 9. Išrinkite duomenis (vardą ir pavardę) apie programuotojus iš Gamybos skyriaus
-10. Įterpkite į lentelę “DARBUOTOJAI” naują darbuotoją, užpildydami visus reikiamus laukus (asmens kodą, vardą, pavardę, nuo kada pradėjo dirbti, gimimo metus, pareigas, skyriaus pavadinimą ir projekto numerį ).
-11. Įterpkite į lentelę “DARBUOTOJAI” naują darbuotoją, užpildydami tik laukus (asmens kodą, vardą, pavardę, nuo kada pradėjo dirbti, gimimo metus). Pareigas ir skyriaus pavadinimą palikite neužpildytus.
+10. Įterpkite į lentelę “DARBUOTOJAI” naują darbuotoją, užpildydami visus reikiamus laukus (vardą, pavardę, nuo kada gimimo metus, pareigas, skyriaus pavadinimą ir projekto numerį ).
+11. Įterpkite į lentelę “DARBUOTOJAI” naują darbuotoją, užpildydami tik laukus (vardą, pavardę, gimimo metus). Pareigas ir skyriaus pavadinimą palikite neužpildytus.
 12. Užpildykite likusius tuščius laukus “DARBUOTOJAI” lentelėje, jūsų prieš tai įterptame įraše. Priskirkite darbuotojui pareigas ir skyrių.
 13. Ištrinkite lentelės “DARBUOTOJAI” įrašą, kurio asmens kodas yra toks, kurį jūs sukūrėte.
 14. Įterpkite, du darbuotojus, pavarde Antanaitis kurių pareigos būtų “Programuotojas”.
