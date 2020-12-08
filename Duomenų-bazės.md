@@ -209,7 +209,7 @@ Parsisiųskite [lentelę](https://github.com/DonatasNoreika/python1lygis/blob/ma
 10. Įterpkite į lentelę “DARBUOTOJAI” naują darbuotoją, užpildydami visus reikiamus laukus (vardą, pavardę, gimimo metus, pareigas, skyriaus pavadinimą ir projekto numerį ).
 11. Įterpkite į lentelę “DARBUOTOJAI” naują darbuotoją, užpildydami tik laukus (vardą, pavardę, gimimo metus). Pareigas ir skyriaus pavadinimą palikite neužpildytus.
 12. Užpildykite likusius tuščius laukus “DARBUOTOJAI” lentelėje, jūsų prieš tai įterptame įraše. Priskirkite darbuotojui pareigas ir skyrių.
-13. Ištrinkite lentelės “DARBUOTOJAI” įrašą, kurio asmens kodas yra toks, kurį jūs sukūrėte.
+13. Ištrinkite lentelės “DARBUOTOJAI” įrašą, kurio gimimo data yra tokia, kurią jūs sukūrėte.
 14. Įterpkite, du darbuotojus, pavarde Antanaitis kurių pareigos būtų “Programuotojas”.
 15. Pakeiskite, abiejų Antanaičių pareigas į “Testuotojas” vienu sakiniu.
 16. Suskaičiuokite, kiek įmonėje dirba Testuotojų.
