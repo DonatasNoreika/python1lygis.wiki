@@ -70,6 +70,8 @@ class Vezlys(Gyvunas):
     def begti(self):
         print("Aš lėtai einu, ne bėgu")
 
+gyvunas = Gyvunas("Jonas", "d")
+gyvunas.begti()
 
 vezlys = Vezlys("Tadas", "Rudas")
 vezlys.begti()
