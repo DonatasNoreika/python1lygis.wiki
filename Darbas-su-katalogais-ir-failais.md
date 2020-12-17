@@ -441,6 +441,30 @@ with open("abc.pkl", "rb") as pickle_in:
 # 23
 ```
 
+Pavyzdys su objektų sarašu:
+
+```python
+import pickle
+
+class Automobilis:
+    def __init__(self, marke, modelis):
+        self.marke = marke
+        self.modelis = modelis
+
+automobiliai = [Automobilis("Toyota", "Avensis"), Automobilis("Toyota", "Corolla"), Automobilis("Toyota", "Camry")]
+
+with open("automobilis.pkl", "wb") as failas:
+    pickle.dump(automobiliai, failas)
+
+with open("automobilis.pkl", "rb") as failas:
+    automobiliai = pickle.load(failas)
+    for automobilis in automobiliai:
+        print("Markė", automobilis.marke)
+        print("Modelis", automobilis.modelis)
+
+
+```
+
 # Užduotys
 
 ## 1 užduotis
