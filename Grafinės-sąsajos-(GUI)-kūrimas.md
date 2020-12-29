@@ -107,6 +107,9 @@ langas.mainloop()
 # Paspaustas ENTER!
 ```
 
+Mygtukų kodus bind funkcijai rasite čia:
+[https://web.archive.org/web/20190515021108id_/http://infohost.nmt.edu/tcc/help/pubs/tkinter/web/key-names.html](https://web.archive.org/web/20190515021108id_/http://infohost.nmt.edu/tcc/help/pubs/tkinter/web/key-names.html)
+
 ## Kaip per grafinę sąsają nuskaityti ir atspausdinti duomenis:
 ```python
 from tkinter import *
