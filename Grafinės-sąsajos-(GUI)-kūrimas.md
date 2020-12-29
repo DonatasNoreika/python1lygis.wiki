@@ -370,5 +370,9 @@ Perdaryti bet kurią ankstesnėse pamokose sukurtą arba savo programą, kurioje
 
 ![](https://github.com/DonatasNoreika/python1lygis/blob/master/tkinter%20pictures/uzduotis5.jpg)
 
+
+## 6 užduotis (papildoma)
+Perdaryti biudžeto programą (pvz. su pickle), pridedant tkinter grafinę sąsają.
+
 ***
 [Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Grafin%C4%97s%20s%C4%85sajos%20(GUI)%20k%C5%ABrimas)
