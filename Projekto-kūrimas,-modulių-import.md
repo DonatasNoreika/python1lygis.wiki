@@ -245,7 +245,9 @@ Sukurti failą main.py, kuriame:
 * Faile main.py inicijuoti Kursas objektą su norimomis savybėmis
 * Faile main.py inicijuoti PythonKursas objektą su norimomis savybėmis
 * Paleisti abiejų objektų metodą destyti()
-* Paleisti visą projektą komandinėje eilutėje (jei Windows – cmd)
+
+## 4 užduotis
+Perdaryti biudžeto programą su klasėmis (iš 7 paskaitos) taip, kad visos klasės būtų skirtinguose failuose.
 
 ***
 [Atsakymai](https://github.com/DonatasNoreika/python1lygis/tree/master/Programos/Projekt%C5%B3%20k%C5%ABrimas%2C%20moduli%C5%B3%20importavimas)
