@@ -39,3 +39,10 @@ Svarbiausia – kad programa pačiam būtų įdomi ir aktuali :)
 * Kitas technologijas
 
 Pageidautina naudoti kurse išmoktas technologijas, bet nebūtinai.
+
+## Vertinimo kriterijai:
+* Aktualumas
+* Išbaigtumas
+* Kodo kokybė
+* Technologijų panaudojimas
+
