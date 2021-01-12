@@ -110,6 +110,22 @@ langas.mainloop()
 Mygtukų kodus bind funkcijai rasite čia:
 [https://web.archive.org/web/20190515021108id_/http://infohost.nmt.edu/tcc/help/pubs/tkinter/web/key-names.html](https://web.archive.org/web/20190515021108id_/http://infohost.nmt.edu/tcc/help/pubs/tkinter/web/key-names.html)
 
+## Kaip per bind iškviesti funkciją be "event" argumento?
+
+```python
+from tkinter import *
+langas = Tk()
+
+def spausdinti():
+    print("Spausdina!")
+
+mygtukas = Button(langas, text="Spausdinti", command=spausdinti)
+langas.bind("<Return>", lambda event: spausdinti())
+mygtukas.pack()
+
+langas.mainloop()
+```
+
 ## Kaip per grafinę sąsają nuskaityti ir atspausdinti duomenis:
 ```python
 from tkinter import *
