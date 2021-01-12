@@ -46,3 +46,6 @@ Pageidautina naudoti kurse išmoktas technologijas, bet nebūtinai.
 * Kodo kokybė
 * Technologijų panaudojimas
 
+## Klausimai, kuriuos reikėtų atsakyti pristatant programą:
+* Kuo naudinga ši programa?
+* Įdomiausio kodo demonstracija
