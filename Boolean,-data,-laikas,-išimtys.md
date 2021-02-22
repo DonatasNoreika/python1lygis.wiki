@@ -52,7 +52,7 @@ print(ar_prasideda_s)
 # True
 ```
 Daugiau apie boolean:
-[https://www.pythonforbeginners.com/basics/boolean](https://www.pythonforbeginners.com/basics/boolean)
+[https://www.w3schools.com/python/python_booleans.asp](https://www.w3schools.com/python/python_booleans.asp)
 
 # Kaip patikrinti kintamojo tipą (funkcija type):
 
