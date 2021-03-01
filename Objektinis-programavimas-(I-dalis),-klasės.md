@@ -258,72 +258,39 @@ for kate in kates:
 
 ```python
 class Kate:
-    def __init__(self, spalva, kojos):
+    def __init__(self, vardas, amzius, spalva="juoda"):
+        # Savybės:
+        self.vardas = vardas
+        self.amzius = amzius
         self.spalva = spalva
-        self.kojos = kojos
 
+    # Metodas:
+    def miaukseti(self, miauksejimas="Miau", kartai=1):
+        print(miauksejimas * kartai)
 
-class Kates:
-    def __init__(self):
-        self.kates = []
-
-
-    def sukurti_kate(self, spalva, kojos):
-        kate = Kate(spalva, kojos)
-        self.kates.append(kate)
-
-
-    def atspausdinti_kates(self):
-        for kate in self.kates:
-            print(kate.spalva, kate.kojos)
-
-kates = Kates()
-
-kates.sukurti_kate("Juoda", 4)
-kates.sukurti_kate("Balta", 4)
-kates.sukurti_kate("Pilka", 4)
-kates.atspausdinti_kates()
-
-# Juoda 4
-# Balta 4
-# Pilka 4
-```
-## Dar vienas variantas:
-
-```python
-class Kate:
-    def __init__(self, spalva, kojos):
-        self.spalva = spalva
-        self.kojos = kojos
+    def __str__(self):
+        return f"Katė vardu {self.vardas}"
 
     def __repr__(self):
-        return f"Katė: spalva - {self.spalva}, kojų kiekis {self.kojos}"
+        return f"Katė vardu {self.vardas}"
 
 
 kates = []
 
-
-def irasyti_kate(nauja_spalva, nauja_kojos):
-    nauja_kate = Kate(nauja_spalva, nauja_kojos)
-    kates.append(nauja_kate)
-
-
-def pavaizduoti_visas_kates():
-    for viena_kate in kates:
-        print(viena_kate)
-
-
 while True:
-    variantas = int(input("Pasirinkite veiksmą: 1 - įveskite katę, 2 - peržiūrėti kates"))
-    if variantas == 1:
+    pasirinkimas = int(input("Pasirinkite:\n1 - įvesti katę\n2 - peržiūrėti visas kates\n3 - išeiti iš programos\n"))
+    if pasirinkimas == 1:
+        vardas = input("Įveskite katės vardą")
+        amzius = int(input("Įveskite katės amžių"))
         spalva = input("Įveskite katės spalvą")
-        kojos = input("Įveskite katės kojų kiekį")
-        irasyti_kate(spalva, kojos)
-    if variantas == 2:
-        pavaizduoti_visas_kates()
-    if variantas == 0:
+        kate = Kate(vardas, amzius, spalva)
+        kates.append(kate)
+    if pasirinkimas == 2:
+        for kate in kates:
+            print(kate)
+    if pasirinkimas == 3:
+        print("Viso gero")
         break
-
 ```
 
 # Užduotys
