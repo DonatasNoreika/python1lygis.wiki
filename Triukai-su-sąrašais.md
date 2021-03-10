@@ -83,6 +83,14 @@ print(list(naujas))
 # [2, 4, 6, 8, 10]
 ```
 
+```python
+import calendar
+
+metai = list(range(1900, 2150))
+naujas = list(filter(calendar.isleap, metai))
+print(naujas)
+```
+
 ## Funkcija reduce
 
 ```python
