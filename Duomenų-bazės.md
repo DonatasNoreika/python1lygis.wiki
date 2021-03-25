@@ -193,23 +193,30 @@ with conn:
 ```
 
 ```python
-
 import sqlite3
 
-conn = sqlite3.connect("paskaitos.db")
+conn = sqlite3.connect("duomenu_baze.db")
 c = conn.cursor()
 
+with conn:
+    c.execute("""CREATE TABLE IF NOT EXISTS
+    darbuotojai (
+    vardas text,
+    pavarde text,
+    atlyginimas integer
+    )""")
+
 while True:
-    print("Įveskite paskaitą")
-    pavadinimas = input("Pavadinimas:")
-    destytojas = input("Dėstytojas:")
-    trukme = int(input("Trukmė:"))
+    print("Įveskite darbuotoją")
+    vardas = input("Vardas: ")
+    pavarde = input("Pavarde:")
+    atlyginimas = int(input("atlyginimas :"))
 
     with conn:
-        c.execute(f"INSERT INTO paskaitos VALUES ('{pavadinimas}', '{destytojas}', {trukme})")
+        c.execute(f"INSERT INTO darbuotojai VALUES ('{vardas}', '{pavarde}', {atlyginimas})")
 
     with conn:
-        c.execute("SELECT * From paskaitos")
+        c.execute("SELECT * FROM darbuotojai")
         print(c.fetchall())
 
 ```
