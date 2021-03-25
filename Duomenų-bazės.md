@@ -192,6 +192,28 @@ with conn:
     print(c.fetchall())
 ```
 
+```python
+
+import sqlite3
+
+conn = sqlite3.connect("paskaitos.db")
+c = conn.cursor()
+
+while True:
+    print("Įveskite paskaitą")
+    pavadinimas = input("Pavadinimas:")
+    destytojas = input("Dėstytojas:")
+    trukme = int(input("Trukmė:"))
+
+    with conn:
+        c.execute(f"INSERT INTO paskaitos VALUES ('{pavadinimas}', '{destytojas}', {trukme})")
+
+    with conn:
+        c.execute("SELECT * From paskaitos")
+        print(c.fetchall())
+
+```
+
 # Užduotys
 
 ## 1 užduotis
