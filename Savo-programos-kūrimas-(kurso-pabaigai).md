@@ -49,4 +49,5 @@ Pageidautina naudoti kurse išmoktas technologijas, bet nebūtinai.
 ## Klausimai, kuriuos reikėtų atsakyti pristatant programą:
 * Kodėl pasirinkote kurti būtent šią programą?
 * Kuo naudinga ši programa?
+* Programos veikimo demonstracija
 * Įdomiausio/sudėtingiausio kodo demonstracija
