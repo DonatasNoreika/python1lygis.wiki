@@ -56,7 +56,7 @@ Rekomenduojama savarankiškai spręsti užduotis namuose, taip pat kurti kitas n
 * Savo programos pristatymas, kurso baigimas
 
 ## Programavimo aplinkos diegimas:
-Python 3.8 (arba 3.7) – www.python.org
+Python 3.9 (arba 3.8) – www.python.org
 
 (diegdami būtinai pažymėkite varnelę "Add Python 3.8 to path")
 
