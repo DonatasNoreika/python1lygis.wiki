@@ -163,7 +163,7 @@ print(now + datetime.timedelta(days=20, hours=8))
 import datetime
 now = datetime.datetime.now()
 nepriklausomybes_diena = datetime.datetime(1990, 3, 11)
-skirtumas = now – nepriklausomybes_diena
+skirtumas = now - nepriklausomybes_diena
 print(skirtumas.days)
 
 # 10590
