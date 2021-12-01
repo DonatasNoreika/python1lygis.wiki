@@ -65,45 +65,6 @@ DELETE from darbuotojai WHERE vardas = ieskomasvardas AND pavarde = ieskomapavar
 
 # Darbas su duomenų baze per Python
 
-```python
-import sqlite3
-
-conn = sqlite3.connect("duomenu_baze.db")
-c = conn.cursor()
-
-c.execute("""CREATE TABLE darbuotojai (
-            vardas text,
-            pavarde text,
-            atlyginimas integer
-            )""")
-
-conn.commit()
-conn.close()
-```
-
-Jei pakartosime kodą dar kartą:
-```cmd
-sqlite3.OperationalError: table darbuotojai already exists
-```
-
-## Kaip nekurti lentelės, jei ji yra:
-
-```python
-import sqlite3
-
-conn = sqlite3.connect("duomenu_baze.db")
-c = conn.cursor()
-
-c.execute("""CREATE TABLE IF NOT EXISTS darbuotojai (
-            vardas text,
-            pavarde text,
-            atlyginimas integer
-            )""")
-
-conn.commit()
-conn.close()
-```
-
 ## Kaip išvengti commit ir close kvietimo
 ```python
 import sqlite3
@@ -120,8 +81,24 @@ with conn:
     )""")
 ```
 
-## Kaip dirbti su laikina duomenų baze:
+## Būdas be with:
+```python
+import sqlite3
 
+conn = sqlite3.connect("duomenu_baze.db")
+c = conn.cursor()
+
+c.execute("""CREATE TABLE darbuotojai (
+            vardas text,
+            pavarde text,
+            atlyginimas integer
+            )""")
+
+conn.commit()
+conn.close()
+```
+
+## Kaip dirbti su laikina duomenų baze:
 ```python
 import sqlite3
 
