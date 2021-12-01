@@ -65,7 +65,6 @@ DELETE from darbuotojai WHERE vardas = ieskomasvardas AND pavarde = ieskomapavar
 
 # Darbas su duomenų baze per Python
 
-## Kaip išvengti commit ir close kvietimo
 ```python
 import sqlite3
 
