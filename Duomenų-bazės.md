@@ -113,10 +113,10 @@ c = conn.cursor()
 
 with conn:
     c.execute("""CREATE TABLE IF NOT EXISTS
-    asmenys (
+    darbuotojai (
     vardas text,
     pavarde text,
-    amzius integer
+    atlyginimas integer
     )""")
 ```
 
