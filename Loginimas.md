@@ -223,7 +223,7 @@ tadas = Asmuo("Tomas", "Kucinskas")
 rokas = Asmuo("Rokas", "Radzevicius")
 ```
 
-## Kaip loginti klaidas ir į failą ir į konsolę:
+## Kaip loginti ir į failą ir į konsolę:
 ```python
 import logging
 logger = logging.getLogger(__name__)
