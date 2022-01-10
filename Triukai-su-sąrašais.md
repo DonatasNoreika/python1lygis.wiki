@@ -146,7 +146,7 @@ print(median(sarasas))
 # 10
 ```
 
-## Sąrašo apimtis (List Comprehension)
+## Sąrašo apibrėžimas (List Comprehension)
 
 ```python
 sarasas = [4, 3, 2, 1]
