@@ -231,6 +231,15 @@ pabaiga = datetime.datetime.today()
 print(f"Programa užtruko {(pabaiga - pradzia).total_seconds()}")
 ```
 
+Taip pat galime į kodą įdėti pauzę:
+```python
+import time
+
+for x in range(1000000):
+    print("Labas")
+    time.sleep(2)
+```
+
 ## Išimtys, jų suvaldymas (su try/except/finally):
 
 ```python
