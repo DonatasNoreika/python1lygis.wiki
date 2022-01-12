@@ -138,8 +138,19 @@ print(y.strftime("%A, %d. %B %Y %I:%M%p"))
 # Saturday, 29. February 2020 06:20PM
 ```
 
+
 Datetime formatavimo kodai:
 [https://www.w3schools.com/python/python_datetime.asp](https://www.w3schools.com/python/python_datetime.asp)
+
+Laikas su lietuviškumu:
+```python
+import datetime
+import locale
+
+locale.setlocale(locale.LC_TIME, 'lt_LT.UTF-8')
+x = datetime.datetime(2020, 2, 29, 18, 20, 50)
+print(x.strftime("%A, %d. %B %Y %I:%M%p"))
+```
 
 ## Kaip pridėti ar atimti laiką:
 
