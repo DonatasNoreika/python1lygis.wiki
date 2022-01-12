@@ -219,6 +219,18 @@ print(now.microsecond)
 # 760594
 ```
 
+Naudodami timedelta galime pamatuoti, per kiek laiko mūsų kompiuteris susidorojo su užduotimi, pvz.:
+```python
+import datetime
+
+pradzia = datetime.datetime.today()
+for x in range(1000000):
+    print("Labas")
+
+pabaiga = datetime.datetime.today()
+print(f"Programa užtruko {(pabaiga - pradzia).total_seconds()}")
+```
+
 ## Išimtys, jų suvaldymas (su try/except/finally):
 
 ```python
