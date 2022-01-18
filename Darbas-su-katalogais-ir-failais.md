@@ -315,7 +315,7 @@ print(failas.read(100))
 Darbas su dviem failais (teksto kopijavimas iš vieno į kitą):
 ```python
 with open("failas.txt", 'r') as r_failas:
-    with open("failo_kopija.txt") as w_failas:
+    with open("failo_kopija.txt", 'w') as w_failas:
         for r_eilute in r_failas:
             w_failas.write(r_eilute)
 ```
