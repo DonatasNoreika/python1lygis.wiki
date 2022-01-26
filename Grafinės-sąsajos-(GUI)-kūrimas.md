@@ -342,7 +342,7 @@ from tkinter import *
 
 langas = Tk()
 
-kintamasis = StringVar("")
+kintamasis = StringVar()
 # kintamasis = ""
 
 def funkcija():
