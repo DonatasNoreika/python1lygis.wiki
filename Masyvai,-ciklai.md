@@ -372,7 +372,7 @@ Patarimas: Naudoti ciklą while, sąlygą if, break
 ## 3 užduotis
 
 Sukurti programą, kuri:
-* Leistų vartotojui įvesti 5 žodžius
+* Leistų vartotojui po vieną įvesti 5 žodžius
 * Pridėtų įvestus žodžius į sąrašą
 * Atspausdintų kiekvieną žodį, jo ilgį ir eilės numerį sąraše (nuo 1)
 
