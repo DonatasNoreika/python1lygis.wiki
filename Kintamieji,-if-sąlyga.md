@@ -56,7 +56,7 @@ print(a)
 # 7
 
 b = 5 - 2
-print(c)
+print(b)
  
 # 3
 
@@ -66,7 +66,7 @@ print(c)
 # 10
 
 b = 5 / 2
-print(c)
+print(b)
  
 # 2.5
 ```
