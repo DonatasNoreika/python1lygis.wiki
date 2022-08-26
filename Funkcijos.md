@@ -1,5 +1,7 @@
 # Funkcijos
 
+![](https://github.com/DonatasNoreika/python1lygis/blob/master/funkcijos_schema.png)
+
 ```python
 def pasisveikinti():
     print("Sveikas, pasauli!")
