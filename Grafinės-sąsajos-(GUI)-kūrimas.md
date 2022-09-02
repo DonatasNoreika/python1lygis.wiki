@@ -22,7 +22,7 @@ langas.mainloop()
 
 ## Grafinių objektų formavimas rėmeliuose (su pack funkcija):
 ```python
-from tkinter import *
+from tkinter import (Tk, Frame, Button, BOTTOM, LEFT, Y)
 
 langas = Tk()
 
