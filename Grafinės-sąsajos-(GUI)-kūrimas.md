@@ -25,7 +25,7 @@ langas.mainloop()
 from tkinter import Tk, Frame, Button, BOTTOM, LEFT, Y
 
 langas = Tk()
-
+langas.geometry("250x200")
 virsutinis = Frame(langas)
 apatinis = Frame(langas)
 
