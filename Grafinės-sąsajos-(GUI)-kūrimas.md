@@ -110,6 +110,12 @@ langas.mainloop()
 Mygtukų kodus bind funkcijai rasite čia:
 [https://web.archive.org/web/20190515021108id_/http://infohost.nmt.edu/tcc/help/pubs/tkinter/web/key-names.html](https://web.archive.org/web/20190515021108id_/http://infohost.nmt.edu/tcc/help/pubs/tkinter/web/key-names.html)
 
+Mygtukų kombinacijos:
+
+```python
+mygtukas.bind("<Control-Shift-Button-1>", spausdinti)
+```
+
 ## Kaip per bind iškviesti funkciją be "event" argumento?
 
 ```python
