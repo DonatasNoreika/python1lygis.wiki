@@ -2,7 +2,7 @@
 
 ## Minimali programa:
 ```python
-from tkinter import *
+from tkinter import Tk, Label
 
 langas = Tk()
 langas.geometry("250x200")
