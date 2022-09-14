@@ -92,7 +92,7 @@ dalyba(10, 5)
 
 **faile aritmetika.log:**
 ```
-2020-04-13 15:29:00,473:DEBUG:Dalyba: 10 / 5 = 2.0
+2022-09-14 11:31:20,949:INFO:Paleista funkcija dalyba, sudėti skaičiai 10 ir 5, rezultatas = 2.0
 ```
 
 ## Loginimas su objektais:
