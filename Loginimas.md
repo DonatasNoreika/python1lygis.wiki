@@ -181,18 +181,16 @@ formatter = logging.Formatter('%(asctime)s:%(levelname)s:%(name)s:%(message)s')
 file_handler.setFormatter(formatter)
 
 def dalyba(a, b):
-    return a / b
+    rezultatas = a / b
+    logging.info(f"Paleista funkcija {dalyba.__name__}, sudėti skaičiai {a} ir {b}, rezultatas = {rezultatas}")
+    return rezultatas
 
-a = 10
-b = 5
-
-padalinom = dalyba(a, b)
-logger.info(f"Dalyba: {a} / {b} = {padalinom}")
+dalyba(10, 5)
 ```
 
 **Faile aritmetika.log:**
 ```
-2019-04-16 11:52:14,076:INFO:__main__:Dalyba: 20 / 5 = 4.0
+2022-09-14 11:52:07,001:INFO:Paleista funkcija dalyba, sudėti skaičiai 10 ir 5, rezultatas = 2.0
 ```
 
 Tą patį galime padaryti ir faile asmenys.py:
@@ -234,13 +232,11 @@ stream_handler.setFormatter(formatter)
 logger.addHandler(stream_handler)
 
 def dalyba(a, b):
-    return a / b
+    rezultatas = a / b
+    logging.info(f"Paleista funkcija {dalyba.__name__}, sudėti skaičiai {a} ir {b}, rezultatas = {rezultatas}")
+    return rezultatas
 
-a = 10
-b = 5
-
-padalinom = dalyba(a, b)
-logger.info(f"Dalyba: {a} / {b} = {padalinom}")
+dalyba(10, 5)
 ```
 
 **Ir faile aritmetika.log ir konsolėje:**
