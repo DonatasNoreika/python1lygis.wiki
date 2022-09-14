@@ -1,13 +1,11 @@
 ## Kaip tikrinti kodą PRINT funkcijų pagalba:
 ```python
 def dalyba(a, b):
-    return a / b
+    padalinom = a / b
+    print(f"Dalyba: {a} / {b} = {padalinom}")
+    return padalinom
 
-a = 10
-b = 5
-
-padalinom = dalyba(a, b)
-print(f"Dalyba: {a} / {b} = {padalinom}")
+dalyba(10, 5)
 
 # Dalyba: 10 / 5 = 2.0
 ```
