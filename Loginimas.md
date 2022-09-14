@@ -79,16 +79,14 @@ dalyba(10, 5)
 ```python
 import logging
 
-logging.basicConfig(filename='aritmetika.log', level=logging.DEBUG, format='%(asctime)s:%(levelname)s:%(message)s')
+logging.basicConfig(filename='aritmetika.log', encoding="UTF-8", level=logging.DEBUG, format='%(asctime)s:%(levelname)s:%(message)s')
 
 def dalyba(a, b):
-    return a / b
+    rezultatas = a / b
+    logging.info(f"Paleista funkcija {dalyba.__name__}, sudėti skaičiai {a} ir {b}, rezultatas = {rezultatas}")
+    return rezultatas
 
-a = 10
-b = 5
-
-padalinom = dalyba(a, b)
-logging.debug(f"Dalyba: {a} / {b} = {padalinom}")
+dalyba(10, 5)
 ```
 
 **faile aritmetika.log:**
