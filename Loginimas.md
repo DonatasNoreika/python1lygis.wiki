@@ -99,7 +99,8 @@ dalyba(10, 5)
 ```python
 import logging
 
-logging.basicConfig(filename='asmenys.log', level=logging.INFO, format='%(asctime)s:%(levelname)s:%(message)s')
+logging.basicConfig(filename='asmenys.log', encoding="UTF-8", 
+level=logging.INFO, format='%(asctime)s:%(levelname)s:%(message)s')
 
 class Asmuo:
 
@@ -124,7 +125,8 @@ rokas = Asmuo("Rokas", "Radzevicius")
 ```python
 import logging
 
-logging.basicConfig(filename='asmenys.log', level=logging.INFO, format='%(asctime)s:%(levelname)s:%(message)s')
+logging.basicConfig(filename='asmenys.log', encoding="UTF-8", 
+level=logging.INFO, format='%(asctime)s:%(levelname)s:%(message)s')
 
 class Asmuo:
 
