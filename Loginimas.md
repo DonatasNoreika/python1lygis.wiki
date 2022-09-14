@@ -80,7 +80,8 @@ dalyba(10, 5)
 import logging
 
 logging.basicConfig(filename='aritmetika.log', encoding="UTF-8",
-level=logging.DEBUG, format='%(asctime)s:%(levelname)s:%(message)s')
+                    level=logging.DEBUG, format='%(asctime)s:%(levelname)s:%(name)s:%(message)s')
+(message)s')
 
 def dalyba(a, b):
     rezultatas = a / b
@@ -99,8 +100,8 @@ dalyba(10, 5)
 ```python
 import logging
 
-logging.basicConfig(filename='asmenys.log', encoding="UTF-8", 
-level=logging.INFO, format='%(asctime)s:%(levelname)s:%(message)s')
+logging.basicConfig(filename='asmenys.log', encoding="UTF-8",
+                    level=logging.INFO, format='%(asctime)s:%(levelname)s:%(message)s')
 
 class Asmuo:
 
@@ -125,8 +126,8 @@ rokas = Asmuo("Rokas", "Radzevicius")
 ```python
 import logging
 
-logging.basicConfig(filename='asmenys.log', encoding="UTF-8", 
-level=logging.INFO, format='%(asctime)s:%(levelname)s:%(message)s')
+logging.basicConfig(filename='asmenys.log', encoding="UTF-8",
+                    level=logging.INFO, format='%(asctime)s:%(levelname)s:%(message)s')
 
 class Asmuo:
 
@@ -144,7 +145,9 @@ rokas = Asmuo("Rokas", "Radzevicius")
 import logging
 import log_asmenys
 
-logging.basicConfig(filename='aritmetika.log', level=logging.DEBUG, format='%(asctime)s:%(levelname)s:%(name)s:%(message)s')
+logging.basicConfig(filename='aritmetika.log', encoding="UTF-8",
+                    level=logging.DEBUG, format='%(asctime)s:%(levelname)s:%(name)s:%(message)s')
+
 
 def dalyba(a, b):
     rezultatas = a / b
