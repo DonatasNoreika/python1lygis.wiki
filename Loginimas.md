@@ -326,7 +326,7 @@ Perdaryti 1 užduoties programą, kad:
 ## 3 užduotis
 
 Perdaryti 2 užduoties programą, kad:
-* Būtų sukurtas savo logeris, kuris fikstuotus visus anksčiau aprašytus pranešimus
+* Būtų sukurtas savo logeris, kuris fiksuotų visus anksčiau aprašytus pranešimus
 * Sukurtas logeris ne tik išsaugotų pranešimus faile, bet ir atvaizduotų juos konsolėje
 
 ***
