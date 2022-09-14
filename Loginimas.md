@@ -45,16 +45,13 @@ import logging
 logging.basicConfig(level=logging.DEBUG)
 
 def dalyba(a, b):
-    return a / b
+    rezultatas = a / b
+    logging.info(f"Paleista funkcija {dalyba.__name__}, sudėti skaičiai {a} ir {b}, rezultatas = {rezultatas}")
+    return rezultatas
 
-a = 10
-b = 5
+dalyba(10, 5)
 
-padalinom = dalyba(a, b)
-
-logging.debug(f"Dalyba: {a} / {b} = {padalinom}")
-
-# DEBUG:root:Dalyba: 10 / 5 = 2.0
+# INFO:root:Paleista funkcija dalyba, sudėti skaičiai 10 ir 5, rezultatas = 2.0
 ```
 
 ## Kaip nustatyti loginimą į failą:
