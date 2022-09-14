@@ -79,7 +79,8 @@ dalyba(10, 5)
 ```python
 import logging
 
-logging.basicConfig(filename='aritmetika.log', encoding="UTF-8", level=logging.DEBUG, format='%(asctime)s:%(levelname)s:%(message)s')
+logging.basicConfig(filename='aritmetika.log', encoding="UTF-8",
+level=logging.DEBUG, format='%(asctime)s:%(levelname)s:%(message)s')
 
 def dalyba(a, b):
     rezultatas = a / b
