@@ -17,15 +17,14 @@ print(f"Dalyba: {a} / {b} = {padalinom}")
 import logging
 
 def dalyba(a, b):
-    return a / b
+    rezultatas = a / b
+    logging.warning(f"Paleista funkcija {dalyba.__name__}, sudėti skaičiai {a} ir {b}, rezultatas = {rezultatas}")
+    return rezultatas
 
-a = 10
-b = 5
+padalinom = dalyba(10, 5)
 
-padalinom = dalyba(a, b)
-logging.warning(f"Dalyba: {a} / {b} = {padalinom}")
+# WARNING:root:Paleista funkcija dalyba, sudėti skaičiai 10 ir 5, rezultatas = 2.0
 
-# WARNING:root:Dalyba: 10 / 5 = 2.0
 ```
 
 **Bet**: taip negerai, nes informacija apie atliktus veiksmus neturi būti warning lygio
