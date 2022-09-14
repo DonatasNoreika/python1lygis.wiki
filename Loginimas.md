@@ -157,8 +157,9 @@ dalyba(10, 5)
 Failo aritmetika.log nėra
 **Faile asmenys.log:**
 ```
-2020-04-13 15:40:31,564:INFO:Sukurtas darbuotojas: Tomas Kucinskas
-2020-04-13 15:40:31,564:INFO:Sukurtas darbuotojas: Rokas Radzevicius
+2022-09-14 11:52:07,001:INFO:Sukurtas darbuotojas: Tomas Kucinskas
+2022-09-14 11:52:07,001:INFO:Sukurtas darbuotojas: Rokas Radzevicius
+2022-09-14 11:52:07,001:INFO:Paleista funkcija dalyba, sudėti skaičiai 10 ir 5, rezultatas = 2.0
 ```
 
 Problema!
