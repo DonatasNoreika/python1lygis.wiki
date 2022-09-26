@@ -207,7 +207,7 @@ funkcija()
 # 22
 ```
 
-## Funkcijos komentavimas (Dostring)
+## Funkcijos komentavimas (Docstring)
 
 ```python
 def funkcija(parametras1, parametras2):
