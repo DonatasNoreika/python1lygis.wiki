@@ -155,9 +155,9 @@ def dalyba(a, b):
 
 dalyba(10, 5)
 ```
-**Rezultatas:**
-Failo aritmetika.log nėra
-**Faile asmenys.log:**
+**Rezultatas:**<br />
+Failo aritmetika.log nėra<br />
+**Faile asmenys.log:**<br />
 ```
 2022-09-14 11:52:07,001:INFO:Sukurtas darbuotojas: Tomas Kucinskas
 2022-09-14 11:52:07,001:INFO:Sukurtas darbuotojas: Rokas Radzevicius
