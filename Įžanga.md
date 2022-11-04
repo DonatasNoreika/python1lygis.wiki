@@ -67,6 +67,7 @@ PyCharm Community – https://www.jetbrains.com/pycharm/
 * Shell (spaudžiame mygtuką WIN ir rašome python)
 * IDLE (spaudžiame mygtuką WIN ir rašome idle)
 * PyCharm (ją ir naudosime)
+* VS Code
 * Spyder (yra programų pakete Anaconda)
 * Jupyter Notebook
 * Colab
