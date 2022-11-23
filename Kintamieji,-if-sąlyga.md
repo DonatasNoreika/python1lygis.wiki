@@ -420,7 +420,7 @@ Parašyti programą, kuri:
 * Išvesti į ekraną „Skaičius yra nelyginis“, jei taip yra
 * Išvesti į ekraną „Skaičius dalinasi iš 3“, jei skaičius dalinasi iš trijų
 
-Patarimas: naudoti input(), if, print, %, <, >
+Patarimas: naudoti input(), if, print, %
 
 The Zen of Python:
 ```python
