@@ -212,23 +212,14 @@ with open("failas.txt", 'w', encoding="utf-8") as failas:
 Kaip nuskaityti failą po vieną eilutę:
 
 > Čia yra pirmas sakinys
-
 > Čia yra antras sakinys
-
 > Čia yra trečias sakinys
-
 > Čia yra ketvirtas sakinys
-
 > Čia yra penktas sakinys
-
 > Čia yra šeštas sakinys
-
 > Čia yra septintas sakinys
-
 > Čia yra aštuntas sakinys
-
 > Čia yra devintas sakinys
-
 > Čia yra dešimtas sakinys
 
 ```python
