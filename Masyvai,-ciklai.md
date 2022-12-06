@@ -391,6 +391,14 @@ Sukurti programą, kuri:
 
 Patarimas: Naudoti while ciklą, funkciją random.randint (import random), else, break
 
+Random skaičiaus generavimo pavyzdys:
+
+```python
+import random
+
+print(random.randint(1, 6))
+```
+
 ## 5 užduotis
 
 Sukurti programą, kuri:
