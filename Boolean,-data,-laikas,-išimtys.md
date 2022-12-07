@@ -374,7 +374,7 @@ Parašyti programą, kuri:
 * Atspausdinti False, jei skaičius neigiamas ar lygus 0
 * True/False reikšmei išsaugoti naudoti boolean tipo kintamąjį ar_skaicius_teigiamas
 
-Patarimas: naudoti input, boolean, if/else
+Patarimas: naudoti input, boolean
 
 ## 2 užduotis
 
