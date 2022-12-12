@@ -510,8 +510,8 @@ Galima panaudoti 4 užduotyje:
 ```python
 sarasas = ["Vienas", "Du", "Trys"]
 
-for numeris, zodis in enumerate(sarasas):
-    print(numeris + 1, zodis)
+for numeris, zodis in enumerate(sarasas, 1):
+    print(numeris, zodis)
 
 # 1
 # Vienas
