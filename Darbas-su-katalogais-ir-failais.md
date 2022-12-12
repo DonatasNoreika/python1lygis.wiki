@@ -525,8 +525,8 @@ for numeris, zodis in enumerate(sarasas, 1):
 
 Sukurti programą, kuri:
 * Leistų vartotojui įvesti norimą eilučių kiekį
-* Įrašytų įvestą tekstą atskiromis eilutėmis į failą
 * Leistų vartotojui įrašyti norimą kuriamo failo pavadinimą
+* Įrašytų įvestą tekstą atskiromis eilutėmis į failą
 
 Patarimai:
 * Sukurti while ciklą, kuris užsibaigtų tik įvedus vartotojui tuščią eilutę (nuspaudus ENTER)
