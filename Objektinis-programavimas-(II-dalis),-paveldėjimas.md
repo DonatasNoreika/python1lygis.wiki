@@ -184,7 +184,7 @@ Sukurti programą, kuri:
 * Su abiem objektais paleisti funkciją paskaiciuoti_atlyginima
 
 # 3 užduotis
-Patobulinti 5 pamokos biudžeto programą:
+Patobulinti objektinio programavimo 1 pamokos biudžeto programą:
 * Sukurti tėvinę klasę _Irasas_, kurioje būtų savybės _suma_ , iš kurios klasės _PajamuIrasas_ ir _IslaiduIrasas_ paveldėtų visas savybes.
 * Į klasę _PajamuIrasas_ papildomai pridėti savybes _siuntejas_ ir _papildoma_informacija_, kurias vartotojas galėtų įrašyti.
 * Į klasę _IslaiduIrasas_ papildomai pridėti savybes _atsiskaitymo_budas_ ir _isigyta_preke_paslauga_, kurias vartotojas galėtų įrašyti.
