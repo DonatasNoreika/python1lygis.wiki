@@ -234,8 +234,11 @@ dar_vienas = "Šitas žodis"
 
 print("a lygu: " + str(a) + ", žodis: " + zodis + ", dar vienas žodis – " + dar_vienas)
 
-# Geresnis variantas:
-print(f"a lygu {a}, žodis: {zodis}, dar vienas žodis – {dar_vienas}")
+# Geresni variantai:
+
+print(f'a lygu: {a}, žodis: {zodis}, dar vienas žodis - {dar_vienas}')
+print("a lygu: %s, žodis: %s, dar vienas žodis - %s" % (a, zodis, dar_vienas))
+print("a lygu: {}, žodis: {}, dar vienas žodis - {}".format(a, zodis, dar_vienas))
 ```
 
 ## Veiksmai su skirtingais tipais (konvertavimas):
