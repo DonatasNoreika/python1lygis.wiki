@@ -112,6 +112,8 @@ print(naujas)
 # 24
 ```
 
+Pritaikymo pavyzdys: Fibonačio seka
+
 ## Funkcijos sum, max, min
 
 ```python
