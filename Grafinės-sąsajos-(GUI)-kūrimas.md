@@ -176,8 +176,7 @@ from tkinter import *
 langas = Tk()
 masyvas = range(1, 200)
 scrollbaras = Scrollbar(langas)
-boksas = Listbox(langas,
-yscrollcommand=scrollbaras.set)
+boksas = Listbox(langas)
 scrollbaras.config(command=boksas.yview)
 boksas.insert(END, *masyvas)
 scrollbaras.pack(side=RIGHT, fill=Y)
