@@ -332,7 +332,6 @@ root.mainloop()
 ```python
 from tkinter import *
 from PIL import ImageTk, Image
-import os
 
 root = Tk()
 img = ImageTk.PhotoImage(Image.open("paveiksliukas.JPG"))
