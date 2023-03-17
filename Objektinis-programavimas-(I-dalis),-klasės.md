@@ -153,10 +153,10 @@ class Kate:
 ```python
 kate5 = Kate("Juoda", 4)
 
-print(kate5.miaukseti())
+kate5.miaukseti()
 # Miau
 
-print(kate5.miaukseti("Murrrr", 5))
+kate5.miaukseti("Murrrr", 5)
 # MurrrrMurrrrMurrrrMurrrrMurrrr
 ```
 
