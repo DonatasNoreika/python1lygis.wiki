@@ -188,7 +188,7 @@ Patobulinti objektinio programavimo 1 pamokos biudžeto programą:
 * Sukurti tėvinę klasę _Irasas_, kurioje būtų savybės _suma_ , iš kurios klasės _PajamuIrasas_ ir _IslaiduIrasas_ paveldėtų visas savybes.
 * Į klasę _PajamuIrasas_ papildomai pridėti savybes _siuntejas_ ir _papildoma_informacija_, kurias vartotojas galėtų įrašyti.
 * Į klasę _IslaiduIrasas_ papildomai pridėti savybes _atsiskaitymo_budas_ ir _isigyta_preke_paslauga_, kurias vartotojas galėtų įrašyti.
-* Atitinkamai perdaryti klasės _Biudzetas_ metodus _gauti_balansa_ ir _gauti_ataskaita_ kad pasiėmus įrašą iš žurnalo, atpažintų, ar tai yra pajamos ar išlaidos (pvz., panaudojus isinstance() metodą) ir atitinkamai atliktų veiksmus.
+* Atitinkamai perdaryti klasės _Biudzetas_ metodus _gauti_balansa_ ir _parodyti_ataskaita_ kad pasiėmus įrašą iš žurnalo, atpažintų, ar tai yra pajamos ar išlaidos (pvz., panaudojus isinstance() metodą) ir atitinkamai atliktų veiksmus.
 * Padaryti, kad vartotojui (per konsolę) būtų leidžiama įrašyti pajamų ir išlaidų įrašus, peržiūrėti balansą ir ataskaitą.
 
 ***
