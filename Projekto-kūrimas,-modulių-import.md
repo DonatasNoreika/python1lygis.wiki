@@ -233,7 +233,7 @@ Sukurti failą main.py, kuriame:
 * Inicijuoti importuotos klasės Objektas() objektą
 
 ## 3 užduotis
-* Sukurti naują projektą Mokymas
+* Sukurti naują projektą mokymas
 * Projekto kataloge sukurti katalogą modules
 * Kataloge modules sukurti failą kursas.py
 * Faile kursas.py sukurti objekto klasę Kursas, kuri turėtų savybes pavadinimas, destytojas, trukme, taip pat metodą destyti(), kuris spausdintų „Vyksta mokymas!“
