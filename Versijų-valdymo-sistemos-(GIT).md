@@ -102,7 +102,7 @@ užėję į norimą projektą www.github.com svetainėje).
 
 2. Užfiksuokite pakeitimus, paleidę komandą:
 ```cmd
-git push -u origin master
+git push -u origin main
 ```
 (į klausimą are you sure you want to continue connecting (yes/no)?, atsakykite įvesdami yes ir spausdami Enter)
 
@@ -129,7 +129,7 @@ git commit -m "pridetas antras failas"
 
 4. Užfiksuokite pakeitimus į GitHub, paleidę komandą:
 ```cmd
-git push -u origin master.
+git push -u origin main.
 ```
 Padarę vieno iš repozitorijos failo pakeitimą ir pakartoję 2-4 žingsnius, galite taip pat užfiksuoti šiuos pakeitimus į GitHub.
 
