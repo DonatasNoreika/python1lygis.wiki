@@ -233,7 +233,7 @@ logger.addHandler(stream_handler)
 
 def dalyba(a, b):
     rezultatas = a / b
-    logging.info(f"Paleista funkcija {dalyba.__name__}, sudėti skaičiai {a} ir {b}, rezultatas = {rezultatas}")
+    logger.info(f"Paleista funkcija {dalyba.__name__}, sudėti skaičiai {a} ir {b}, rezultatas = {rezultatas}")
     return rezultatas
 
 dalyba(10, 5)
