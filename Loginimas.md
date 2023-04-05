@@ -142,7 +142,7 @@ rokas = Asmuo("Rokas", "Radzevicius")
 **Faile aritmetika.py:**
 ```python
 import logging
-import log_asmenys
+import asmenys
 
 logging.basicConfig(filename='aritmetika.log', encoding="UTF-8",
 level=logging.DEBUG, format='%(asctime)s:%(levelname)s:%(name)s:%(message)s')
