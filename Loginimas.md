@@ -62,7 +62,7 @@ logging.basicConfig(filename="aritmetika.log", encoding="UTF-8", level=logging.D
 
 def dalyba(a, b):
     rezultatas = a / b
-    logging.info(f"Paleista funkcija {dalyba.__name__}, sudėti skaičiai {a} ir {b}, rezultatas = {rezultatas}")
+    logging.info(f"Paleista funkcija {dalyba.__name__}, skaičius {a} padalintas iš {b}, rezultatas = {rezultatas}")
     return rezultatas
 
 dalyba(10, 5)
