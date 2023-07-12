@@ -139,7 +139,7 @@ print(automobilis)
 ```python
 automobilis = {"Gamintojas": "Tesla", "Modelis": "Model S P100D", "Metai": 2019}
 
-del automobilis["Metai"]
+automobilis.pop("Metai")
 
 print(automobilis)
 
