@@ -439,26 +439,27 @@ Pavyzdys su vardų sąrašu:
 import pickle
 
 while True:
-    veiksmas = int(input("Pasirinkite veiksmą: 1 - peržiūrėti, 2 - įrašyti, 3 - išeiti"))
+    veiksmas = int(input("Pasirinkite: 1 - peržiūrėti, 2 - įrašyti, 3 - išeiti"))
     if veiksmas == 1:
         try:
-            with open("zmones.pkl", 'rb') as failas:
-                print(pickle.load(failas))
+            with open("zmones.pkl", 'rb') as file:
+                print(pickle.load(file))
         except:
-            print("Nėra tokio failo")
-            with open("zmones.pkl", 'wb') as failas:
-                zmones = []
-                pickle.dump(zmones, failas)
+            print("Neįrašyta žmonių vardų")
     if veiksmas == 2:
-        with open("zmones.pkl", 'rb') as failas:
-            zmones = pickle.load(failas)
-            vardas = input("Įveskite naują vardą")
-            with open("zmones.pkl", 'wb') as failas:
-                zmones.append(vardas)
-                pickle.dump(zmones, failas)
+        try:
+            with open("zmones.pkl", 'rb') as file:
+                zmones = pickle.load(file)
+        except:
+            zmones = []
+        vardas = input("Įveskite naują vardą: ")
+        zmones.append(vardas)
+        with open("zmones.pkl", 'wb') as file:
+            pickle.dump(zmones, file)
     if veiksmas == 3:
-        print("Programa baigta")
+        print("Viso gero")
         break
+
 
 ```
 
