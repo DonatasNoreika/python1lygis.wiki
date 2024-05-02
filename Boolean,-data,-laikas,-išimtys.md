@@ -221,14 +221,14 @@ print(now.microsecond)
 
 Naudodami timedelta galime pamatuoti, per kiek laiko mūsų kompiuteris susidorojo su užduotimi, pvz.:
 ```python
-import datetime
+from time import time
 
-pradzia = datetime.datetime.today()
+pradzia = time()
 for x in range(1000000):
     print("Labas")
 
-pabaiga = datetime.datetime.today()
-print(f"Programa užtruko {(pabaiga - pradzia).total_seconds()}")
+pabaiga = time()
+print(f"Programa užtruko {pabaiga - pradzia}")
 ```
 
 Taip pat galime į kodą įdėti pauzę:
