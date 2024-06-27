@@ -89,28 +89,29 @@ with open("delfi_naujienos.csv", 'w', encoding="UTF-8", newline="") as file:
 # Pavyzdys Nr. 2
 ## Norimo gamintojo parduodamų telefonų išrinkimas iš svetainės
 ```python
-import csv
 
 from bs4 import BeautifulSoup
 import requests
+import csv
 
-source = requests.get('https://shop.telia.lt/telefonai/?filter=brand:samsung').text
-soup = BeautifulSoup(source, 'html.parser')
+r = requests.get("https://www.telia.lt/prekes/telefonai-ir-priedai/mobilieji-telefonai/apple")
 
-blokai = soup.find_all('div', class_ = 'card card__product card--anim js-product-compare-product')
+soup = BeautifulSoup(r.text, 'html.parser')
 
-with open("Telia Samsung telefonai.csv", "w", encoding="UTF-8", newline='') as failas:
-    csv_writer = csv.writer(failas)
-    csv_writer.writerow(['Modelis', 'Mėnesio kaina', 'Kaina'])
+blocks = soup.find_all(class_='mobiles-product-card card card__product card--anim js-product-compare-product')
 
-    for blokas in blokai:
-        try:
-            pavadinimas = blokas.find('a', class_ = 'card__title js-product-name-truncate').text.strip()
-            men_kaina = blokas.find('div', class_ = 'pull-left').span.text.strip()
-            kaina = blokas.find('span', class_ = 'price--marker').next_element.next_element.next_element.next_element.span.text.strip()
-            csv_writer.writerow([pavadinimas, men_kaina, kaina])
-        except:
-            pass
+with open("telia_apple_telefonai.csv", 'w', encoding="UTF-8", newline="") as file:
+    csv_writer = csv.writer(file)
+    csv_writer.writerow(["Phone", "Price per Month", "Price"])
+
+    for block in blocks:
+        name = block.find(class_="mobiles-product-card__title js-open-product").get_text().strip()
+        price_per_month = block.find_all(class_="mobiles-product-card__price-marker")[0].get_text().strip()
+        price = block.find_all(class_="mobiles-product-card__price-marker")[1].get_text().strip()
+        print(name)
+        print(price_per_month)
+        print(price)
+        csv_writer.writerow([name, price_per_month, price])
 ```
 
 # Užduotys
