@@ -3,10 +3,10 @@
 from bs4 import BeautifulSoup
 import requests
 
-source = requests.get('https://www.delfi.lt/').text
-soup = BeautifulSoup(source, 'html.parser')
-blokas = soup.find('div', class_ = 'headline')
-print(blokas.prettify()
+r = requests.get("https://www.delfi.lt/")
+soup = BeautifulSoup(r.text, 'html.parser')
+block = soup.find("article")
+print(block.prettify()
 ```
 
 ## Kaip išrinkti norimą informaciją iš bloko:
@@ -14,18 +14,16 @@ print(blokas.prettify()
 from bs4 import BeautifulSoup
 import requests
 
-source = requests.get('https://www.delfi.lt/').text
-soup = BeautifulSoup(source, 'html.parser')
-blokas = soup.find('div', class_ = 'headline')
+r = requests.get("https://www.delfi.lt/")
+soup = BeautifulSoup(r.text, 'html.parser')
+block = soup.find("article")
+category = block.find(class_='C-headline-labels__label').get_text().strip()
+title = block.find(class_='C-headline-title').a.get_text().strip()
+link = "https://www.delfi.lt" + block.find(class_='C-headline-title').a['href']
 
-kategorija = blokas.find('div', class_ = 'headline-category').text.strip()
-
-tekstas = blokas.find('a', class_ = 'CBarticleTitle').text.strip()
-print(kategorija)
-print(tekstas)
-
-# Lietuvoje
-# Kambarinės darbas už 300 eurų atrodė išsigelbėjimas: ką turės daryti, sužinojo tik atsidūrusi sutenerių poros bute
+print(category)
+print(title)
+print(link)
 ```
 
 ## Kaip gauti visų blokų informaciją:
