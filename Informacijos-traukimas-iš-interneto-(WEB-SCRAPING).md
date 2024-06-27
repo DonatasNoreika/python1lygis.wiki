@@ -6,7 +6,7 @@ import requests
 r = requests.get("https://www.delfi.lt/")
 soup = BeautifulSoup(r.text, 'html.parser')
 block = soup.find("article")
-print(block.prettify()
+print(block.prettify())
 ```
 
 ## Kaip išrinkti norimą informaciją iš bloko:
@@ -19,7 +19,7 @@ soup = BeautifulSoup(r.text, 'html.parser')
 block = soup.find("article")
 category = block.find(class_='C-headline-labels__label').get_text().strip()
 title = block.find(class_='C-headline-title').a.get_text().strip()
-link = "https://www.delfi.lt" + block.find(class_='C-headline-title').a['href']
+link = block.find(class_='C-headline-title').a['href']
 
 print(category)
 print(title)
