@@ -60,19 +60,28 @@ from bs4 import BeautifulSoup
 import requests
 import csv
 
-source = requests.get('https://www.delfi.lt/').text
-soup = BeautifulSoup(source, 'html.parser')
-blokai = soup.find_all('div', class_ = 'headline')
+r = requests.get("https://www.delfi.lt/")
 
-with open("delfi naujienos.csv", "w", encoding="UTF-8", newline='') as failas:
+with open("delfi_naujienos.csv", 'w', encoding="UTF-8", newline="") as file:
+    csv_writer = csv.writer(file)
+    csv_writer.writerow(["Category", "Title", "Link"])
 
-    csv_writer = csv.writer(failas)
-    csv_writer.writerow(['Kategorija', 'Tekstas'])
-    for blokas in blokai:
+    soup = BeautifulSoup(r.text, 'html.parser')
+    blocks = soup.find_all("article")
+    for block in blocks:
         try:
-            kategorija = blokas.find('div', class_ = 'headline-category').text.strip()
-            tekstas = blokas.find('a', class_ = 'CBarticleTitle').text.strip()
-            csv_writer.writerow([kategorija, tekstas])
+            try:
+                category = block.find(class_='C-headline-labels__label').get_text().strip()
+            except:
+                category = ""
+
+            title = block.find(class_='C-headline-title').a.get_text().strip()
+            link = block.find(class_='C-headline-title').a['href']
+
+            if link.startswith("/"):
+                link = "https://www.delfi.lt" + link
+
+            csv_writer.writerow([category, title, link])
         except:
             pass
 ```
