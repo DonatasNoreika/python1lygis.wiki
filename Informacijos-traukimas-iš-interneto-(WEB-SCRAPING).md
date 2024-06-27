@@ -114,7 +114,7 @@ with open("telia_apple_telefonai.csv", 'w', encoding="UTF-8", newline="") as fil
         csv_writer.writerow([name, price_per_month, price])
 ```
 
-## Arba iš kelių puslapių:
+## Arba iš kelių puslapių, paverčiant viską į skaičius:
 ```python
 
 from bs4 import BeautifulSoup
