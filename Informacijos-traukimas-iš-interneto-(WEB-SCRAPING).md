@@ -31,18 +31,27 @@ print(link)
 from bs4 import BeautifulSoup
 import requests
 
-source = requests.get('https://www.delfi.lt/').text
-soup = BeautifulSoup(source, 'html.parser')
-blokai = soup.find_all('div', class_ = 'headline')
-
-for blokas in blokai:
+r = requests.get("https://www.delfi.lt/")
+soup = BeautifulSoup(r.text, 'html.parser')
+blocks = soup.find_all("article")
+for block in blocks:
     try:
-        kategorija = blokas.find('div', class_ = 'headline-category').text.strip()
-        tekstas = blokas.find('a', class_ = 'CBarticleTitle').text.strip()
-        print(kategorija)
-        print(tekstas)
+        try:
+            category = block.find(class_='C-headline-labels__label').get_text().strip()
+        except:
+            category = ""
+        title = block.find(class_='C-headline-title').a.get_text().strip()
+        link = block.find(class_='C-headline-title').a['href']
+
+        if link.startswith("/"):
+            link = "https://www.delfi.lt" + link
+
+        print(category)
+        print(title)
+        print(link)
     except:
         pass
+
 ```
 
 ## Kaip įrašyti gautą informaciją į csv failą:
