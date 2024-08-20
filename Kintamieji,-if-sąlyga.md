@@ -360,6 +360,30 @@ else:
 # Nulis
 ```
 
+
+## Match bloko pavyzdys (if alternatyva):
+
+```python
+veiksmas = int(input("1 - įvesti darbuotoją\n2 - peržiūrėti darbuotojus\n3 - išeiti iš programos:\n"))
+
+# if veiksmas == 1:
+#     print("Darbuotojas įvestas")
+# if veiksmas == 2:
+#     print("Darbuotojų sąrašas atspausdintas")
+# if veiksmas == 3:
+#     print("Viso gero")
+
+match veiksmas:
+    case 1:
+        print("Darbuotojas įvestas")
+    case 2:
+        print("Darbuotojų sąrašas atspausdintas")
+    case 3:
+        print("Viso gero")
+    case _:
+        print("Neteisingas pasirinkimas")
+```
+
 # Kodo komentavimas:
 
 Komentuota eilutė (PyCharm programoje – CTRL+/):
