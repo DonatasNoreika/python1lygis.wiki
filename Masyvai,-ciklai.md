@@ -74,12 +74,23 @@ print(sarasas2)
 # [5, 6]
 ```
 
+arba:
+```python
+zodziai = ["Labas ", "vakaras, ", "Lietuva"]
+
+zodziai.remove("Labas ")
+print(zodziai)
+
+# ['vakaras, ', 'Lietuva']
+```
+
+
 ## Kaip sužinoti sąrašo dydį:
 
 ```python
 sarasas = [6, 98, 159, "zodziai", 5.55, True]
 print(len(sarasas))
-
+```
 # 6
 
 
