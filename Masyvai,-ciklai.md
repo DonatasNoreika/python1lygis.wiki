@@ -50,6 +50,15 @@ print(sarasas)
 # [5, 2, 6, 13]
 ```
 
+arba:
+```python
+skaiciai = [4, 5, 45, 95.5]
+print(skaiciai)
+skaiciai.insert(1, 6)
+print(skaiciai)
+
+# [4, 6, 5, 45, 95.5]
+```
 ## Kaip pakeisti ar ištrinti sąrašo įrašą:
 
 ```python
