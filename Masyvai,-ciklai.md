@@ -364,6 +364,17 @@ else:
 print("Programos pabaiga")
 ```
 
+```python
+atlyginimai = [450, 1050, 1000, 600, 300, 2000, 4000, 500]
+
+for nr, atlyginimas in enumerate(atlyginimai):
+    if atlyginimas >= 1000:
+        continue
+    atlyginimai[nr] = 1000
+
+print(atlyginimai)
+```
+
 # Užduotys
 
 ## 1 užduotis
