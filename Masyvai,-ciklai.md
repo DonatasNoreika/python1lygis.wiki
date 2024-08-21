@@ -53,7 +53,6 @@ print(sarasas)
 arba:
 ```python
 skaiciai = [4, 5, 45, 95.5]
-print(skaiciai)
 skaiciai.insert(1, 6)
 print(skaiciai)
 
