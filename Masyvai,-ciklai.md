@@ -30,8 +30,8 @@ skaiciai = {"pirmas": 1, "antras": 2}
 ```python
 skaiciai = {4, 5, 45, 95}
 ```
-# turi indeksus
-# neleidžia dublikatų
+* turi indeksus
+* neleidžia dublikatų
 
 # Sąrašai (List):
 ```python
