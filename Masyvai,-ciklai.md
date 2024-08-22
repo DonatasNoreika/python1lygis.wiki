@@ -24,7 +24,8 @@ skaiciai = (4, 5, 45, 5, 5, 95)
 skaiciai = {"pirmas": 1, "antras": 2}
 ```
 * neturi indeksų
-* turi raktų - reikšmių (key - value) poras 
+* turi raktų - reikšmių (key - value) poras
+* Neleidžia raktų dublikatų
 
 ## 4 Set
 ```python
