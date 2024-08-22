@@ -10,6 +10,7 @@ reikšmių
 skaiciai = [4, 5, 45, 5, 5, 95]
 ```
 * turi indeksus
+* keičiamas
 
 ## 2 Tuple
 ```python
