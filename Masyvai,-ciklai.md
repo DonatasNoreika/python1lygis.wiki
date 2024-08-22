@@ -9,15 +9,15 @@ reikšmių
 ```python
 skaiciai = [4, 5, 45, 5, 5, 95]
 ```
-* Dažniausiai naudojamas
-* Turi indeksus
+* dažniausiai naudojamas
+* turi indeksus
 
 ## 2 Tuple
 ```python
 skaiciai = (4, 5, 45, 5, 5, 95)
 ```
-* Turi indeksus
-* Nekeičiamas
+* turi indeksus
+* nekeičiamas
 
 ## 3 Dictionary (žodynas)
 ```python
