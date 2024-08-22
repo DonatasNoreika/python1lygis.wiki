@@ -9,7 +9,6 @@ reikšmių
 ```python
 skaiciai = [4, 5, 45, 5, 5, 95]
 ```
-* dažniausiai naudojamas
 * turi indeksus
 
 ## 2 Tuple
