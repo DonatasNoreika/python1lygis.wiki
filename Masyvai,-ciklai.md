@@ -121,10 +121,12 @@ print(zodziai)
 ```python
 sarasas = [6, 98, 159, "zodziai", 5.55, True]
 print(len(sarasas))
-```
+
 # 6
+```
 
 
+```python
 ilgiausias_zodis = "nebeprisikiškiakopūsteliaujantiesiems"
 print(len(ilgiausias_zodis))
 
