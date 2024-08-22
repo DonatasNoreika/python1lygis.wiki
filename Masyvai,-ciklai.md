@@ -3,8 +3,37 @@
 Masyvas (angl. Array) – tai kintamojo tipas, leidžiantis išsaugoti daug
 reikšmių
 
-# Sąrašai (List):
+# 4 pagrindiniai Python masyvai (Array):
 
+## 1 List (sąrašas)
+```python
+skaiciai = [4, 5, 45, 5, 5, 95]
+```
+* Dažniausiai naudojamas
+* Turi indeksus
+
+## 2 Tuple
+```python
+skaiciai = (4, 5, 45, 5, 5, 95)
+```
+* Turi indeksus
+* Nekeičiamas
+
+## 3 Dictionary (žodynas)
+```python
+skaiciai = {"pirmas": 1, "antras": 2}
+```
+* neturi indeksų
+* turi raktus - reikšmes (key - value)
+
+## 4 Set
+```python
+skaiciai = {4, 5, 45, 95}
+```
+# turi indeksus
+# neleidžia dublikatų
+
+# Sąrašai (List):
 ```python
 sarasas = []
 skaiciai = [4, 5, 45, 95]
