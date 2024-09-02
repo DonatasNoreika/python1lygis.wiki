@@ -207,6 +207,85 @@ print(os.getcwd())
 # C:\Users\Donoras\CodeAcademy\projektas
 ```
 
+# Projekto per kelis failus pavyzdys:
+
+## faile models/automobilis.py:
+```python
+from dataclasses import dataclass
+
+@dataclass
+class Automobilis:
+    marke: str
+    modelis: str
+    metai: int
+
+```
+
+## faile models/elektromobilis.py:
+```python
+from dataclasses import dataclass
+from models.automobilis import Automobilis
+
+@dataclass
+class Elektromobilis(Automobilis):
+    marke: str
+    modelis: str
+    metai: int
+    talpa: int
+
+```
+
+## faile garazas.py:
+
+```python
+from models.elektromobilis import Automobilis, Elektromobilis
+
+
+class Garazas:
+    def __init__(self):
+        self.automobiliai = []
+
+    def prideti_auto(self):
+        marke = input("Markė: ")
+        modelis = input("Modelis: ")
+        metai = int(input("Metai: "))
+        auto = Automobilis(marke, modelis, metai)
+        self.automobiliai.append(auto)
+
+    def prideti_elektromobili(self):
+        marke = input("Markė: ")
+        modelis = input("Modelis: ")
+        metai = int(input("Metai: "))
+        talpa = int(input("Baterijos talpa: "))
+        auto = Elektromobilis(marke, modelis, metai, talpa)
+        self.automobiliai.append(auto)
+
+    def atvaizduoti_auto(self):
+        for auto in self.automobiliai:
+            print(auto)
+```
+
+## faile app.py:
+```python
+from garazas import Garazas
+
+garazas = Garazas()
+
+if __name__ == "__main__":
+    while True:
+        veiksmas = int(input("1 - įvesti automobilį\n2 - įvesti elektromobilį\n3 - peržiūrėti\n0 - išeiti\n"))
+        match veiksmas:
+            case 1:
+                garazas.prideti_auto()
+            case 2:
+                garazas.prideti_elektromobili()
+            case 3:
+                garazas.atvaizduoti_auto()
+            case 0:
+                break
+
+```
+
 ## Visi standartinės Python bibliotekos moduliai:
 
 [https://docs.python.org/3/library/](https://docs.python.org/3/library/)
