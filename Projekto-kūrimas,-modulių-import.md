@@ -207,6 +207,10 @@ print(os.getcwd())
 # C:\Users\Donoras\CodeAcademy\projektas
 ```
 
+## Visi standartinės Python bibliotekos moduliai:
+
+[https://docs.python.org/3/library/](https://docs.python.org/3/library/)
+
 # Projekto per kelis failus pavyzdys:
 
 ## faile models/automobilis.py:
@@ -285,10 +289,6 @@ if __name__ == "__main__":
                 break
 
 ```
-
-## Visi standartinės Python bibliotekos moduliai:
-
-[https://docs.python.org/3/library/](https://docs.python.org/3/library/)
 
 # Užduotys
 
