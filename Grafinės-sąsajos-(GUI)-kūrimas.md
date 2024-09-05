@@ -420,7 +420,7 @@ Patobulinti 3 užduoties programą, kad ji turėtų statuso juostą apačioje, k
 * Būtų rodoma "Sukurta", kai atspausdinamas pasisveikinimo tekstas
 * Būtų rodoma "Išvalyta", kai ištrinamas pasisveikinimo tekstas
 * Būtų rodoma "Atkurta", kai atkuriamas paskutinis pasisveikinimo tekstas
-Nuspaudus klaviatūros mygtuką "Escape", uždarytų programos langą
+* Nuspaudus klaviatūros mygtuką "Escape", uždarytų programos langą
 
 ![](https://github.com/DonatasNoreika/python1lygis/blob/master/tkinter%20pictures/uzduotis4.jpg)
 
