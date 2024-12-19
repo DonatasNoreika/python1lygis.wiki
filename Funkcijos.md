@@ -295,7 +295,7 @@ Sukurkite ir išsibandykite funkcijas, kurios:
 
 [Info apie asmens kodo sudarymą](https://lt.wikipedia.org/wiki/Asmens_kodas)
 
-[Veikiantis validatorius/generatorius pavyzdys](http://www.runa.lt/useful/asmens_kodas)
+[Veikiantis validatorius/generatorius pavyzdys](https://www.pranciskus.com/asmens-kodas)
 
 ## 3 užduotis
 [codingbat.com](https://codingbat.com/python) :)
