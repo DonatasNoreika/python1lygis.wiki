@@ -336,6 +336,20 @@ else:
 print("Programa baigta")
 ```
 
+## IF'as IF'e:
+```python
+skaicius = float(input("Įveskite skaičių: "))
+
+if skaicius % 2 == 0:
+    print("Skaičius lyginis")
+    if skaicius > 0:
+        print("Skaičius teigiamas")
+    else:
+        print("Skaičius neigiamas arba 0")
+else:
+    print("Skaičius nelyginis")
+print("Programa baigta")
+```
 
 ## Match bloko pavyzdys (if alternatyva):
 
