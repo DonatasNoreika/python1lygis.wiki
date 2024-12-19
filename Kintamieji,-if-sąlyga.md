@@ -303,15 +303,10 @@ skaicius = float(input("Įveskite skaičių: "))
 if skaicius > 0:
     print("Skaičius teigiamas")
 
-if skaicius < 0:
-    print("Skaičius neigiamas")
-
-if skaicius == 0:
-    print("Skaičius lygus 0")
+if skaicius <= 0:
+    print("Skaičius mažesnis arba lygus 0")
 
 print("Programa baigta")
-
-# Programa baigta
 ```
 
 ## Sąlyga ELSE (jei ne, tuomet):
