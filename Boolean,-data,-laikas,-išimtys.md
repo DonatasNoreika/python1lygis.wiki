@@ -395,10 +395,11 @@ Parašyti programą, kuri:
 * Paskaičiuotų ir atspausdintų, kiek nuo įvestos datos ir laiko praėjo:
 1. Metų
 2. Mėnesių
-3. Dienų
-4. Valandų
-5. Minučių
-6. Sekundžių
+3. Savaičių
+4. Dienų
+5. Valandų
+6. Minučių
+7. Sekundžių
 * Kadangi tiksliai galima paskaičiuoti tik dienas ir sekundes, metus, mėnesius ir t.t. paskaičiuokite apytiksliai.
 
 Patarimas: naudoti datetime, .days, .total_seconds()
