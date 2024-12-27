@@ -8,9 +8,13 @@ Objektas – į vieną vienetą (klasę) sutalpintos susijusios savybės ir funk
 
 ```python
 class Kate:
-    def __init__(self, spalva, kojos):
-        self.spalva = spalva
-        self.kojos = kojos
+    pass
+
+kate1 = Kate()
+kate2 = Kate()
+
+print(kate1)
+print(kate2)
 ```
 
 Objekto klasė duomenų nesaugo. Ji yra lyg instrukcija, pagal kurią
