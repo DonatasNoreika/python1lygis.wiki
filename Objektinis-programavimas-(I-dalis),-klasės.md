@@ -330,7 +330,7 @@ Sukurti klasę Sukaktis, kuri turėtų savybę data (galima atskirai įvesti met
 * Perdaryti 1 užduotį taip, kad spausdinant sakinio objektą, spausdintų ne objekto adresą, o įvestą tekstą
 * Perdaryti 2 užduotį taip, kad spausdinant datos objektą, spausdintų ne objekto adresą, o įvestą datą
 
-## 5 užduotis:
+## 5 užduotis (papildoma):
 
 Padaryti minibiudžeto programą, kuri:
 * Leistų vartotojui įvesti pajamas
