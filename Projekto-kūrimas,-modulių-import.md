@@ -313,7 +313,7 @@ Sukurti failą main.py, kuriame:
 
 ## 3 užduotis
 * Sukurti naują projektą mokymas
-* Projekto kataloge sukurti katalogą modules
+* Projekto kataloge sukurti katalogą models
 * Kataloge modules sukurti failą kursas.py
 * Faile kursas.py sukurti objekto klasę Kursas, kuri turėtų savybes pavadinimas, destytojas, trukme, taip pat metodą destyti(), kuris spausdintų „Vyksta mokymas!“
 * Kataloge modules sukurti antrą failą python_kursas.py
