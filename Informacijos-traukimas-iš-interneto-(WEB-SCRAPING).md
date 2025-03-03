@@ -17,9 +17,9 @@ import requests
 r = requests.get("https://www.delfi.lt/")
 soup = BeautifulSoup(r.text, 'html.parser')
 block = soup.find("article")
-category = block.find(class_='C-headline-labels__label').get_text().strip()
-title = block.find(class_='C-headline-title').a.get_text().strip()
-link = block.find(class_='C-headline-title').a['href']
+category = block.find(class_='headline-labels__label').get_text().strip()
+title = block.find(class_='headline-title').a.get_text().strip()
+link = block.find(class_='headline-title').a['href']
 
 print(category)
 print(title)
