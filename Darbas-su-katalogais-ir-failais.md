@@ -437,30 +437,26 @@ Pavyzdys su vardų sąrašu:
 
 ```python
 import pickle
+try:
+    with open("zmones.pkl", 'rb') as file:
+        zmones = pickle.load(file)
+except:
+    zmones = []
 
 while True:
-    veiksmas = int(input("Pasirinkite: 1 - peržiūrėti, 2 - įrašyti, 3 - išeiti"))
-    if veiksmas == 1:
-        try:
-            with open("zmones.pkl", 'rb') as file:
-                print(pickle.load(file))
-        except:
-            print("Neįrašyta žmonių vardų")
-    if veiksmas == 2:
-        try:
-            with open("zmones.pkl", 'rb') as file:
-                zmones = pickle.load(file)
-        except:
-            zmones = []
-        vardas = input("Įveskite naują vardą: ")
-        zmones.append(vardas)
-        with open("zmones.pkl", 'wb') as file:
-            pickle.dump(zmones, file)
-    if veiksmas == 3:
-        print("Viso gero")
-        break
-
-
+    veiksmas = int(input("1 - nuskaityti, 2 - įrašyti, 0 - išeiti: "))
+    match veiksmas:
+        case 1:
+            print(zmones)
+        case 2:
+            vardas = input("Vardas: ")
+            zmones.append(vardas)
+            with open('zmones.pkl', 'wb') as file:
+                pickle.dump(zmones, file)
+            print("Vardas pridėtas")
+        case 0:
+            print("Viso gero")
+            break
 ```
 
 Pavyzdys su objektų sarašu:
