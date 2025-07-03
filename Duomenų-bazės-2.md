@@ -67,7 +67,7 @@ session.commit()
 
 ## Kaip gauti duomenis iš lentelės (cRud):
 ```python
-projektas1 = session.query(Projektas).get(1)
+projektas1 = session.get(Projektas, 1)
 
 print(projektas1.name)
 # Naujas pr.
